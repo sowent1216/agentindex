@@ -1,12 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.sowent1216/agentindex",
-  "description": "Compare AI costs, review hourly checks, find fixes and plan model alternatives.",
-  "version": "1.0.0",
+  "description": "Check AI model costs, provider incidents, API changes and error fixes before running a batch.",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://agentindex.singingcob512.chatgpt.site/mcp"
     }
-  ]
+  ],
+  "title": "AgentIndex",
+  "repository": {
+    "url": "https://github.com/sowent1216/agentindex",
+    "source": "github"
+  },
+  "websiteUrl": "https://agentindex.singingcob512.chatgpt.site/en/agents"
 }
