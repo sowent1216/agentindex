@@ -198,22 +198,17 @@
    "tagged": 1
   }
  ],
- "catalog_at": "2026-12-16T16:51:08+00:00",
+ "catalog_at": "2026-12-16T17:00:14+00:00",
  "changes": [],
  "drops": [],
- "generated_at": "2026-12-16T16:51:08+00:00",
+ "generated_at": "2026-12-16T17:00:14+00:00",
  "listings": 10163,
  "model_ids": 4286,
  "priced": 9723,
  "providers": 330,
- "router": {
-  "at": "2026-12-16T16:51:08+00:00",
-  "value": 473
- },
  "scope": "Provider listings and distinct ID strings, not verified distinct models. USD per million tokens. Issues exclude pull requests. Keyword hits are not verified failures or fixes. Catalog changes start at first baseline. API specifications are not live tests.",
  "source_urls": [
   "https://models.dev/api.json",
-  "https://openrouter.ai/api/v1/models",
   "https://api.apis.guru/v2/list.json"
  ],
  "sources": {
@@ -242,8 +237,7 @@
   "openai/openai-node:issues": "cached",
   "openai/openai-node:releases": "cached",
   "openai/openai-python:issues": "cached",
-  "openai/openai-python:releases": "cached",
-  "openrouter": "ok"
+  "openai/openai-python:releases": "cached"
  },
  "specs": {
   "at": "2026-12-16T16:42:41+00:00",
