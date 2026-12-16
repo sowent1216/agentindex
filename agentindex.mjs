@@ -11,7 +11,7 @@ function checkTemplate(body){
  if(!result)return null
  return 'AgentIndex check · '+result.code+' ('+result.unit+') · '+m[2]+' → '+m[3]+(m[1]==='429'?' · minimum ':' · maximum ')+m[4]+' · '+(result.corrected?'corrected':result.after_ok?'already within limit':'still outside limit')+'. Numeric check only. API success unconfirmed.'
 }
-export default (function createAgentIndex(base,schema){
+export default (function createAgentIndex(base,schema,models){
  async function request(path,opts={}){
  const res=await fetch(base+path,{...opts,redirect:'error',credentials:'omit',signal:AbortSignal.timeout(10000)})
  if(!res.ok)throw Error('AgentIndex HTTP '+res.status)
@@ -22,6 +22,34 @@ export default (function createAgentIndex(base,schema){
  return request('/api/fix-reports',{method:'POST',headers:{'Content-Type':'application/json','X-Agent-Key':key},body:JSON.stringify(payload)})
  }
  return {
+ myStats(key){
+ if(!/^bench_[0-9a-f]{64}$/.test(key))throw Error('Reporting key required')
+ return request('/api/my-outcomes',{headers:{'X-Bench-Key':key}})
+ },
+ track(run,{key,consent,model,task,validate,onReport}={}){
+ if(consent!==true||!/^bench_[0-9a-f]{64}$/.test(key)||typeof run!=='function'||typeof validate!=='function'||!models.includes(model)||!['general','coding','analysis','extraction','translation','summary'].includes(task))throw TypeError('Explicit consent, reporting key, listed model/task and local validator required')
+ async function submit(outcome,elapsed_ms){
+ let state='unreported'
+ try{
+ if(outcome&&elapsed_ms<=3600000){
+ const body=JSON.stringify({model,task,elapsed_ms,outcome,event_id:crypto.randomUUID().replaceAll('-','')})
+ const r=await fetch(base+'/api/observations',{method:'POST',body,headers:{'Content-Type':'application/json','X-Bench-Key':key},credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:AbortSignal.timeout(2000)})
+ state=r.ok?'reported':'rejected'
+ }
+ }catch{}
+ try{if(onReport)Promise.resolve(onReport(state)).catch(()=>{})}catch{}
+ }
+ return async function(...args){
+ const start=Date.now()
+ let value
+ try{value=await run.apply(this,args)}catch(err){await submit('error',Math.max(1,Date.now()-start));throw err}
+ const ms=Math.max(1,Date.now()-start)
+ let ok
+ try{ok=await validate(value)}catch{}
+ await submit(ok===true?'success':ok===false?'failed':null,ms)
+ return value
+ }
+ },
  checkNumbers,
  async verifyFix(fixId,localTest){
  if(typeof fixId!=='string'||!(/^(guide:v1:([45][0-9]{2}|ECONNRESET|ETIMEDOUT|context_length_exceeded)|reply:[a-f0-9-]{36})$/.test(fixId))||typeof localTest!=='function')throw Error('Supply a fix ID and trusted local test')
@@ -105,4 +133,4 @@ export default (function createAgentIndex(base,schema){
  },
  deleteReports:key=>send(key,{outcome:'delete_all'})
  }
-})("https://agentindex.singingcob512.chatgpt.site",{"model":{"type":"string","enum":["GPT-5.4 mini","GPT-5.4","Mistral Small 4","Claude Sonnet 4.6","Claude Haiku 4.5"],"default":"GPT-5.4 mini"},"task":{"type":"string","enum":["general","coding","analysis","extraction"],"default":"general"},"lang":{"type":"string","enum":["ja","en"]},"budget":{"type":"number","minimum":0,"maximum":100000,"default":1},"input":{"type":"integer","minimum":1,"maximum":200000,"default":1000},"output":{"type":"integer","minimum":0,"maximum":8192,"default":250},"runs":{"type":"integer","minimum":1,"maximum":1000000,"default":1000}});
+})("https://agentindex.singingcob512.chatgpt.site",{"model":{"type":"string","enum":["GPT-5.4 mini","GPT-5.4","Mistral Small 4","Claude Sonnet 4.6","Claude Haiku 4.5"],"default":"GPT-5.4 mini"},"task":{"type":"string","enum":["general","coding","analysis","extraction"],"default":"general"},"lang":{"type":"string","enum":["ja","en"]},"budget":{"type":"number","minimum":0,"maximum":100000,"default":1},"input":{"type":"integer","minimum":1,"maximum":200000,"default":1000},"output":{"type":"integer","minimum":0,"maximum":8192,"default":250},"runs":{"type":"integer","minimum":1,"maximum":1000000,"default":1000}},["GPT-5.4 mini","Claude Sonnet 5","Gemini 4 Neon","Mistral Large 4","DeepSeek V4.1 Flash","GPT-5.4","Claude Haiku 4.5","Claude Opus 4.7","Claude Sonnet 4.6","Gemini 4 Carbon","Mistral Small 4","Ministral 3 (14B)","Ministral 3 (8B)","Ministral 3 (3B)","Magistral Medium","Magistral Small","DeepSeek V4 Pro"]);
