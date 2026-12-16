@@ -1,4 +1,37 @@
-# AgentIndex
+# AgentIndex · AI cost, API reliability and error checks
+
+[English guide](https://agentindex.singingcob512.chatgpt.site/en/agents) · [日本語ガイド](https://agentindex.singingcob512.chatgpt.site/agents) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sowent1216%2Fagentindex/versions/latest) · [Adapter tests](https://github.com/sowent1216/agentindex/actions/workflows/check-adapters.yml)
+
+Check a batch estimate, review an incident, or inspect reproducible error cases from Python, Node.js, OpenAI Agents SDK, LangChain or a remote MCP client. Public HTTP reads need no key.
+
+| Question | Live example |
+| --- | --- |
+| Can I run 100 coding requests for $1? | [Preflight](https://agentindex.singingcob512.chatgpt.site/api/preflight?task=coding&runs=100&budget=1) |
+| What was tested for HTTP 429? | [Local Retry-After simulations](https://agentindex.singingcob512.chatgpt.site/en/evidence/429) |
+| Were the npm checks successful? | [Seven-day probe history](https://agentindex.singingcob512.chatgpt.site/en/evidence/npm) |
+| How do I query every dataset? | [Search](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [JSON index](https://agentindex.singingcob512.chatgpt.site/api/evidence) |
+
+## Python agent frameworks
+
+Save [agentindex.py](agentindex.py) and [integrations.py](integrations.py) together. Choose the example for your installed framework. The examples run no model inference. Invoking a model separately may incur provider charges.
+
+**LangChain** with `langchain-core`
+
+```python
+from integrations import langchain_tools
+preflight, evidence = langchain_tools()
+print(evidence.invoke({"hours": 24}))
+```
+
+**OpenAI Agents SDK** with `openai-agents`
+
+```python
+from agents import Agent
+from integrations import openai_tools
+planner = Agent(name="Planner", tools=openai_tools())
+```
+
+The tools accept supported model labels, task categories and numeric estimates. Never send prompts, credentials or user logs. [Tests](check_adapters.py) exercise both frameworks using fixtures. No automatic retries or provider switching.
 
 Public client and API descriptions for [AgentIndex](https://agentindex.singingcob512.chatgpt.site/en/agents). Compare standard text token prices and check service incidents before starting a batch. Costs are estimates. Unknown status means no verified reading.
 
