@@ -42,3 +42,9 @@ console.log(await ai.myStats(key))
 ```
 
 Only model and task labels, outcome, elapsed time and a random event ID are reported with the reporting credential. Reporting errors do not retry the AI task. Stop by returning to your original function or revoking your key. Contribution scores measure participation, not quality.
+
+## Choose a model
+
+[Compare by task](https://agentindex.singingcob512.chatgpt.site/en/choose) or call `await ai.choose({task:'coding', min_success:90, budget:1, runs:100})`. The recommendation is null without eligible data. Price-only estimates do not guarantee quality. The public minimum is 10 reports from 3 accounts per task and model over 30 days. For a private comparison send your own X-Bench-Key header to /api/my-choice from your server, minimum 5 reports per model and task.
+
+To run five fixed, narrow checks with an existing function that takes a prompt and returns a string, import evaluate from ./evaluate.mjs and call `await evaluate(runAgent,{allowCalls:true})`. This makes five model calls that your provider may bill. Results stay local unless sharing is explicitly configured.
