@@ -1,0 +1,46 @@
+name: AgentIndex public observations
+on:
+  schedule:
+    - cron: '27 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collector.py','.github/workflows/observe.yml']
+permissions:
+  contents: write
+concurrency:
+  group: public-observations
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Restore previous observations
+        run: |
+          if git ls-remote --exit-code --heads origin observations; then
+            git fetch --depth=1 origin observations
+            git restore --source=FETCH_HEAD -- observations
+          fi
+      - name: Collect public metadata
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 collector.py
+      - name: Store only the dataset on the observations branch
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin observations; then
+            git fetch --depth=1 origin observations
+            git reset --mixed FETCH_HEAD
+          else
+            git checkout --orphan collection
+            git rm --cached -r .
+          fi
+          git add -- observations
+          git diff --cached --quiet || git commit -m 'Refresh public catalog and activity metadata'
+          git push origin HEAD:refs/heads/observations
