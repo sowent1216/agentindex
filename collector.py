@@ -16,7 +16,6 @@ repos = ['openai/openai-python','openai/openai-node','anthropics/anthropic-sdk-p
          'mistralai/client-python','huggingface/transformers','langchain-ai/langchain',
          'modelcontextprotocol/python-sdk','modelcontextprotocol/typescript-sdk','ollama/ollama']
 models_url = 'https://models.dev/api.json'
-router_url = 'https://openrouter.ai/api/v1/models'
 spec_url = 'https://api.apis.guru/v2/list.json'
 sources = {}
 def fetch(url):
@@ -85,7 +84,6 @@ def run():
         events=(list(price_changes(prior,rows))+events)[:5000]
         write('changes.json',events)
         write('catalog.json',rows)
-    router=get('openrouter',router_url,lambda d:len(set(m['id'] for m in d['data'])),prev.get('router',{}))
     specs=get('apis.guru',spec_url,lambda d:len(d) if isinstance(d,dict) else 0,prev.get('specs',{}),True)
     archive=read('activity.json',{})
     for repo in repos:
@@ -115,9 +113,9 @@ def run():
     cuts=[x for x in events if x[3] in ('input','output') and x[4]>x[5]]
     summary={'generated_at':stamp,'catalog_at':catalog['at'],'listings':len(rows),'model_ids':len(set(x[1] for x in rows)),
         'priced':sum(x[2]!=None and x[3]!=None for x in rows),'providers':len(counts),'top':counts.most_common(20),
-        'router':router,'specs':specs,'activity':dev,'topics':labels.most_common(),'sources':sources,
+        'specs':specs,'activity':dev,'topics':labels.most_common(),'sources':sources,
         'changes':events[:40],'drops':sorted(cuts,key=lambda x:x[5]/x[4])[:15],
-        'source_urls':[models_url,router_url,spec_url],
+        'source_urls':[models_url,spec_url],
         'scope':'Provider listings and distinct ID strings, not verified distinct models. USD per million tokens. Issues exclude pull requests. Keyword hits are not verified failures or fixes. Catalog changes start at first baseline. API specifications are not live tests.'}
     write('summary.json',summary)
     print('RESULT',len(rows),len(counts),sum(x['closed'] for x in dev),sum(x['releases'] for x in dev),sources)
