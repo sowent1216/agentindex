@@ -1,0 +1,356 @@
+{
+ "activity": [
+  {
+   "closed": 6,
+   "examples": [],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "openai/openai-python",
+   "tagged": 0
+  },
+  {
+   "closed": 7,
+   "examples": [],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "openai/openai-node",
+   "tagged": 0
+  },
+  {
+   "closed": 46,
+   "examples": [
+    [
+     1790,
+     [
+      "400"
+     ]
+    ],
+    [
+     1919,
+     [
+      "timeout"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "anthropics/anthropic-sdk-python",
+   "tagged": 2
+  },
+  {
+   "closed": 38,
+   "examples": [
+    [
+     1308,
+     [
+      "timeout"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "anthropics/anthropic-sdk-typescript",
+   "tagged": 1
+  },
+  {
+   "closed": 15,
+   "examples": [
+    [
+     3329,
+     [
+      "timeout"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "googleapis/python-genai",
+   "tagged": 1
+  },
+  {
+   "closed": 3,
+   "examples": [],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "googleapis/js-genai",
+   "tagged": 0
+  },
+  {
+   "closed": 35,
+   "examples": [
+    [
+     441,
+     [
+      "404"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "mistralai/client-python",
+   "tagged": 1
+  },
+  {
+   "closed": 22,
+   "examples": [],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "huggingface/transformers",
+   "tagged": 0
+  },
+  {
+   "closed": 14,
+   "examples": [
+    [
+     42396,
+     [
+      "400"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "langchain-ai/langchain",
+   "tagged": 1
+  },
+  {
+   "closed": 38,
+   "examples": [
+    [
+     3769,
+     [
+      "401"
+     ]
+    ],
+    [
+     3103,
+     [
+      "401",
+      "403"
+     ]
+    ],
+    [
+     3855,
+     [
+      "400"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "modelcontextprotocol/python-sdk",
+   "tagged": 5
+  },
+  {
+   "closed": 40,
+   "examples": [
+    [
+     2250,
+     [
+      "timeout"
+     ]
+    ],
+    [
+     2783,
+     [
+      "401",
+      "403",
+      "404"
+     ]
+    ],
+    [
+     2816,
+     [
+      "timeout"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "modelcontextprotocol/typescript-sdk",
+   "tagged": 3
+  },
+  {
+   "closed": 18,
+   "examples": [
+    [
+     15107,
+     [
+      "timeout"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-16T16:42:41+00:00",
+   "release_at": "2026-12-16T16:42:41+00:00",
+   "releases": 50,
+   "repo": "ollama/ollama",
+   "tagged": 1
+  }
+ ],
+ "catalog_at": "2026-12-16T16:42:41+00:00",
+ "changes": [],
+ "drops": [],
+ "generated_at": "2026-12-16T16:42:41+00:00",
+ "listings": 10163,
+ "model_ids": 4286,
+ "priced": 9723,
+ "providers": 330,
+ "router": {
+  "at": "2026-12-16T16:42:41+00:00",
+  "value": 473
+ },
+ "scope": "Provider listings and distinct ID strings, not verified distinct models. USD per million tokens. Issues exclude pull requests. Keyword hits are not verified failures or fixes. Catalog changes start at first baseline. API specifications are not live tests.",
+ "source_urls": [
+  "https://models.dev/api.json",
+  "https://openrouter.ai/api/v1/models",
+  "https://api.apis.guru/v2/list.json"
+ ],
+ "sources": {
+  "anthropics/anthropic-sdk-python:issues": "ok",
+  "anthropics/anthropic-sdk-python:releases": "ok",
+  "anthropics/anthropic-sdk-typescript:issues": "ok",
+  "anthropics/anthropic-sdk-typescript:releases": "ok",
+  "apis.guru": "ok",
+  "googleapis/js-genai:issues": "ok",
+  "googleapis/js-genai:releases": "ok",
+  "googleapis/python-genai:issues": "ok",
+  "googleapis/python-genai:releases": "ok",
+  "huggingface/transformers:issues": "ok",
+  "huggingface/transformers:releases": "ok",
+  "langchain-ai/langchain:issues": "ok",
+  "langchain-ai/langchain:releases": "ok",
+  "mistralai/client-python:issues": "ok",
+  "mistralai/client-python:releases": "ok",
+  "modelcontextprotocol/python-sdk:issues": "ok",
+  "modelcontextprotocol/python-sdk:releases": "ok",
+  "modelcontextprotocol/typescript-sdk:issues": "ok",
+  "modelcontextprotocol/typescript-sdk:releases": "ok",
+  "models.dev": "ok",
+  "ollama/ollama:issues": "ok",
+  "ollama/ollama:releases": "ok",
+  "openai/openai-node:issues": "ok",
+  "openai/openai-node:releases": "ok",
+  "openai/openai-python:issues": "ok",
+  "openai/openai-python:releases": "ok",
+  "openrouter": "ok"
+ },
+ "specs": {
+  "at": "2026-12-16T16:42:41+00:00",
+  "value": 2529
+ },
+ "top": [
+  [
+   "nano-gpt",
+   610
+  ],
+  [
+   "llmgateway-providers",
+   522
+  ],
+  [
+   "kilo",
+   463
+  ],
+  [
+   "vercel",
+   425
+  ],
+  [
+   "openrouter",
+   370
+  ],
+  [
+   "edenai",
+   270
+  ],
+  [
+   "llmgateway",
+   226
+  ],
+  [
+   "merge-gateway",
+   223
+  ],
+  [
+   "amazon-bedrock",
+   221
+  ],
+  [
+   "requesty",
+   213
+  ],
+  [
+   "concentrate",
+   167
+  ],
+  [
+   "opencode",
+   155
+  ],
+  [
+   "aihubmix",
+   148
+  ],
+  [
+   "orcarouter",
+   142
+  ],
+  [
+   "poe",
+   139
+  ],
+  [
+   "aimlapi",
+   137
+  ],
+  [
+   "venice",
+   131
+  ],
+  [
+   "302ai",
+   127
+  ],
+  [
+   "cortecs",
+   117
+  ],
+  [
+   "huggingface",
+   111
+  ]
+ ],
+ "topics": [
+  [
+   "timeout",
+   7
+  ],
+  [
+   "400",
+   3
+  ],
+  [
+   "404",
+   3
+  ],
+  [
+   "401",
+   3
+  ],
+  [
+   "403",
+   2
+  ]
+ ]
+}
