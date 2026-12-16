@@ -1,0 +1,49 @@
+name: Publish AgentIndex remote MCP metadata
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/list-remote.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  register:
+    if: github.repository == 'sowent1216/agentindex' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Verify public metadata and check existing listing
+        id: check
+        run: |
+          set -euo pipefail
+          jq -e '.name == "io.github.sowent1216/agentindex" and .version == "1.1.0" and .remotes[0].url == "https://agentindex.singingcob512.chatgpt.site/mcp" and (.remotes|length)==1 and .packages==null' server.json
+          api='https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sowent1216%2Fagentindex/versions/latest'
+          code=$(curl -sS --retry 2 --max-time 25 -o existing.json -w '%{http_code}' "$api")
+          if [ "$code" = 200 ]; then
+            jq -e '.server.name=="io.github.sowent1216/agentindex" and .server.remotes[0].url=="https://agentindex.singingcob512.chatgpt.site/mcp"' existing.json
+            echo "existing=true" >> "$GITHUB_OUTPUT"
+          elif [ "$code" != 404 ]; then echo "Registry lookup returned $code"; exit 1; fi
+      - name: Install cosign
+        if: steps.check.outputs.existing != 'true'
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6
+      - name: Publish remote listing via GitHub OIDC
+        if: steps.check.outputs.existing != 'true'
+        run: |
+          set -euo pipefail
+          tag=v1.8.1
+          archive=mcp-publisher_linux_amd64.tar.gz
+          url="https://github.com/modelcontextprotocol/registry/releases/download/$tag/$archive"
+          curl -fsSL --retry 2 -o "$archive" "$url"
+          curl -fsSL --retry 2 -o bundle.json "$url.sigstore.json"
+          cosign verify-blob --bundle bundle.json --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/$tag" --certificate-oidc-issuer "https://token.actions.githubusercontent.com" "$archive"
+          tar xzf "$archive" mcp-publisher
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
+      - name: Confirm published listing
+        run: |
+          set -euo pipefail
+          curl -fsS --retry 3 --retry-all-errors 'https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sowent1216%2Fagentindex/versions/latest' | jq -e '.server.name=="io.github.sowent1216/agentindex" and .server.remotes[0].url=="https://agentindex.singingcob512.chatgpt.site/mcp"'
