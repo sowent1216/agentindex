@@ -1123,6 +1123,41 @@
           }
         }
       }
+    },
+    "/api/outcomes": {
+      "get": {
+        "operationId": "trial_outcomes",
+        "description": "Read first-attempt operator test scores, public API probes and deterministic checks separately. Not model rankings.",
+        "parameters": [
+          {
+            "name": "hours",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 720
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameters"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        }
+      }
     }
   }
 }
