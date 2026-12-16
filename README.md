@@ -53,7 +53,7 @@ To run five fixed, narrow checks with an existing function that takes a prompt a
 
 [Browse the catalog](https://agentindex.singingcob512.chatgpt.site/en/catalog) · [JSON search](https://agentindex.singingcob512.chatgpt.site/api/catalog?search=claude) · [Data branch](https://github.com/sowent1216/agentindex/tree/observations/observations)
 
-The collector runs every six hours at 00:27, 06:27, 12:27 and 18:27 UTC, subject to GitHub scheduling delays. It reads Models.dev and counts OpenRouter IDs. Daily it checks APIs.guru catalog coverage and samples the latest 100 updated closed issues (excluding pull requests) and 50 releases from each listed public SDK repository. Empty or failed sources may retain previous records. No paid inference runs. No issue bodies, titles, or usernames are stored.
+The collector runs every six hours at 00:27, 06:27, 12:27 and 18:27 UTC, subject to GitHub scheduling delays. It reads Models.dev. Daily it checks APIs.guru catalog coverage and samples the latest 100 updated closed issues (excluding pull requests) and 50 releases from each listed public SDK repository. Empty or failed sources may retain previous records. No paid inference runs. No issue bodies, titles, or usernames are stored.
 
 - catalog.json rows contain provider ID, model ID, input and output USD per million tokens, context limit, output limit, status. Listings can overlap. Missing rates are null. See NOTICE.txt for the Models.dev MIT license.
 - changes.json compares consecutive successful catalogs and retains up to 5,000 value changes. The first import establishes the baseline. Provider coverage and prices are not guaranteed.
