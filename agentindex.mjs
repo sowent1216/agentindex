@@ -88,7 +88,7 @@ export default (function createAgentIndex(base,schema,models){
  .then(async r=>{
  if(!r.ok)throw Error()
  const d=await r.json()
- return path.startsWith('/api/preflight')?{decision:d.decision,flags:d.current.flags,alternative:d.alternative}:{code:path.split('=')[1],guides:d.items.length,url:base+path}
+ return path.startsWith('/api/preflight')?{decision:d.decision,flags:d.current.flags,risk:d.current.risk,recovery:d.recovery,alternative:d.alternative}:{code:path.split('=')[1],guides:d.items.length,url:base+path}
  }).catch(()=>({unavailable:true}))
  entry={until:Date.now()+300000,value}
  cache.set(path,entry)
@@ -130,6 +130,12 @@ export default (function createAgentIndex(base,schema,models){
  },
  status:()=>request('/api/status'),
  history:(hours=24)=>request('/api/monitor?hours='+encodeURIComponent(hours)),
+ async reliability(hours=24){
+ if(!Number.isInteger(hours)||hours<1||hours>168)throw Error('Invalid hours')
+ const h=await request('/api/monitor?hours='+hours)
+ return {hours,stale:h.stale,checked_at:h.latest?.checked_at??null,checks:h.checks}
+ },
+ async registryUpdates(){return (await request('/api/catalog')).registry_watch??null},
  async preflight(options={}){
  if(Object.keys(options).some(k=>!['task','budget','input','output','runs','model'].includes(k)))throw Error('Unsupported input')
  return request('/api/preflight?'+new URLSearchParams(options))
