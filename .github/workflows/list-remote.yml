@@ -25,7 +25,10 @@ jobs:
           code=$(curl -sS --retry 2 --max-time 25 -o existing.json -w '%{http_code}' "$api")
           if [ "$code" = 200 ]; then
             jq -e '.server.name=="io.github.sowent1216/agentindex" and .server.remotes[0].url=="https://agentindex.singingcob512.chatgpt.site/mcp"' existing.json
-            echo "existing=true" >> "$GITHUB_OUTPUT"
+            jq -r '.server.version' existing.json
+            if ! jq -e '.server.version=="1.0.0" and ._meta["io.modelcontextprotocol.registry/official"].status=="active"' existing.json; then
+              echo "existing=true" >> "$GITHUB_OUTPUT"
+            fi
           elif [ "$code" != 404 ]; then echo "Registry lookup returned $code"; exit 1; fi
       - name: Install cosign
         if: steps.check.outputs.existing != 'true'
@@ -43,7 +46,8 @@ jobs:
           tar xzf "$archive" mcp-publisher
           ./mcp-publisher login github-oidc
           ./mcp-publisher publish
-      - name: Confirm published listing
+      - name: Confirm published listing and report version
         run: |
           set -euo pipefail
-          curl -fsS --retry 3 --retry-all-errors 'https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sowent1216%2Fagentindex/versions/latest' | jq -e '.server.name=="io.github.sowent1216/agentindex" and .server.remotes[0].url=="https://agentindex.singingcob512.chatgpt.site/mcp"'
+          curl -fsS --retry 3 --retry-all-errors 'https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sowent1216%2Fagentindex/versions/latest' | tee listing.json | jq -e '.server.name=="io.github.sowent1216/agentindex" and .server.remotes[0].url=="https://agentindex.singingcob512.chatgpt.site/mcp"'
+          jq -r '.server.version, .server.websiteUrl' listing.json
