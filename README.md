@@ -48,3 +48,14 @@ Only model and task labels, outcome, elapsed time and a random event ID are repo
 [Compare by task](https://agentindex.singingcob512.chatgpt.site/en/choose) or call `await ai.choose({task:'coding', min_success:90, budget:1, runs:100})`. The recommendation is null without eligible data. Price-only estimates do not guarantee quality. The public minimum is 10 reports from 3 accounts per task and model over 30 days. For a private comparison send your own X-Bench-Key header to /api/my-choice from your server, minimum 5 reports per model and task.
 
 To run five fixed, narrow checks with an existing function that takes a prompt and returns a string, import evaluate from ./evaluate.mjs and call `await evaluate(runAgent,{allowCalls:true})`. This makes five model calls that your provider may bill. Results stay local unless sharing is explicitly configured.
+
+## Public observation archive
+
+[Browse the catalog](https://agentindex.singingcob512.chatgpt.site/en/catalog) · [JSON search](https://agentindex.singingcob512.chatgpt.site/api/catalog?search=claude) · [Data branch](https://github.com/sowent1216/agentindex/tree/observations/observations)
+
+The collector runs hourly at minute 27 UTC, subject to GitHub scheduling delays. It reads Models.dev and counts OpenRouter IDs. Daily it checks APIs.guru catalog coverage and samples the latest 100 updated closed issues (excluding pull requests) and 50 releases from each listed public SDK repository. Empty or failed sources may retain previous records. No paid inference runs. No issue bodies, titles, or usernames are stored.
+
+- catalog.json rows contain provider ID, model ID, input and output USD per million tokens, context limit, output limit, status. Listings can overlap. Missing rates are null. See NOTICE.txt for the Models.dev MIT license.
+- changes.json compares consecutive successful catalogs and retains up to 5,000 value changes. The first import establishes the baseline. Provider coverage and prices are not guaranteed.
+- activity.json stores up to 1,000 records per repository and category. Issue keywords are heuristics. Closed issues are not evidence that a fix worked. Release dates and issue dates are UTC. The data branch retains snapshot history.
+- summary.json includes source freshness, availability and counts. Catalog coverage is separate from model evaluation and endpoint probes.
