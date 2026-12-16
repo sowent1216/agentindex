@@ -953,7 +953,7 @@
     "/api/monitor": {
       "get": {
         "operationId": "monitor_history",
-        "description": "Read saved hourly provider, catalog, public API and synthetic test history. Excludes unverified results from rates.",
+        "description": "Read monitor checks.simulation_rates and response_changes alongside provider and API history. Excludes unverified results from rates.",
         "parameters": [
           {
             "name": "hours",
@@ -988,7 +988,7 @@
     "/api/preflight": {
       "get": {
         "operationId": "preflight",
-        "description": "Review budget, provider incidents, context, observed work results and alternative models. No execution.",
+        "description": "Review risk level, budget, provider incidents, context and recovery candidate before a batch. No execution.",
         "parameters": [
           {
             "name": "model",
@@ -1279,7 +1279,7 @@
     "/api/catalog": {
       "get": {
         "operationId": "search_catalog",
-        "description": "Search provider listings by model ID, with USD rates per million tokens, or get catalog and SDK activity totals. Listings are not live tests.",
+        "description": "Read registry_watch for public API version changes, search provider listings by model ID, with USD rates per million tokens, or get catalog and SDK activity totals. Listings are not live tests.",
         "parameters": [
           {
             "name": "search",
