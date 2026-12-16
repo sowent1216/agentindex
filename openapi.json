@@ -844,7 +844,8 @@
                 "analysis",
                 "extraction",
                 "translation",
-                "summary"
+                "summary",
+                "recovery"
               ]
             }
           },
@@ -1136,6 +1137,122 @@
               "type": "integer",
               "minimum": 1,
               "maximum": 720
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameters"
+          },
+          "503": {
+            "description": "Temporarily unavailable"
+          }
+        }
+      }
+    },
+    "/api/choose": {
+      "get": {
+        "operationId": "choose_for_task",
+        "description": "Choose by task-specific self-reported success, price, provider status and response time. Price-only fallback is not a recommendation. No execution.",
+        "parameters": [
+          {
+            "name": "task",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "general",
+                "coding",
+                "analysis",
+                "extraction",
+                "translation",
+                "summary",
+                "recovery"
+              ],
+              "default": "coding"
+            }
+          },
+          {
+            "name": "input",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200000,
+              "default": 1000
+            }
+          },
+          {
+            "name": "output",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 8192,
+              "default": 250
+            }
+          },
+          {
+            "name": "runs",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000,
+              "default": 100
+            }
+          },
+          {
+            "name": "budget",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100000,
+              "default": 1
+            }
+          },
+          {
+            "name": "min_success",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100,
+              "default": 90
+            }
+          },
+          {
+            "name": "max_ms",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3600000,
+              "default": 0
+            }
+          },
+          {
+            "name": "priority",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "cost",
+                "success",
+                "speed"
+              ],
+              "default": "cost"
             }
           }
         ],
