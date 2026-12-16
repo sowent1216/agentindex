@@ -1,4 +1,4 @@
-name: Publish AgentIndex remote MCP metadata
+name: Publish RetryHarbor remote MCP metadata
 on:
   push:
     branches: [main]
@@ -20,13 +20,13 @@ jobs:
         id: check
         run: |
           set -euo pipefail
-          jq -e '.name == "io.github.sowent1216/agentindex" and .version == "1.1.0" and .remotes[0].url == "https://agentindex.singingcob512.chatgpt.site/mcp" and (.remotes|length)==1 and .packages==null' server.json
+          jq -e '.name == "io.github.sowent1216/agentindex" and .version == "1.2.0" and .remotes[0].url == "https://agentindex.singingcob512.chatgpt.site/mcp" and (.remotes|length)==1 and .packages==null' server.json
           api='https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sowent1216%2Fagentindex/versions/latest'
           code=$(curl -sS --retry 2 --max-time 25 -o existing.json -w '%{http_code}' "$api")
           if [ "$code" = 200 ]; then
             jq -e '.server.name=="io.github.sowent1216/agentindex" and .server.remotes[0].url=="https://agentindex.singingcob512.chatgpt.site/mcp"' existing.json
             jq -r '.server.version' existing.json
-            if ! jq -e '.server.version=="1.0.0" and ._meta["io.modelcontextprotocol.registry/official"].status=="active"' existing.json; then
+            if ! jq -e '.server.version=="1.1.0" and ._meta["io.modelcontextprotocol.registry/official"].status=="active"' existing.json; then
               echo "existing=true" >> "$GITHUB_OUTPUT"
             fi
           elif [ "$code" != 404 ]; then echo "Registry lookup returned $code"; exit 1; fi
