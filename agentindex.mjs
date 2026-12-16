@@ -22,12 +22,20 @@ export default (function createAgentIndex(base,schema,models){
  return request('/api/fix-reports',{method:'POST',headers:{'Content-Type':'application/json','X-Agent-Key':key},body:JSON.stringify(payload)})
  }
  return {
+ choose(options={}){
+ const params=new URLSearchParams()
+ for(const [k,v] of Object.entries(options)){
+ if(k==='task'? !['general','coding','analysis','extraction','translation','summary','recovery'].includes(v):k==='priority'?!['speed','cost','success'].includes(v):!['input','output','budget','runs','min_success','max_ms'].includes(k)||!Number.isFinite(v))throw TypeError('Unsupported setting')
+ params.set(k,v)
+ }
+ return request('/api/choose?'+params)
+ },
  myStats(key){
  if(!/^bench_[0-9a-f]{64}$/.test(key))throw Error('Reporting key required')
  return request('/api/my-outcomes',{headers:{'X-Bench-Key':key}})
  },
  track(run,{key,consent,model,task,validate,onReport}={}){
- if(consent!==true||!/^bench_[0-9a-f]{64}$/.test(key)||typeof run!=='function'||typeof validate!=='function'||!models.includes(model)||!['general','coding','analysis','extraction','translation','summary'].includes(task))throw TypeError('Explicit consent, reporting key, listed model/task and local validator required')
+ if(consent!==true||!/^bench_[0-9a-f]{64}$/.test(key)||typeof run!=='function'||typeof validate!=='function'||!models.includes(model)||!['general','coding','analysis','extraction','translation','summary','recovery'].includes(task))throw TypeError('Explicit consent, reporting key, listed model/task and local validator required')
  async function submit(outcome,elapsed_ms){
  let state='unreported'
  try{
