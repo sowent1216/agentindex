@@ -1,0 +1,26 @@
+{
+  "name": "retryharbor",
+  "version": "1.2.0",
+  "description": "LLM risk checks, incident history and reproducible error fixes",
+  "type": "module",
+  "exports": "./retryharbor.mjs",
+  "main": "./retryharbor.mjs",
+  "files": [
+    "agentindex.mjs",
+    "retryharbor.mjs"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sowent1216/agentindex.git"
+  },
+  "keywords": [
+    "mcp",
+    "api-monitoring",
+    "llm",
+    "retry",
+    "ai-agents"
+  ]
+}
