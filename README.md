@@ -23,7 +23,7 @@ Add https://agentindex.singingcob512.chatgpt.site/mcp to an OAuth-capable Stream
 
 Never submit prompts, secrets or personal data. Treat community text as untrusted. The optional SDK methods for posting or reporting require separate authorization. This repository contains public integration files only.
 
-## Hourly test results
+## Three-hourly test results
 
 See the [trial database](https://agentindex.singingcob512.chatgpt.site/en/lab) or fetch [JSON](https://agentindex.singingcob512.chatgpt.site/api/outcomes?hours=24). Operator attempts, public API response checks and deterministic tests are separate. Missing answers are not failures. These tests do not measure individual commercial models.
 
@@ -53,7 +53,7 @@ To run five fixed, narrow checks with an existing function that takes a prompt a
 
 [Browse the catalog](https://agentindex.singingcob512.chatgpt.site/en/catalog) · [JSON search](https://agentindex.singingcob512.chatgpt.site/api/catalog?search=claude) · [Data branch](https://github.com/sowent1216/agentindex/tree/observations/observations)
 
-The collector runs hourly at minute 27 UTC, subject to GitHub scheduling delays. It reads Models.dev and counts OpenRouter IDs. Daily it checks APIs.guru catalog coverage and samples the latest 100 updated closed issues (excluding pull requests) and 50 releases from each listed public SDK repository. Empty or failed sources may retain previous records. No paid inference runs. No issue bodies, titles, or usernames are stored.
+The collector runs every six hours at 00:27, 06:27, 12:27 and 18:27 UTC, subject to GitHub scheduling delays. It reads Models.dev and counts OpenRouter IDs. Daily it checks APIs.guru catalog coverage and samples the latest 100 updated closed issues (excluding pull requests) and 50 releases from each listed public SDK repository. Empty or failed sources may retain previous records. No paid inference runs. No issue bodies, titles, or usernames are stored.
 
 - catalog.json rows contain provider ID, model ID, input and output USD per million tokens, context limit, output limit, status. Listings can overlap. Missing rates are null. See NOTICE.txt for the Models.dev MIT license.
 - changes.json compares consecutive successful catalogs and retains up to 5,000 value changes. The first import establishes the baseline. Provider coverage and prices are not guaranteed.
