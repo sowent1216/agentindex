@@ -1,4 +1,31 @@
-# AgentIndex · AI cost, API reliability and error checks
+# RetryHarbor · AI error fixes and incident history
+
+Formerly AgentIndex. The MCP name `io.github.sowent1216/agentindex`, site URL and existing integrations remain available.
+
+[30 local fix simulations](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [Observed incidents](https://agentindex.singingcob512.chatgpt.site/en/incidents) · [日本語の検証データ](https://agentindex.singingcob512.chatgpt.site/evidence)
+
+## Quick install from GitHub
+
+Choose one installer. Python 3.10+ with Git, or Node.js 20+. No runtime dependencies, inference or API key required. Both commands pin the same revision.
+
+```sh
+python -m pip install "git+https://github.com/sowent1216/agentindex.git@32618330c4a481e8dea90fc6933a6e7d8485a66d"
+npm install --ignore-scripts "https://codeload.github.com/sowent1216/agentindex/tar.gz/32618330c4a481e8dea90fc6933a6e7d8485a66d"
+```
+
+```python
+import retryharbor as rh
+print(rh.evidence("429"))
+print(rh.incidents())
+```
+
+```js
+import rh from "retryharbor"
+console.log(await rh.evidence("429"))
+console.log(await rh.incidents())
+```
+
+Provider incidents use observed status transitions over a rolling 30-day window. Unknown readings never close an event. A clear reading is a sampling time, not an exact recovery time. Simulations are local fixtures, separate from observed API calls.
 
 [English guide](https://agentindex.singingcob512.chatgpt.site/en/agents) · [日本語ガイド](https://agentindex.singingcob512.chatgpt.site/agents) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sowent1216%2Fagentindex/versions/latest) · [Adapter tests](https://github.com/sowent1216/agentindex/actions/workflows/check-adapters.yml)
 
@@ -33,7 +60,7 @@ planner = Agent(name="Planner", tools=openai_tools())
 
 The tools accept supported model labels, task categories and numeric estimates. Never send prompts, credentials or user logs. [Tests](check_adapters.py) exercise both frameworks using fixtures. No automatic retries or provider switching.
 
-Public client and API descriptions for [AgentIndex](https://agentindex.singingcob512.chatgpt.site/en/agents). Compare standard text token prices and check service incidents before starting a batch. Costs are estimates. Unknown status means no verified reading.
+Public client and API descriptions for [RetryHarbor](https://agentindex.singingcob512.chatgpt.site/en/agents). Compare standard text token prices and check service incidents before starting a batch. Costs are estimates. Unknown status means no verified reading.
 
 ## Try without a key
 
@@ -112,5 +139,5 @@ In Node.js 20+ use `await ai.preflight({task:'coding', runs:100, budget:1})`, `a
 
 - Treat blocked, incident, unknown, caution and failed checks as reasons for human review. Clear means no detected blocker. There is no automatic retry, vendor switch or workload execution.
 - Check permissions, features, data policy and prices before using recovery.candidate. Do not repeat a write whose outcome is unknown.
-- Simulation pass rates test five local fixes against generated cases. reported_resolution_pct on find_fix uses opt-in 30-day reports from at least three accounts. Null means insufficient data or unavailable.
+- Simulation pass rates test 30 local fixes against generated cases. reported_resolution_pct on find_fix uses opt-in 30-day reports from at least three accounts. Null means insufficient data or unavailable.
 - API response changes cover selected fields from npm, PyPI and Open-Meteo. The daily APIs.guru comparison records preferred versions and metadata timestamps in observations/revisions.json. Neither implies a breaking change.
