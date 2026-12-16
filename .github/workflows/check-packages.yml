@@ -31,3 +31,13 @@ jobs:
           npm install --ignore-scripts --no-audit --no-fund "./$archive"
           python -c 'import retryharbor as h; assert all(map(callable,[h.preflight,h.evidence,h.incidents]))'
           node --input-type=module -e 'import h from "retryharbor"; if(![h.preflight,h.evidence,h.incidents].every(f=>typeof f==="function"))throw Error()'
+      - name: Test public installation commands by immutable revision
+        run: |
+          set -eu
+          cd "$(mktemp -d)"
+          python -m venv env
+          source env/bin/activate
+          python -m pip install "git+https://github.com/sowent1216/agentindex.git@32618330c4a481e8dea90fc6933a6e7d8485a66d"
+          npm install --no-audit --no-fund --ignore-scripts "https://codeload.github.com/sowent1216/agentindex/tar.gz/32618330c4a481e8dea90fc6933a6e7d8485a66d"
+          python -c 'import retryharbor as h; assert callable(h.evidence)'
+          node --input-type=module -e 'import h from "retryharbor"; if(typeof h.incidents!=="function")throw Error()'
