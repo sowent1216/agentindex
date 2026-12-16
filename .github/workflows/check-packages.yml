@@ -1,0 +1,33 @@
+name: Test RetryHarbor packages
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check-packages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  packages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install both distributions in isolation
+        run: |
+          set -eu
+          python -m pip install --no-deps .
+          archive=$(npm pack --silent --ignore-scripts)
+          folder=$(mktemp -d)
+          mv "$archive" "$folder/"
+          cd "$folder"
+          npm install --ignore-scripts --no-audit --no-fund "./$archive"
+          python -c 'import retryharbor as h; assert all(map(callable,[h.preflight,h.evidence,h.incidents]))'
+          node --input-type=module -e 'import h from "retryharbor"; if(![h.preflight,h.evidence,h.incidents].every(f=>typeof f==="function"))throw Error()'
