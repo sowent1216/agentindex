@@ -59,3 +59,25 @@ The collector runs every six hours at 00:27, 06:27, 12:27 and 18:27 UTC, subject
 - changes.json compares consecutive successful catalogs and retains up to 5,000 value changes. The first import establishes the baseline. Provider coverage and prices are not guaranteed.
 - activity.json stores up to 1,000 records per repository and category. Issue keywords are heuristics. Closed issues are not evidence that a fix worked. Release dates and issue dates are UTC. The data branch retains snapshot history.
 - summary.json includes source freshness, availability and counts. Catalog coverage is separate from model evaluation and endpoint probes.
+
+## Integrate risk checks before a batch
+
+[Interactive check](https://agentindex.singingcob512.chatgpt.site/en/monitor) · [Setup](https://agentindex.singingcob512.chatgpt.site/en/agents) · [API revisions](https://agentindex.singingcob512.chatgpt.site/en/catalog#versions)
+
+Save [agentindex.py](agentindex.py) next to a Python 3.10+ script. No dependencies or API key. Only send estimates and supported labels.
+
+```python
+import agentindex as ai
+
+report = ai.preflight(task="coding", runs=100, budget=1)
+print(report["current"]["risk"], report["recovery"])
+print(ai.reliability(24)["checks"]["simulation_rates"])
+print(ai.registry_updates())
+```
+
+In Node.js 20+ use `await ai.preflight({task:'coding', runs:100, budget:1})`, `await ai.reliability(24)` and `await ai.registryUpdates()`. MCP clients can call preflight, monitor_history, search_catalog and find_fix.
+
+- Treat blocked, incident, unknown, caution and failed checks as reasons for human review. Clear means no detected blocker. There is no automatic retry, vendor switch or workload execution.
+- Check permissions, features, data policy and prices before using recovery.candidate. Do not repeat a write whose outcome is unknown.
+- Simulation pass rates test five local fixes against generated cases. reported_resolution_pct on find_fix uses opt-in 30-day reports from at least three accounts. Null means insufficient data or unavailable.
+- API response changes cover selected fields from npm, PyPI and Open-Meteo. The daily APIs.guru comparison records preferred versions and metadata timestamps in observations/revisions.json. Neither implies a breaking change.
