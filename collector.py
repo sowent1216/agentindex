@@ -1,4 +1,4 @@
-"""Hourly catalog sync and daily public development activity, Python 3.11+."""
+"""Six-hour catalog sync and daily public development activity, Python 3.11+."""
 import datetime as dt
 import json, math, os, re, sys, time
 from pathlib import Path
@@ -68,6 +68,27 @@ def issues(items):
     return [[x['number'],x['created_at'][:10],x['closed_at'][:10],x.get('state_reason'),
         sorted(set(re.findall(r'(?<![0-9])(?:400|401|403|404|408|413|422|429|500|502|503|504)(?![0-9])|timeout|rate limit|context length|invalid json',x['title'].lower())))]
         for x in items if 'pull_request' not in x and x.get('closed_at')]
+def registry(data):
+    versions = {}
+    for name, meta in data.items():
+        if not re.fullmatch(r'[a-zA-Z0-9._:/-]{1,160}',name): continue
+        key = meta.get('preferred')
+        if not isinstance(key,str) or len(key)>100: continue
+        record = meta.get('versions',{}).get(key,{})
+        versions[name]=[key,str(record.get('updated') or '')[:40]]
+    prior = read('versions.json',{})
+    if len(versions)<max(100,len(prior)*.8): raise ValueError('incomplete registry')
+    changes = read('revisions.json',[])
+    new = []
+    if prior:
+        for name in sorted(set(prior)|set(versions)):
+            a,b = prior.get(name),versions.get(name)
+            if a==b: continue
+            kind = 'listed' if not a else 'unlisted' if not b else 'preferred_version' if a[0]!=b[0] else 'metadata'
+            new.append([stamp,name,kind,a,b])
+    write('versions.json',versions)
+    write('revisions.json',(new+changes)[:2000])
+    return len(data)
 def run():
     (root/'NOTICE.txt').write_text("Catalog source https://models.dev/api.json\nMIT License\n\nCopyright (c) 2025 models.dev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n")
     prev=read('summary.json',{})
@@ -84,7 +105,7 @@ def run():
         events=(list(price_changes(prior,rows))+events)[:5000]
         write('changes.json',events)
         write('catalog.json',rows)
-    specs=get('apis.guru',spec_url,lambda d:len(d) if isinstance(d,dict) else 0,prev.get('specs',{}),True)
+    specs=get('apis.guru',spec_url,registry,prev.get('specs',{}),(root/'versions.json').exists())
     archive=read('activity.json',{})
     for repo in repos:
         base='https://api.github.com/repos/'+repo
@@ -113,7 +134,7 @@ def run():
     cuts=[x for x in events if x[3] in ('input','output') and x[4]>x[5]]
     summary={'generated_at':stamp,'catalog_at':catalog['at'],'listings':len(rows),'model_ids':len(set(x[1] for x in rows)),
         'priced':sum(x[2]!=None and x[3]!=None for x in rows),'providers':len(counts),'top':counts.most_common(20),
-        'specs':specs,'activity':dev,'topics':labels.most_common(),'sources':sources,
+        'registry_watch':{'tracked':len(read('versions.json',{})),'recent':read('revisions.json',[])[:20]},'specs':specs,'activity':dev,'topics':labels.most_common(),'sources':sources,
         'changes':events[:40],'drops':sorted(cuts,key=lambda x:x[5]/x[4])[:15],
         'source_urls':[models_url,spec_url],
         'scope':'Provider listings and distinct ID strings, not verified distinct models. USD per million tokens. Issues exclude pull requests. Keyword hits are not verified failures or fixes. Catalog changes start at first baseline. API specifications are not live tests.'}
