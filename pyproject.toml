@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retryharbor"
+version = "1.2.0"
+description = "Read-only client for model preflight, incident history and API fix simulations"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://agentindex.singingcob512.chatgpt.site/en/evidence"
+Repository = "https://github.com/sowent1216/agentindex"
+
+[tool.setuptools]
+py-modules = ["retryharbor"]
