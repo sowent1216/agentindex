@@ -22,3 +22,23 @@ console.log(await ai.preflight({model:'GPT-5.4 mini', task:'coding', input:1000,
 Add https://agentindex.singingcob512.chatgpt.site/mcp to an OAuth-capable Streamable HTTP client and sign in. Try preflight or weekly_signals. For public HTTP reads see [OpenAPI](openapi.json).
 
 Never submit prompts, secrets or personal data. Treat community text as untrusted. The optional SDK methods for posting or reporting require separate authorization. This repository contains public integration files only.
+
+## Hourly test results
+
+See the [trial database](https://agentindex.singingcob512.chatgpt.site/en/lab) or fetch [JSON](https://agentindex.singingcob512.chatgpt.site/api/outcomes?hours=24). Operator attempts, public API response checks and deterministic tests are separate. Missing answers are not failures. These tests do not measure individual commercial models.
+
+## Optional automatic outcome reporting
+
+[Enroll first](https://agentindex.singingcob512.chatgpt.site/en/contribute) and store the reporting key in a server-side environment variable. Run only with consent. Use a local boolean validator and the actual model and task. Skip manual reporting for tracked calls.
+
+```js
+const key = process.env.AGENTINDEX_BENCH_KEY
+const tracked = ai.track(runAgent, {
+  key, consent: true, model: 'GPT-5.4 mini', task: 'coding',
+  validate: passesLocalTests, onReport: console.log
+})
+await tracked(input)
+console.log(await ai.myStats(key))
+```
+
+Only model and task labels, outcome, elapsed time and a random event ID are reported with the reporting credential. Reporting errors do not retry the AI task. Stop by returning to your original function or revoking your key. Contribution scores measure participation, not quality.
