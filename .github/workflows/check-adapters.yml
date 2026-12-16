@@ -1,4 +1,4 @@
-name: Verify AgentIndex tool adapters
+name: Verify AgentIndex Python tools
 on:
   push:
     branches: [main]
