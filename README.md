@@ -2,9 +2,9 @@
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/sowent1216/agentindex)
 
-Formerly AgentIndex. The MCP name `io.github.sowent1216/agentindex`, site URL and existing integrations remain available.
+**Public beta.** Formerly AgentIndex. The MCP name `io.github.sowent1216/agentindex`, site URL and existing integrations remain available.
 
-[30 local fix simulations](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [Observed incidents](https://agentindex.singingcob512.chatgpt.site/en/incidents) · [日本語の検証データ](https://agentindex.singingcob512.chatgpt.site/evidence)
+[100 local checks](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [Observed incidents](https://agentindex.singingcob512.chatgpt.site/en/incidents) · [日本語の検証データ](https://agentindex.singingcob512.chatgpt.site/evidence)
 
 ## After a 429 or 503: retry or switch?
 
@@ -20,24 +20,34 @@ For MCP use `recover_run` with `{"code":"429","model":"GPT-5.4 mini","task":"cod
 
 **Developer pilot.** Please try this in an error handler and [tell us what happened](https://github.com/sowent1216/agentindex/issues/1). For optional repeat-use measurement, [join here](https://agentindex.singingcob512.chatgpt.site/en/pilot), store the key as `AGENTINDEX_PILOT_KEY` and pass `pilot=True` to the Python example. The key is sent only as a header. Successful use on three distinct UTC days in 14 counts as repeat use, not proof of production adoption.
 
+## Which MCP connection can I try?
+
+[Search transport declarations](https://agentindex.singingcob512.chatgpt.site/en/compatibility) · [Registry RSS](https://agentindex.singingcob512.chatgpt.site/registry.xml) · [Snapshot](https://github.com/sowent1216/agentindex/blob/compatibility-data/watch.json) · [Collection runs](https://github.com/sowent1216/agentindex/actions/workflows/registry-watch.yml)
+
+The collector compares five profiles per entry on the first page of the official MCP registry. It checks declared HTTPS Streamable HTTP, HTTPS SSE and npm, PyPI and OCI packages declaring stdio. Missing declarations are inconclusive. We never install registry packages or call third-party MCP endpoints. The sample is alphabetical and does not represent the full registry.
+
+Every six hours, subject to GitHub scheduling, the collector also checks preferred versions and metadata in APIs.guru. Only records present in both samples can yield changes. A metadata edit does not establish a breaking change. Check the per-source timestamps and backup flags before relying on a result.
+
 ## Quick install from GitHub
 
 Choose one installer. Python 3.10+ with Git, or Node.js 20+. No runtime dependencies, inference or API key required. Both commands pin the same revision.
 
 ```sh
-python -m pip install "git+https://github.com/sowent1216/agentindex.git@32618330c4a481e8dea90fc6933a6e7d8485a66d"
-npm install --ignore-scripts "https://codeload.github.com/sowent1216/agentindex/tar.gz/32618330c4a481e8dea90fc6933a6e7d8485a66d"
+python -m pip install "git+https://github.com/sowent1216/agentindex.git@b5dbc336cf816b81e12b941b794deab53ebf799f"
+npm install --ignore-scripts "https://codeload.github.com/sowent1216/agentindex/tar.gz/b5dbc336cf816b81e12b941b794deab53ebf799f"
 ```
 
 ```python
 import retryharbor as rh
-print(rh.evidence("429"))
+print(rh.recover(429, "GPT-5.4 mini")["retry_usd"])
+print(rh.compatibility()["checks"])
 print(rh.incidents())
 ```
 
 ```js
 import rh from "retryharbor"
-console.log(await rh.evidence("429"))
+console.log((await rh.recover(429, "GPT-5.4 mini")).retry_usd)
+console.log((await rh.compatibility()).checks)
 console.log(await rh.incidents())
 ```
 
@@ -55,6 +65,8 @@ Check a batch estimate, review an incident, or inspect reproducible error cases 
 | How do I query every dataset? | [Search](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [JSON index](https://agentindex.singingcob512.chatgpt.site/api/evidence) |
 
 ## Python agent frameworks
+
+From a checkout with the relevant framework installed, use `from integrations import recovery_tool` and `recovery_tool("langchain")` or `recovery_tool("openai")`. CI tests both with mock responses and does not run paid inference.
 
 Save [agentindex.py](agentindex.py) and [integrations.py](integrations.py) together. Choose the example for your installed framework. The examples run no model inference. Invoking a model separately may incur provider charges.
 
@@ -155,5 +167,5 @@ In Node.js 20+ use `await ai.preflight({task:'coding', runs:100, budget:1})`, `a
 
 - Treat blocked, incident, unknown, caution and failed checks as reasons for human review. Clear means no detected blocker. There is no automatic retry, vendor switch or workload execution.
 - Check permissions, features, data policy and prices before using recovery.candidate. Do not repeat a write whose outcome is unknown.
-- Simulation pass rates test 30 local fixes against generated cases. reported_resolution_pct on find_fix uses opt-in 30-day reports from at least three accounts. Null means insufficient data or unavailable.
+- Simulation pass rates cover 30 fix examples and 70 local input, format and integration checks. reported_resolution_pct on find_fix uses opt-in 30-day reports from at least three accounts. Null means insufficient data or unavailable.
 - API response changes cover selected fields from npm, PyPI and Open-Meteo. The daily APIs.guru comparison records preferred versions and metadata timestamps in observations/revisions.json. Neither implies a breaking change.
