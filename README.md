@@ -6,6 +6,20 @@ Formerly AgentIndex. The MCP name `io.github.sowent1216/agentindex`, site URL an
 
 [30 local fix simulations](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [Observed incidents](https://agentindex.singingcob512.chatgpt.site/en/incidents) · [日本語の検証データ](https://agentindex.singingcob512.chatgpt.site/evidence)
 
+## After a 429 or 503: retry or switch?
+
+[Try the recovery planner](https://agentindex.singingcob512.chatgpt.site/en/recover) · [日本語版](https://agentindex.singingcob512.chatgpt.site/recover) · [Share your integration or a blocker](https://github.com/sowent1216/agentindex/issues/1)
+
+Get error-specific steps and compare the remaining text cost across providers. No signup, inference or automatic retry. Use only a supported model display name, error code and estimates. Never send prompts, logs or credentials in the URL.
+
+```sh
+curl -fsS 'https://agentindex.singingcob512.chatgpt.site/api/recover?code=429&model=GPT-5.4+mini&task=coding&input=1000&output=250&runs=10&budget=1'
+```
+
+For MCP use `recover_run` with `{"code":"429","model":"GPT-5.4 mini","task":"coding","runs":10}`. [Python 3.10+ example](examples/recover.py) uses the standard library. `retry_usd` covers one new attempt per remaining run. Each alternative's `delta_usd` is its cost minus that estimate. Existing charges are excluded. An empty list means no eligible alternative with a clear provider status. Provider status cannot guarantee a specific model will work.
+
+**Developer pilot.** Please try this in an error handler and [tell us what happened](https://github.com/sowent1216/agentindex/issues/1). For optional repeat-use measurement, [join here](https://agentindex.singingcob512.chatgpt.site/en/pilot), store the key as `AGENTINDEX_PILOT_KEY` and pass `pilot=True` to the Python example. The key is sent only as a header. Successful use on three distinct UTC days in 14 counts as repeat use, not proof of production adoption.
+
 ## Quick install from GitHub
 
 Choose one installer. Python 3.10+ with Git, or Node.js 20+. No runtime dependencies, inference or API key required. Both commands pin the same revision.
