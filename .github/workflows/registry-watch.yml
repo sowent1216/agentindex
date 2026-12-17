@@ -25,13 +25,35 @@ jobs:
           ref: compatibility-data
           path: archive
       - run: python3 scripts/watch_registry.py
+      - name: Write independent RSS
+        run: |
+          python3 - <<'PY'
+          from xml.etree import ElementTree as xml
+          from email.utils import format_datetime
+          from datetime import datetime
+          import json
+          rss=xml.Element('rss',version='2.0')
+          c=xml.SubElement(rss,'channel')
+          link='https://github.com/sowent1216/agentindex/blob/compatibility-data/changes.json'
+          xml.SubElement(c,'title').text='RetryHarbor registry changes'
+          xml.SubElement(c,'link').text=link
+          xml.SubElement(c,'description').text='Metadata updates, not outages'
+          for date,key,name,a,b,kind in json.load(open('archive/changes.json'))[:100]:
+              i=xml.SubElement(c,'item')
+              xml.SubElement(i,'title').text=f'{name} · {kind}'
+              xml.SubElement(i,'link').text=link
+              xml.SubElement(i,'description').text=f'{key} · {a} → {b}'
+              xml.SubElement(i,'guid',isPermaLink='false').text=':'.join([date,key,name,kind])
+              xml.SubElement(i,'pubDate').text=format_datetime(datetime.fromisoformat(date))
+          xml.ElementTree(rss).write('archive/registry.xml',encoding='utf-8',xml_declaration=True)
+          PY
       - run: cat report.md >> "$GITHUB_STEP_SUMMARY"
       - name: Append snapshot to data branch
         working-directory: archive
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- watch.json changes.json
+          git add -- watch.json changes.json registry.xml
           for f in mcp.json apis.json mcp.time apis.time; do if test -f "$f"; then git add -- "$f"; fi; done
           git diff --cached --quiet || (git commit -m "Store observed public metadata and change history" && git push origin HEAD:compatibility-data)
       - name: Flag partial collection
