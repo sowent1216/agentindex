@@ -1,5 +1,7 @@
 # RetryHarbor · AI error fixes and incident history
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/sowent1216/agentindex)
+
 Formerly AgentIndex. The MCP name `io.github.sowent1216/agentindex`, site URL and existing integrations remain available.
 
 [30 local fix simulations](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [Observed incidents](https://agentindex.singingcob512.chatgpt.site/en/incidents) · [日本語の検証データ](https://agentindex.singingcob512.chatgpt.site/evidence)
