@@ -1,0 +1,166 @@
+{
+  "scope": "Injected HTTP failures, local classifiers, equally weighted scenarios. API fees only.",
+  "totals": {
+    "once": {
+      "tasks": 108,
+      "valid": 18,
+      "correct": 14,
+      "calls": 108,
+      "fee_usd": 0
+    },
+    "retry": {
+      "tasks": 108,
+      "valid": 54,
+      "correct": 42,
+      "calls": 180,
+      "fee_usd": 0
+    },
+    "switch": {
+      "tasks": 108,
+      "valid": 54,
+      "correct": 42,
+      "calls": 180,
+      "fee_usd": 0
+    }
+  },
+  "scenarios": {
+    "healthy": {
+      "once": {
+        "tasks": 18,
+        "valid": 18,
+        "correct": 14,
+        "calls": 18,
+        "fee_usd": 0
+      },
+      "retry": {
+        "tasks": 18,
+        "valid": 18,
+        "correct": 14,
+        "calls": 18,
+        "fee_usd": 0
+      },
+      "switch": {
+        "tasks": 18,
+        "valid": 18,
+        "correct": 14,
+        "calls": 18,
+        "fee_usd": 0
+      }
+    },
+    "transient": {
+      "once": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 18,
+        "fee_usd": 0
+      },
+      "retry": {
+        "tasks": 18,
+        "valid": 18,
+        "correct": 14,
+        "calls": 36,
+        "fee_usd": 0
+      },
+      "switch": {
+        "tasks": 18,
+        "valid": 18,
+        "correct": 14,
+        "calls": 36,
+        "fee_usd": 0
+      }
+    },
+    "primary_down": {
+      "once": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 18,
+        "fee_usd": 0
+      },
+      "retry": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 36,
+        "fee_usd": 0
+      },
+      "switch": {
+        "tasks": 18,
+        "valid": 18,
+        "correct": 14,
+        "calls": 36,
+        "fee_usd": 0
+      }
+    },
+    "both_down": {
+      "once": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 18,
+        "fee_usd": 0
+      },
+      "retry": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 36,
+        "fee_usd": 0
+      },
+      "switch": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 36,
+        "fee_usd": 0
+      }
+    },
+    "backup_down": {
+      "once": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 18,
+        "fee_usd": 0
+      },
+      "retry": {
+        "tasks": 18,
+        "valid": 18,
+        "correct": 14,
+        "calls": 36,
+        "fee_usd": 0
+      },
+      "switch": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 36,
+        "fee_usd": 0
+      }
+    },
+    "unauthorized": {
+      "once": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 18,
+        "fee_usd": 0
+      },
+      "retry": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 18,
+        "fee_usd": 0
+      },
+      "switch": {
+        "tasks": 18,
+        "valid": 0,
+        "correct": 0,
+        "calls": 18,
+        "fee_usd": 0
+      }
+    }
+  }
+}

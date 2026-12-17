@@ -6,6 +6,12 @@
 
 [100 local checks](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [Observed incidents](https://agentindex.singingcob512.chatgpt.site/en/incidents) · [日本語の検証データ](https://agentindex.singingcob512.chatgpt.site/evidence)
 
+## Can switching models beat a retry?
+
+[Local failover SDK & reproducible experiment](failover/) · [Live incident records](https://agentindex.singingcob512.chatgpt.site/en/failover) · [実験と実測](https://agentindex.singingcob512.chatgpt.site/failover)
+
+Two local classifiers, six injected scenarios, 18 inputs per scenario. Switching and retrying tied overall. The preferred action depended on which service stayed down. No paid AI calls. Run `cd failover && python3 benchmark.py` with Python 3.10+.
+
 ## Recover a free JSON read in two lines
 
 [Live results](https://agentindex.singingcob512.chatgpt.site/en/retry) · [日本語の実測値](https://agentindex.singingcob512.chatgpt.site/retry) · [Source & tests](retry/)
