@@ -22,11 +22,11 @@ For MCP use `recover_run` with `{"code":"429","model":"GPT-5.4 mini","task":"cod
 
 ## Which MCP connection can I try?
 
-[Search transport declarations](https://agentindex.singingcob512.chatgpt.site/en/compatibility) · [Registry RSS](https://agentindex.singingcob512.chatgpt.site/registry.xml) · [Snapshot](https://github.com/sowent1216/agentindex/blob/compatibility-data/watch.json) · [Collection runs](https://github.com/sowent1216/agentindex/actions/workflows/registry-watch.yml)
+[Search transport declarations](https://agentindex.singingcob512.chatgpt.site/en/compatibility) · [Registry RSS](https://raw.githubusercontent.com/sowent1216/agentindex/compatibility-data/registry.xml) · [Snapshot](https://github.com/sowent1216/agentindex/blob/compatibility-data/watch.json) · [Collection runs](https://github.com/sowent1216/agentindex/actions/workflows/registry-watch.yml)
 
 The collector compares five profiles per entry on the first page of the official MCP registry. It checks declared HTTPS Streamable HTTP, HTTPS SSE and npm, PyPI and OCI packages declaring stdio. Missing declarations are inconclusive. We never install registry packages or call third-party MCP endpoints. The sample is alphabetical and does not represent the full registry.
 
-Every six hours, subject to GitHub scheduling, the collector also checks preferred versions and metadata in APIs.guru. Only records present in both samples can yield changes. A metadata edit does not establish a breaking change. Check the per-source timestamps and backup flags before relying on a result.
+Every six hours, subject to GitHub scheduling, the collector also checks preferred versions and metadata in APIs.guru. [Hourly public health checks](https://github.com/sowent1216/agentindex/actions/workflows/public-health.yml) separately check that monitoring data was stored and the API schema is accessible. Only records present in both samples can yield changes. A metadata edit does not establish a breaking change. Check the per-source timestamps and backup flags before relying on a result. If the hosted API returns an older snapshot, use the [collector JSON](https://raw.githubusercontent.com/sowent1216/agentindex/compatibility-data/watch.json) or the independent feed above.
 
 ## Quick install from GitHub
 
