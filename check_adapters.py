@@ -28,4 +28,11 @@ async def main():
         read.side_effect = TimeoutError()
         assert json.loads(tools[0].invoke(args))["decision"]=="manual_review"
 
+    call=dict(code="429",model=args["model"],input_tokens=1000,output_tokens=200,runs=1,budget_usd=1)
+    response=dict(steps=[],retry_usd=0.01,alternative=None,decision="pause",estimate_note="estimate")
+    with patch('retryharbor.recover',return_value=response):
+        assert json.loads(ix.recovery_tool("langchain").invoke(call))==response
+        tool=ix.recovery_tool("openai")
+        assert json.loads(await tool.on_invoke_tool(context(tool,call),json.dumps(call)))==response
+
 asyncio.run(main())
