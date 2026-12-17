@@ -6,6 +6,28 @@
 
 [100 local checks](https://agentindex.singingcob512.chatgpt.site/en/evidence) · [Observed incidents](https://agentindex.singingcob512.chatgpt.site/en/incidents) · [日本語の検証データ](https://agentindex.singingcob512.chatgpt.site/evidence)
 
+## Recover a free JSON read in two lines
+
+[Live results](https://agentindex.singingcob512.chatgpt.site/en/retry) · [日本語の実測値](https://agentindex.singingcob512.chatgpt.site/retry) · [Source & tests](retry/)
+
+Save [retryharbor.py](retry/retryharbor.py) or [retryharbor.mjs](retry/retryharbor.mjs) beside your script. No account, dependency, key or telemetry. Python 3.10+ or Node 20+.
+
+```python
+from retryharbor import read_json
+result = read_json("https://registry.npmjs.org/typescript/latest", free_to_repeat=True)
+print(result["ok"], result["codes"])
+```
+
+```js
+import {readJSON} from './retryharbor.mjs'
+const result = await readJSON('https://registry.npmjs.org/typescript/latest', {freeToRepeat:true})
+console.log(result.ok, result.codes)
+```
+
+Use a trusted, fixed, public HTTPS GET target. Never pass user input, secrets, metered requests or operations with side effects. Verify the endpoint is safe and free to repeat before opting in. A retry consumes quota. No redirects, provider switching or writes. Only 502/503/504 or 429 with Retry-After qualify. Wait 1–5 seconds or stop for longer or malformed values. At most one retry. Check ok before using data. Supply a synchronous boolean validate function for schema checks. RetryHarbor does not receive your URL or response.
+
+Run offline with `node retry/test.mjs` and `python3 retry/test.py`. Optional result sharing is separate. After a real second attempt, see the results page for consent, retention, authentication and deletion. Never report the test fixtures.
+
 ## After a 429 or 503: retry or switch?
 
 [Try the recovery planner](https://agentindex.singingcob512.chatgpt.site/en/recover) · [日本語版](https://agentindex.singingcob512.chatgpt.site/recover) · [Share your integration or a blocker](https://github.com/sowent1216/agentindex/issues/1)

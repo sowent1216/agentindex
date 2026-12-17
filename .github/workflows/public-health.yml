@@ -33,3 +33,27 @@ jobs:
           spec=get('/openapi.json')['paths']
           assert '/api/recover' in spec and '/api/compatibility' in spec
           PY
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test opt-in GET retries offline
+        run: |
+          python3 retry/test.py
+          node retry/test.mjs
+      - name: Measure free GET reads on release
+        if: github.event_name == 'push'
+        working-directory: retry
+        run: |
+          python3 - <<'PY'
+          from retryharbor import read_json
+          import time, os
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:
+              for name,url,validate in [
+                  ('npm','https://registry.npmjs.org/typescript/latest',lambda d:d.get('name')=='typescript'),
+                  ('PyPI','https://pypi.org/pypi/requests/json',lambda d:d.get('info',{}).get('name')=='requests')]:
+                  t=time.monotonic()
+                  x=read_json(url,free_to_repeat=True,validate=validate)
+                  line=f"{name} HTTP {x['codes']} valid={x['ok']} recovered={len(x['codes'])==2 and x['ok']} elapsed_ms={round(1000*(time.monotonic()-t))} API_fee_saved_USD=0"
+                  print(line)
+                  print('- '+line,file=out)
+          PY
