@@ -1,4 +1,6 @@
 # RetryHarbor · AI error fixes and incident history
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sowent1216-agentindex-01ef87c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sowent1216-agentindex-01ef87c0)
+
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/sowent1216/agentindex)
 
