@@ -204,327 +204,327 @@
    "tagged": 2
   }
  ],
- "catalog_at": "2026-12-17T13:22:52+00:00",
+ "catalog_at": "2026-12-17T19:08:27+00:00",
  "changes": [
   [
-   "2026-12-17T13:22:52+00:00",
+   "2026-12-17T19:08:27+00:00",
    "cortecs",
-   "kimi-k2.6",
+   "deepseek-v4.1-flash-1017",
    "input",
-   0.814,
-   0.817
+   0.204,
+   0.213
   ],
   [
-   "2026-12-17T13:22:52+00:00",
+   "2026-12-17T19:08:27+00:00",
    "cortecs",
-   "kimi-k2.6",
+   "deepseek-v4.1-flash-1017",
    "output",
-   3.705,
-   3.715
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "cortecs",
-   "kimi-k2.7-code",
-   "input",
-   0.667,
-   0.668
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "cortecs",
-   "kimi-k2.7-code",
-   "output",
-   3.705,
-   3.715
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "cortecs",
-   "orion-plus",
-   "output",
-   0.635,
+   0.613,
    0.637
   ],
   [
-   "2026-12-17T13:22:52+00:00",
+   "2026-12-17T19:08:27+00:00",
    "cortecs",
-   "orion-pro",
-   "output",
-   1.589,
-   1.592
+   "deepseek-v4.1-flash-1214",
+   "input",
+   0.204,
+   0.213
   ],
   [
-   "2026-12-17T13:22:52+00:00",
+   "2026-12-17T19:08:27+00:00",
    "cortecs",
-   "qwen3.6-35b-a3b",
+   "deepseek-v4.1-flash-1214",
    "output",
-   0.635,
+   0.613,
    0.637
   ],
   [
-   "2026-12-17T13:22:52+00:00",
+   "2026-12-17T19:08:27+00:00",
    "cortecs",
-   "qwen4-35b-a3b",
-   "output",
-   0.345,
-   0.346
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "Amazon-FMR/Ergo",
+   "glm-5.3",
    "input",
-   0.67,
-   0.78
+   0.51,
+   0.53
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "Amazon-FMR/Ergo",
+   "2026-12-17T19:08:27+00:00",
+   "cortecs",
+   "glm-5.3",
    "output",
-   2.2,
-   2.34
+   2.042,
+   2.123
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "MiniMaxAI/MiniMax-M3.1-Flash",
+   "2026-12-17T19:08:27+00:00",
+   "cortecs",
+   "glm-5.3-flash",
    "input",
-   0.09,
-   0.0975
+   0.102,
+   0.106
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "MiniMaxAI/MiniMax-M3.1-Flash",
+   "2026-12-17T19:08:27+00:00",
+   "cortecs",
+   "glm-5.3-flash",
    "output",
-   0.45,
-   0.39
+   0.358,
+   0.372
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "Qwen/Qwen3.5-9B",
+   "2026-12-17T19:08:27+00:00",
+   "cortecs",
+   "qwen3.8-27b",
    "input",
-   0.071,
-   0.085
+   0.102,
+   0.106
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "Qwen/Qwen3.5-9B",
+   "2026-12-17T19:08:27+00:00",
+   "cortecs",
+   "qwen3.8-27b",
    "output",
-   0.105,
-   0.125
+   0.409,
+   0.424
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "Qwen/Qwen4-35B-A3B",
+   "2026-12-17T19:08:27+00:00",
+   "deepinfra",
+   "RadixArk/DaisyRose-27B",
    "input",
-   0.045,
-   0.02
+   0.15,
+   0.2
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "Qwen/Qwen4-35B-A3B",
+   "2026-12-17T19:08:27+00:00",
+   "deepinfra",
+   "RadixArk/DaisyRose-27B",
    "output",
-   0.268,
-   0.15
+   1.875,
+   2.5
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "zai-org/GLM-5.3",
+   "2026-12-17T19:08:27+00:00",
+   "deepinfra",
+   "thinkingmachines/Inkling-2-Small",
    "input",
-   0.0698,
-   0.25
+   0.27,
+   0.3
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "huggingface",
-   "zai-org/GLM-5.3",
+   "2026-12-17T19:08:27+00:00",
+   "deepinfra",
+   "thinkingmachines/Inkling-2-Small",
    "output",
-   1.32,
-   0.9
+   0.9,
+   1
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "inceptron",
-   "zai-org/GLM-5.3",
-   "output",
-   2.665,
-   2.46
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "deepseek/deepseek-v3.2",
+   "2026-12-17T19:08:27+00:00",
+   "edenai",
+   "glm-5.2",
    "input",
-   0.28,
-   0.26
+   0.17,
+   0.5625
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "deepseek/deepseek-v3.2",
+   "2026-12-17T19:08:27+00:00",
+   "edenai",
+   "glm-5.2",
    "output",
-   0.42,
-   0.38
+   0.54,
+   1.8
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "deepseek/deepseek-v3.2",
+   "2026-12-17T19:08:27+00:00",
+   "edenai",
+   "inkling-2-small",
+   "input",
+   0.27,
+   0.3
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "edenai",
+   "inkling-2-small",
+   "output",
+   0.9,
+   1
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "google-vertex",
+   "gemini-2.5-flash-image",
    "context",
-   131072,
-   163840
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "deepseek/deepseek-v3.2",
-   "output_limit",
    65536,
-   64000
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "deepseek/deepseek-v4-pro-0813",
-   "input",
-   1.32,
-   0.66
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "deepseek/deepseek-v4-pro-0813",
-   "output",
-   3.96,
-   1.98
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "minimax/minimax-m3.1-flash",
-   "input",
-   0.15,
-   0.09
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "minimax/minimax-m3.1-flash",
-   "output",
-   0.6,
-   0.45
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "~deepseek/deepseek-pro-latest",
-   "input",
-   1.32,
-   0.66
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "~deepseek/deepseek-pro-latest",
-   "output",
-   3.96,
-   1.98
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "~z-ai/glm-flash-latest:tee",
-   "input",
-   0.15,
-   0.08
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "~z-ai/glm-latest:free",
-   "input",
-   1.4,
-   0
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "kilo",
-   "~z-ai/glm-latest:free",
-   "output",
-   4.4,
-   0
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "nano-gpt",
-   "bytedance-seed/seed-2.0-code",
-   "context",
-   262144,
-   62000
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "nano-gpt",
-   "bytedance-seed/seed-2.0-code",
-   "output_limit",
-   131072,
-   32000
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "nano-gpt",
-   "gemma-4-12b-it",
-   "context",
-   131072,
    32768
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "nano-gpt",
-   "gemma-4-12b-it",
-   "output_limit",
-   32768,
-   29491
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "nano-gpt",
-   "google/gemini-flash-latest",
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "Qwen/Qwen3.5-9B",
    "input",
-   0.75,
-   1.5
+   0.085,
+   0.076
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "nano-gpt",
-   "google/gemini-flash-latest",
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "Qwen/Qwen3.5-9B",
    "output",
-   3.75,
-   7.5
+   0.125,
+   0.112
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "nano-gpt",
-   "google/gemini-pro-latest",
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "RadixArk/DaisyRose-27B",
    "input",
-   2,
-   4
+   0.15,
+   0.2
   ],
   [
-   "2026-12-17T13:22:52+00:00",
-   "nano-gpt",
-   "google/gemini-pro-latest",
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "RadixArk/DaisyRose-27B",
    "output",
-   12,
-   20
+   1.875,
+   2.5
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+   "input",
+   0.35,
+   0.14
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V3-0324",
+   "input",
+   1,
+   0.67
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V3-0324",
+   "output",
+   2.625,
+   1.75875
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V4-Pro",
+   "input",
+   0.888188,
+   0.84347
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V4-Pro",
+   "output",
+   1.5082,
+   1.5381
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "zai-org/GLM-5.3",
+   "input",
+   0.25,
+   0.0698
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "zai-org/GLM-5.3",
+   "output",
+   0.9,
+   1.32
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kenari",
+   "qwen4-35b-a3b-uncensored",
+   "input",
+   0.1833,
+   0.1806
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kenari",
+   "qwen4-35b-a3b-uncensored",
+   "output",
+   0.9444,
+   0.3333
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kilo",
+   "amazon/ergo-1.0",
+   "input",
+   0.85,
+   1
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kilo",
+   "amazon/ergo-1.0",
+   "output",
+   2.65,
+   3
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kilo",
+   "amazon/ergo-1.0:tee",
+   "input",
+   0.85,
+   0.6375
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kilo",
+   "amazon/ergo-1.0:tee",
+   "output",
+   2.65,
+   1.9875
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kilo",
+   "deepseek/deepseek-v4-pro",
+   "input",
+   0.888188,
+   0.84347
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kilo",
+   "deepseek/deepseek-v4-pro",
+   "output",
+   1.5082,
+   1.5381
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kilo",
+   "minimax/minimax-m3.1-flash",
+   "input",
+   0.09,
+   0.15
+  ],
+  [
+   "2026-12-17T19:08:27+00:00",
+   "kilo",
+   "minimax/minimax-m3.1-flash",
+   "output",
+   0.45,
+   0.6
   ]
  ],
  "drops": [
@@ -585,6 +585,14 @@
    0.036
   ],
   [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "zai-org/GLM-5.3",
+   "input",
+   0.25,
+   0.0698
+  ],
+  [
    "2026-12-17T01:25:39+00:00",
    "huggingface",
    "deepseek-ai/DeepSeek-V3.2",
@@ -609,6 +617,14 @@
    0.12
   ],
   [
+   "2026-12-17T19:08:27+00:00",
+   "kenari",
+   "qwen4-35b-a3b-uncensored",
+   "output",
+   0.9444,
+   0.3333
+  ],
+  [
    "2026-12-17T13:22:52+00:00",
    "openrouter",
    "reflection/beam-1.0-501b-a23b",
@@ -617,42 +633,26 @@
    0.4
   ],
   [
+   "2026-12-17T19:08:27+00:00",
+   "huggingface",
+   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+   "input",
+   0.35,
+   0.14
+  ],
+  [
    "2026-12-17T13:22:52+00:00",
    "huggingface",
    "Qwen/Qwen4-35B-A3B",
    "input",
    0.045,
    0.02
-  ],
-  [
-   "2026-12-17T01:25:39+00:00",
-   "huggingface",
-   "meta-llama/Llama-3.3-70B-Instruct",
-   "input",
-   0.22,
-   0.1
-  ],
-  [
-   "2026-12-17T01:25:39+00:00",
-   "huggingface",
-   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
-   "input",
-   0.3,
-   0.14
-  ],
-  [
-   "2026-12-17T13:22:52+00:00",
-   "openrouter",
-   "reflection/beam-1.0-501b-a23b",
-   "input",
-   0.26,
-   0.125
   ]
  ],
- "generated_at": "2026-12-17T13:22:52+00:00",
- "listings": 10180,
- "model_ids": 4296,
- "priced": 9740,
+ "generated_at": "2026-12-17T19:08:27+00:00",
+ "listings": 10189,
+ "model_ids": 4304,
+ "priced": 9744,
  "providers": 330,
  "registry_watch": {
   "recent": [],
@@ -698,23 +698,23 @@
  "top": [
   [
    "nano-gpt",
-   602
+   599
   ],
   [
    "llmgateway-providers",
-   522
+   524
   ],
   [
    "kilo",
-   462
+   465
   ],
   [
    "vercel",
-   424
+   426
   ],
   [
    "openrouter",
-   370
+   372
   ],
   [
    "edenai",
@@ -730,7 +730,7 @@
   ],
   [
    "amazon-bedrock",
-   221
+   222
   ],
   [
    "requesty",
