@@ -1,0 +1,35 @@
+name: Public API health
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/public-health.yml']
+  schedule:
+    - cron: '39 * * * *'
+permissions:
+  contents: read
+jobs:
+  hourly:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify hourly storage and anonymous read interfaces
+        run: |
+          python3 - <<'PY'
+          import json,time,urllib.request
+          base='https://agentindex.singingcob512.chatgpt.site'
+          def get(path):
+              with urllib.request.urlopen(base+path,timeout=35) as r:
+                  return json.load(r)
+          m=get('/api/status')['monitor']
+          assert m['state']=='saved' and time.time()-m['checked_at']/1000<3700
+          print('Saved UTC hour',m['slot'],'simulations',m['replay_count'])
+          assert not m['failed_tests']
+          d=get('/api/compatibility?limit=1')
+          print('Metadata checks',d['checks'],'backup',d['backup'],'stale',d['stale'])
+          assert d['checks']>=5 and len(d['rows'])==1
+          if d['stale']: print('::warning::Check compatibility-data branch for current results')
+          spec=get('/openapi.json')['paths']
+          assert '/api/recover' in spec and '/api/compatibility' in spec
+          PY
