@@ -41,3 +41,22 @@ def openai_tools():
 def langchain_tools():
     from langchain_core.tools import tool
     return [tool(agentindex_preflight), tool(agentindex_evidence)]
+
+def recovery_advice(code: str, model: str, input_tokens: int, output_tokens: int, runs: int, budget_usd: float) -> str:
+    """Compare retry and fallback costs for an API error. Never send logs or prompts. Does not retry."""
+    import retryharbor as rh
+    try:
+        d=rh.recover(code,model,input_tokens=input_tokens,output_tokens=output_tokens,runs=runs,budget=budget_usd)
+        return json.dumps({k:d[k] for k in ('steps','retry_usd','alternative','decision','estimate_note')})
+    except (OSError,RuntimeError,KeyError,ValueError,TypeError):
+        return json.dumps({"decision":"manual_review"})
+
+def recovery_tool(framework):
+    """Optional recovery tool. Existing preflight lists remain unchanged."""
+    if framework=='langchain':
+        from langchain_core.tools import tool
+        return tool(recovery_advice)
+    if framework=='openai':
+        from agents import function_tool
+        return function_tool(recovery_advice)
+    raise ValueError("Use langchain or openai")
