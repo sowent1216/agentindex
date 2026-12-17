@@ -1,13 +1,14 @@
-name: Verify AgentIndex Python tools
+name: Verify RetryHarbor integrations
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/check-adapters.yml']
+    paths: ['integrations.py','check_adapters.py','retryharbor.py','retryharbor.mjs','.github/workflows/check-adapters.yml']
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   test:
+    if: github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -20,3 +21,9 @@ jobs:
       - run: |
           python -m pip install --only-binary=:all: openai-agents langchain-core
       - run: python check_adapters.py
+      - run: |
+          node --input-type=module <<'JS'
+          import rh from './retryharbor.mjs'
+          globalThis.fetch=async u=>Response.json({ok:u.includes('code=429')})
+          if(!(await rh.recover(429,'GPT-5.4 mini')).ok)throw Error('recovery')
+          JS
