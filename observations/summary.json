@@ -1,11 +1,11 @@
 {
  "activity": [
   {
-   "closed": 7,
+   "closed": 8,
    "examples": [],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
-   "releases": 51,
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
+   "releases": 54,
    "repo": "openai/openai-python",
    "tagged": 0
   },
@@ -13,8 +13,8 @@
    "closed": 7,
    "examples": [],
    "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
-   "releases": 51,
+   "release_at": "2026-12-19T01:25:03+00:00",
+   "releases": 53,
    "repo": "openai/openai-node",
    "tagged": 0
   },
@@ -34,9 +34,9 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
-   "releases": 50,
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
+   "releases": 51,
    "repo": "anthropics/anthropic-sdk-python",
    "tagged": 2
   },
@@ -50,14 +50,14 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
-   "releases": 56,
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
+   "releases": 57,
    "repo": "anthropics/anthropic-sdk-typescript",
    "tagged": 1
   },
   {
-   "closed": 15,
+   "closed": 18,
    "examples": [
     [
      3329,
@@ -66,9 +66,9 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
-   "releases": 52,
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
+   "releases": 53,
    "repo": "googleapis/python-genai",
    "tagged": 1
   },
@@ -83,9 +83,9 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
-   "releases": 52,
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
+   "releases": 53,
    "repo": "googleapis/js-genai",
    "tagged": 1
   },
@@ -99,23 +99,23 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
    "releases": 50,
    "repo": "mistralai/client-python",
    "tagged": 1
   },
   {
-   "closed": 36,
+   "closed": 41,
    "examples": [],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
    "releases": 50,
    "repo": "huggingface/transformers",
    "tagged": 0
   },
   {
-   "closed": 19,
+   "closed": 20,
    "examples": [
     [
      42396,
@@ -124,14 +124,14 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
-   "releases": 51,
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
+   "releases": 52,
    "repo": "langchain-ai/langchain",
    "tagged": 1
   },
   {
-   "closed": 38,
+   "closed": 44,
    "examples": [
     [
      3769,
@@ -153,9 +153,9 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
-   "releases": 50,
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
+   "releases": 51,
    "repo": "modelcontextprotocol/python-sdk",
    "tagged": 5
   },
@@ -183,14 +183,14 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
    "releases": 59,
    "repo": "modelcontextprotocol/typescript-sdk",
    "tagged": 3
   },
   {
-   "closed": 27,
+   "closed": 28,
    "examples": [
     [
      14986,
@@ -211,334 +211,334 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-18T01:25:45+00:00",
+   "issue_at": "2026-12-19T01:25:03+00:00",
+   "release_at": "2026-12-19T01:25:03+00:00",
    "releases": 51,
    "repo": "ollama/ollama",
    "tagged": 3
   }
  ],
- "catalog_at": "2026-12-18T19:12:04+00:00",
+ "catalog_at": "2026-12-19T01:25:03+00:00",
  "changes": [
   [
-   "2026-12-18T19:12:04+00:00",
-   "chutes",
-   "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
-   "input",
-   0.32,
-   0.55
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "chutes",
-   "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
-   "output",
-   1.28,
-   1.4
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "chutes",
-   "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
-   "input",
-   0.35,
-   0.55
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "cloudflare-ai-gateway",
-   "z-ai/glm-5.3",
-   "input",
-   1.68,
-   1.4
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "cloudflare-ai-gateway",
-   "z-ai/glm-5.3",
-   "output",
-   5.28,
-   4.4
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-1-flash-lite",
-   "input",
-   0.25,
-   0.3125
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-1-flash-lite",
-   "output",
-   1.5,
-   1.875
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-1-pro",
-   "input",
-   2,
-   2.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-1-pro",
-   "output",
-   12,
-   15
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-5-flash",
-   "input",
-   1.5,
-   1.875
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-5-flash",
-   "output",
-   9,
-   11.25
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-5-flash-lite",
-   "input",
-   0.3,
-   0.375
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-5-flash-lite",
-   "output",
-   2.5,
-   3.125
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-7-flash",
-   "input",
-   0.75,
-   1.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-7-flash",
-   "output",
-   3.75,
-   7.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-8-flash",
-   "input",
-   0.75,
-   1.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-8-flash",
-   "output",
-   3.75,
-   7.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-flash",
-   "input",
-   0.5,
-   0.625
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-gemini-3-flash",
-   "output",
-   3,
-   3.75
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-grok-4-6",
-   "input",
-   2,
-   2.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-grok-4-6",
-   "output",
-   6,
-   7.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-grok-4-7",
-   "input",
-   2,
-   2.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "databricks",
-   "databricks-grok-4-7",
-   "output",
-   6,
-   7.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "edenai",
-   "kimi-k2.6",
-   "input",
-   0.64266,
-   0.64224
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "edenai",
-   "kimi-k2.6",
-   "output",
-   3.213299,
-   3.211201
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "edenai",
-   "minimax-m3.1-flash",
-   "input",
-   0.135,
-   0.075
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "edenai",
-   "minimax-m3.1-flash",
-   "output",
-   0.54,
-   0.3
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "edenai",
-   "qwen3-coder-next",
-   "input",
-   0.160665,
-   0.16056
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "edenai",
-   "qwen3-coder-next",
-   "output",
-   0.85688,
-   0.85632
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "github-copilot",
-   "mai-code-2",
-   "input",
-   0.5,
-   1
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "github-copilot",
-   "mai-code-2",
-   "output",
-   2.5,
-   5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "github-copilot",
-   "mai-code-2-flash",
-   "input",
-   0.05,
-   0.1
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "github-copilot",
-   "mai-code-2-flash",
-   "output",
-   0.25,
-   0.5
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "google",
-   "gemini-2.5-flash-preview-tts",
-   "status",
-   "deprecated",
-   "beta"
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "google",
-   "gemini-2.5-pro-preview-tts",
-   "status",
-   "deprecated",
-   "beta"
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
-   "google",
-   "gemini-3.1-flash-tts-preview",
-   "status",
-   "deprecated",
-   "beta"
-  ],
-  [
-   "2026-12-18T19:12:04+00:00",
+   "2026-12-19T01:25:03+00:00",
    "huggingface",
    "Qwen/Qwen3.5-9B",
    "input",
-   0.081,
-   0.073
+   0.073,
+   0.085
   ],
   [
-   "2026-12-18T19:12:04+00:00",
+   "2026-12-19T01:25:03+00:00",
    "huggingface",
    "Qwen/Qwen3.5-9B",
    "output",
-   0.119,
-   0.107
+   0.107,
+   0.125
   ],
   [
-   "2026-12-18T19:12:04+00:00",
+   "2026-12-19T01:25:03+00:00",
    "huggingface",
-   "deepseek-ai/DeepSeek-V4-Pro",
+   "Qwen/Qwen3.6-35B-A3B",
    "input",
-   0.888188,
-   0.881228
+   0.1,
+   0.111
   ],
   [
-   "2026-12-18T19:12:04+00:00",
+   "2026-12-19T01:25:03+00:00",
+   "huggingface",
+   "Qwen/Qwen3.6-35B-A3B",
+   "output",
+   0.89,
+   0.835
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "huggingface",
+   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+   "input",
+   0.14,
+   0.35
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V3.2",
+   "input",
+   0.26,
+   0.63
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V3.2",
+   "output",
+   0.38,
+   1.12
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V3.2",
+   "context",
+   163840,
+   131072
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "huggingface",
+   "google/gemma-4-26B-A4B-it",
+   "input",
+   0.08,
+   0.05625
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "huggingface",
+   "google/gemma-4-26B-A4B-it",
+   "output",
+   0.22,
+   0.16875
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
    "huggingface",
    "google/gemma-4-31B-it",
    "input",
-   0.096,
-   0.34
+   0.34,
+   0.108
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "huggingface",
+   "google/gemma-4-31B-it",
+   "output",
+   0.1,
+   0.324
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "deepseek/deepseek-chat",
+   "input",
+   0.2574,
+   0.32
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "deepseek/deepseek-chat",
+   "output",
+   1.0287,
+   0.89
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "deepseek/deepseek-chat",
+   "context",
+   128000,
+   163840
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "deepseek/deepseek-chat",
+   "output_limit",
+   16000,
+   16384
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "deepseek/deepseek-v4.1-flash-1214:tee",
+   "input",
+   0.6,
+   0.55
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "deepseek/deepseek-v4.1-flash-1214:tee",
+   "output",
+   1.45,
+   1.4
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "deepseek/deepseek-v4.1-flash-1214:tee",
+   "output_limit",
+   384000,
+   393216
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-3-27b-it",
+   "output",
+   0.16,
+   0.45
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-3-27b-it",
+   "output_limit",
+   16384,
+   131072
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-4-26b-a4b-it:tee",
+   "input",
+   0.04,
+   0.032
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-4-26b-a4b-it:tee",
+   "output",
+   0.146,
+   0.117
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-4-26b-a4b-it:tee",
+   "output_limit",
+   65536,
+   32768
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-4-31b-it:tee",
+   "input",
+   0.12,
+   0.096
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-4-31b-it:tee",
+   "output",
+   0.37,
+   0.296
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-4-31b-it:tee",
+   "context",
+   131072,
+   262144
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "google/gemma-4-31b-it:tee",
+   "output_limit",
+   65536,
+   32768
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "moonshotai/kimi-k3.1-pro",
+   "context",
+   770000,
+   1048576
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "moonshotai/kimi-k3.1-pro",
+   "output_limit",
+   770000,
+   1048576
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "qwen/qwen3.5-9b",
+   "input",
+   0.051,
+   0.06
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "qwen/qwen3.5-9b",
+   "output",
+   0.075,
+   0.088
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "qwen/qwen3.8-27b",
+   "output_limit",
+   65536,
+   131072
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "qwen/qwen4-35b-a3b",
+   "context",
+   1048576,
+   500000
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "qwen/qwen4-35b-a3b:tee",
+   "input",
+   0.036,
+   0.029
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "qwen/qwen4-35b-a3b:tee",
+   "output",
+   0.22,
+   0.175
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "qwen/qwen4-35b-a3b:tee",
+   "context",
+   1048576,
+   262144
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "qwen/qwen4-35b-a3b:tee",
+   "output_limit",
+   65536,
+   262144
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "~deepseek/deepseek-flash-latest:tee",
+   "input",
+   0.6,
+   0.55
+  ],
+  [
+   "2026-12-19T01:25:03+00:00",
+   "kilo",
+   "~deepseek/deepseek-flash-latest:tee",
+   "output",
+   1.45,
+   1.4
   ]
  ],
  "drops": [
@@ -663,10 +663,10 @@
    0.65
   ]
  ],
- "generated_at": "2026-12-18T19:12:04+00:00",
- "listings": 10259,
- "model_ids": 4323,
- "priced": 9815,
+ "generated_at": "2026-12-19T01:25:03+00:00",
+ "listings": 10281,
+ "model_ids": 4326,
+ "priced": 9837,
  "providers": 330,
  "registry_watch": {
   "recent": [],
@@ -678,49 +678,49 @@
   "https://api.apis.guru/v2/list.json"
  ],
  "sources": {
-  "anthropics/anthropic-sdk-python:issues": "cached",
-  "anthropics/anthropic-sdk-python:releases": "cached",
-  "anthropics/anthropic-sdk-typescript:issues": "cached",
-  "anthropics/anthropic-sdk-typescript:releases": "cached",
-  "apis.guru": "cached",
-  "googleapis/js-genai:issues": "cached",
-  "googleapis/js-genai:releases": "cached",
-  "googleapis/python-genai:issues": "cached",
-  "googleapis/python-genai:releases": "cached",
-  "huggingface/transformers:issues": "cached",
-  "huggingface/transformers:releases": "cached",
-  "langchain-ai/langchain:issues": "cached",
-  "langchain-ai/langchain:releases": "cached",
-  "mistralai/client-python:issues": "cached",
-  "mistralai/client-python:releases": "cached",
-  "modelcontextprotocol/python-sdk:issues": "cached",
-  "modelcontextprotocol/python-sdk:releases": "cached",
-  "modelcontextprotocol/typescript-sdk:issues": "cached",
-  "modelcontextprotocol/typescript-sdk:releases": "cached",
+  "anthropics/anthropic-sdk-python:issues": "ok",
+  "anthropics/anthropic-sdk-python:releases": "ok",
+  "anthropics/anthropic-sdk-typescript:issues": "ok",
+  "anthropics/anthropic-sdk-typescript:releases": "ok",
+  "apis.guru": "ok",
+  "googleapis/js-genai:issues": "ok",
+  "googleapis/js-genai:releases": "ok",
+  "googleapis/python-genai:issues": "ok",
+  "googleapis/python-genai:releases": "ok",
+  "huggingface/transformers:issues": "ok",
+  "huggingface/transformers:releases": "ok",
+  "langchain-ai/langchain:issues": "ok",
+  "langchain-ai/langchain:releases": "ok",
+  "mistralai/client-python:issues": "ok",
+  "mistralai/client-python:releases": "ok",
+  "modelcontextprotocol/python-sdk:issues": "ok",
+  "modelcontextprotocol/python-sdk:releases": "ok",
+  "modelcontextprotocol/typescript-sdk:issues": "ok",
+  "modelcontextprotocol/typescript-sdk:releases": "ok",
   "models.dev": "ok",
-  "ollama/ollama:issues": "cached",
-  "ollama/ollama:releases": "cached",
-  "openai/openai-node:issues": "cached",
-  "openai/openai-node:releases": "cached",
-  "openai/openai-python:issues": "cached",
-  "openai/openai-python:releases": "cached"
+  "ollama/ollama:issues": "ok",
+  "ollama/ollama:releases": "ok",
+  "openai/openai-node:issues": "unavailable",
+  "openai/openai-node:releases": "ok",
+  "openai/openai-python:issues": "ok",
+  "openai/openai-python:releases": "ok"
  },
  "specs": {
-  "at": "2026-12-18T01:25:45+00:00",
+  "at": "2026-12-19T01:25:03+00:00",
   "value": 2529
  },
  "top": [
   [
    "nano-gpt",
-   596
+   597
   ],
   [
    "llmgateway-providers",
-   531
+   532
   ],
   [
    "kilo",
-   465
+   468
   ],
   [
    "vercel",
@@ -728,7 +728,7 @@
   ],
   [
    "openrouter",
-   374
+   375
   ],
   [
    "edenai",
@@ -736,11 +736,11 @@
   ],
   [
    "llmgateway",
-   230
+   231
   ],
   [
    "merge-gateway",
-   223
+   224
   ],
   [
    "amazon-bedrock",
@@ -756,7 +756,7 @@
   ],
   [
    "opencode",
-   155
+   157
   ],
   [
    "aihubmix",
@@ -775,12 +775,12 @@
    137
   ],
   [
-   "venice",
-   132
+   "302ai",
+   134
   ],
   [
-   "302ai",
-   127
+   "venice",
+   133
   ],
   [
    "cortecs",
