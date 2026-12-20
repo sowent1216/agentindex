@@ -224,327 +224,327 @@
    "tagged": 3
   }
  ],
- "catalog_at": "2026-12-20T13:14:02+00:00",
+ "catalog_at": "2026-12-20T19:06:42+00:00",
  "changes": [
   [
-   "2026-12-20T13:14:02+00:00",
-   "huggingface",
-   "Amazon-FMR/Ergo",
+   "2026-12-20T19:06:42+00:00",
+   "chutes",
+   "zai-org/GLM-5.1-TEE",
    "input",
-   0.78,
-   0.9
+   0.94,
+   1.25
   ],
   [
-   "2026-12-20T13:14:02+00:00",
-   "huggingface",
-   "Amazon-FMR/Ergo",
+   "2026-12-20T19:06:42+00:00",
+   "chutes",
+   "zai-org/GLM-5.1-TEE",
    "output",
-   2.34,
-   2.7
+   2.95,
+   4
   ],
   [
-   "2026-12-20T13:14:02+00:00",
-   "huggingface",
-   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
-   "input",
-   0.14,
-   0.35
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "kilo",
-   "amazon/ergo-1.0",
-   "context",
-   1048576,
-   1048568
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "kilo",
-   "moonshotai/kimi-k2.5",
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "MiniMaxAI/MiniMax-M3",
    "output_limit",
-   131072,
+   524288,
+   131072
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
+   "output_limit",
+   66536,
+   65536
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "Qwen/Qwen3.6-35B-A3B",
+   "output_limit",
+   81920,
+   65536
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "deepseek-ai/DeepSeek-R1-0528",
+   "output_limit",
+   64000,
+   32768
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "deepseek-ai/DeepSeek-V4-Flash",
+   "output_limit",
+   16384,
+   384000
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+   "output_limit",
+   384000,
    262144
   ],
   [
-   "2026-12-20T13:14:02+00:00",
-   "obscurify",
-   "anthropic/claude-sonnet-5.5",
-   "input",
-   2.34,
-   2.6
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "deepseek-ai/DeepSeek-V4-Pro",
+   "output_limit",
+   16384,
+   384000
   ],
   [
-   "2026-12-20T13:14:02+00:00",
-   "obscurify",
-   "anthropic/claude-sonnet-5.5",
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+   "output_limit",
+   128000,
+   16384
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "nvidia/NVIDIA-Nemotron-3.5-Lightning",
+   "output_limit",
+   262144,
+   32768
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "openai/gpt-oss-20b",
+   "output_limit",
+   16384,
+   131072
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "zai-org/GLM-4.7",
+   "output_limit",
+   16384,
+   131072
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "deepinfra",
+   "zai-org/GLM-5.2",
+   "output_limit",
+   32768,
+   131072
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "edenai",
+   "minimax-m3.1-flash",
+   "input",
+   0.075,
+   0.135
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "edenai",
+   "minimax-m3.1-flash",
    "output",
-   11.7,
-   13
+   0.3,
+   0.54
   ],
   [
-   "2026-12-20T13:14:02+00:00",
-   "openrouter",
-   "amazon/ergo-1.0",
+   "2026-12-20T19:06:42+00:00",
+   "huggingface",
+   "Qwen/Qwen3-Embedding-4B",
    "input",
-   0.78,
+   0.01,
+   0.02
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V3.2",
+   "input",
+   0.26,
+   0.63
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V3.2",
+   "output",
+   0.38,
+   1.12
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V3.2",
+   "context",
+   163840,
+   131072
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "google/gemma-3-4b-it",
+   "input",
+   0.05,
+   0.04
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "google/gemma-3-4b-it",
+   "output",
+   0.1,
+   0.05
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "google/gemma-3-4b-it",
+   "output_limit",
+   16384,
+   131072
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "qwen/qwen3.5-35b-a3b",
+   "input",
+   0.15,
+   0.065
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "qwen/qwen3.5-35b-a3b",
+   "output",
+   1,
+   0.75
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "qwen/qwen3.5-35b-a3b",
+   "output_limit",
+   65536,
+   131072
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "z-ai/glm-5.1",
+   "context",
+   202752,
+   200000
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "z-ai/glm-5.1",
+   "output_limit",
+   65535,
+   128000
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "z-ai/glm-5.1:tee",
+   "input",
+   0.94,
+   1.25
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "kilo",
+   "z-ai/glm-5.1:tee",
+   "output",
+   2.95,
+   4
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "nano-gpt",
+   "thinkingmachines/inkling-2-small",
+   "input",
+   0.15,
+   0.3
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
+   "nano-gpt",
+   "thinkingmachines/inkling-2-small",
+   "output",
+   0.5,
    1
   ],
   [
-   "2026-12-20T13:14:02+00:00",
+   "2026-12-20T19:06:42+00:00",
    "openrouter",
-   "amazon/ergo-1.0",
-   "output",
-   2.34,
-   3
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "openrouter",
-   "moonshotai/kimi-k2.5",
+   "google/gemma-3-4b-it",
    "input",
-   0.6,
-   0.5
+   0.05,
+   0.04
   ],
   [
-   "2026-12-20T13:14:02+00:00",
+   "2026-12-20T19:06:42+00:00",
    "openrouter",
-   "moonshotai/kimi-k2.5",
+   "google/gemma-3-4b-it",
    "output",
-   3,
-   2.5
+   0.1,
+   0.05
   ],
   [
-   "2026-12-20T13:14:02+00:00",
+   "2026-12-20T19:06:42+00:00",
    "openrouter",
-   "moonshotai/kimi-k2.5",
+   "google/gemma-3-4b-it",
    "output_limit",
-   131072,
-   262144
+   16384,
+   131072
   ],
   [
-   "2026-12-20T13:14:02+00:00",
+   "2026-12-20T19:06:42+00:00",
    "openrouter",
-   "qwen/qwen3.5-9b",
+   "qwen/qwen3.5-35b-a3b",
    "input",
-   0.06,
-   0.085
+   0.15,
+   0.065
   ],
   [
-   "2026-12-20T13:14:02+00:00",
+   "2026-12-20T19:06:42+00:00",
    "openrouter",
-   "qwen/qwen3.5-9b",
+   "qwen/qwen3.5-35b-a3b",
    "output",
-   0.088,
-   0.125
+   1,
+   0.75
   ],
   [
-   "2026-12-20T13:14:02+00:00",
+   "2026-12-20T19:06:42+00:00",
+   "openrouter",
+   "qwen/qwen3.5-35b-a3b",
+   "output_limit",
+   65536,
+   131072
+  ],
+  [
+   "2026-12-20T19:06:42+00:00",
    "openrouter",
    "qwen/qwen3.6-35b-a3b",
    "input",
-   0.117,
-   0.12
+   0.12,
+   0.117
   ],
   [
-   "2026-12-20T13:14:02+00:00",
+   "2026-12-20T19:06:42+00:00",
    "openrouter",
    "qwen/qwen3.6-35b-a3b",
    "output",
-   0.878,
-   0.9
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "saygm",
-   "gemini-3.1-flash-image",
-   "input",
-   0.412,
-   0.38625
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "saygm",
-   "gemini-3.1-flash-image",
-   "output",
-   2.472,
-   2.3175
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "saygm",
-   "gemini-3.1-flash-lite",
-   "input",
-   0.206,
-   0.193125
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "saygm",
-   "gemini-3.1-flash-lite",
-   "output",
-   1.236,
-   1.15875
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "saygm",
-   "gemini-3.1-flash-lite-image",
-   "input",
-   0.206,
-   0.193125
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "saygm",
-   "gemini-3.1-flash-lite-image",
-   "output",
-   1.236,
-   1.15875
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "saygm",
-   "gpt-6-luna",
-   "input",
-   0.0515,
-   0.0824
-  ],
-  [
-   "2026-12-20T13:14:02+00:00",
-   "saygm",
-   "gpt-6-luna",
-   "output",
-   0.2575,
-   0.412
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "huggingface",
-   "Qwen/Qwen3.5-9B",
-   "input",
-   0.06,
-   0.085
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "huggingface",
-   "Qwen/Qwen3.5-9B",
-   "output",
-   0.088,
-   0.125
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "kilo",
-   "qwen/qwen3.5-9b",
-   "input",
-   0.06,
-   0.085
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "kilo",
-   "qwen/qwen3.5-9b",
-   "output",
-   0.088,
-   0.125
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "llmgateway",
-   "minimax-m4",
-   "context",
-   1000000,
-   1040384
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4-flash-latest",
-   "input",
-   0.15,
-   0.1425
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4-flash-latest",
-   "output",
-   0.6,
-   0.57
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-1017-uncensored",
-   "input",
-   0.33,
-   0.3135
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-1017-uncensored",
-   "output",
-   1.32,
-   1.254
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-1017-uncensored:thinking",
-   "input",
-   0.33,
-   0.3135
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-1017-uncensored:thinking",
-   "output",
-   1.32,
-   1.254
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-1214",
-   "input",
-   0.15,
-   0.1425
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-1214",
-   "output",
-   0.6,
-   0.57
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-1214:thinking",
-   "input",
-   0.15,
-   0.1425
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-1214:thinking",
-   "output",
-   0.6,
-   0.57
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-uncensored",
-   "input",
-   0.33,
-   0.3135
+   0.9,
+   0.878
   ]
  ],
  "drops": [
@@ -669,9 +669,9 @@
    0.036
   ]
  ],
- "generated_at": "2026-12-20T13:14:02+00:00",
+ "generated_at": "2026-12-20T19:06:42+00:00",
  "listings": 10371,
- "model_ids": 4373,
+ "model_ids": 4376,
  "priced": 9927,
  "providers": 330,
  "registry_watch": {
@@ -718,7 +718,7 @@
  "top": [
   [
    "nano-gpt",
-   595
+   593
   ],
   [
    "llmgateway-providers",
@@ -794,7 +794,7 @@
   ],
   [
    "huggingface",
-   113
+   112
   ]
  ],
  "topics": [
