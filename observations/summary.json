@@ -224,8 +224,200 @@
    "tagged": 3
   }
  ],
- "catalog_at": "2026-12-20T07:20:35+00:00",
+ "catalog_at": "2026-12-20T13:14:02+00:00",
  "changes": [
+  [
+   "2026-12-20T13:14:02+00:00",
+   "huggingface",
+   "Amazon-FMR/Ergo",
+   "input",
+   0.78,
+   0.9
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "huggingface",
+   "Amazon-FMR/Ergo",
+   "output",
+   2.34,
+   2.7
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "huggingface",
+   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+   "input",
+   0.14,
+   0.35
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "kilo",
+   "amazon/ergo-1.0",
+   "context",
+   1048576,
+   1048568
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "kilo",
+   "moonshotai/kimi-k2.5",
+   "output_limit",
+   131072,
+   262144
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "obscurify",
+   "anthropic/claude-sonnet-5.5",
+   "input",
+   2.34,
+   2.6
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "obscurify",
+   "anthropic/claude-sonnet-5.5",
+   "output",
+   11.7,
+   13
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "amazon/ergo-1.0",
+   "input",
+   0.78,
+   1
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "amazon/ergo-1.0",
+   "output",
+   2.34,
+   3
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "moonshotai/kimi-k2.5",
+   "input",
+   0.6,
+   0.5
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "moonshotai/kimi-k2.5",
+   "output",
+   3,
+   2.5
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "moonshotai/kimi-k2.5",
+   "output_limit",
+   131072,
+   262144
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "qwen/qwen3.5-9b",
+   "input",
+   0.06,
+   0.085
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "qwen/qwen3.5-9b",
+   "output",
+   0.088,
+   0.125
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "qwen/qwen3.6-35b-a3b",
+   "input",
+   0.117,
+   0.12
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "openrouter",
+   "qwen/qwen3.6-35b-a3b",
+   "output",
+   0.878,
+   0.9
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "saygm",
+   "gemini-3.1-flash-image",
+   "input",
+   0.412,
+   0.38625
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "saygm",
+   "gemini-3.1-flash-image",
+   "output",
+   2.472,
+   2.3175
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "saygm",
+   "gemini-3.1-flash-lite",
+   "input",
+   0.206,
+   0.193125
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "saygm",
+   "gemini-3.1-flash-lite",
+   "output",
+   1.236,
+   1.15875
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "saygm",
+   "gemini-3.1-flash-lite-image",
+   "input",
+   0.206,
+   0.193125
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "saygm",
+   "gemini-3.1-flash-lite-image",
+   "output",
+   1.236,
+   1.15875
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "saygm",
+   "gpt-6-luna",
+   "input",
+   0.0515,
+   0.0824
+  ],
+  [
+   "2026-12-20T13:14:02+00:00",
+   "saygm",
+   "gpt-6-luna",
+   "output",
+   0.2575,
+   0.412
+  ],
   [
    "2026-12-20T07:20:35+00:00",
    "huggingface",
@@ -353,198 +545,6 @@
    "input",
    0.33,
    0.3135
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-uncensored",
-   "output",
-   1.32,
-   1.254
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-uncensored:thinking",
-   "input",
-   0.33,
-   0.3135
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4.1-flash-uncensored:thinking",
-   "output",
-   1.32,
-   1.254
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "z-ai/glm-5.3-flash-uncensored",
-   "input",
-   0.2,
-   0.1568
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "nano-gpt",
-   "z-ai/glm-5.3-flash-uncensored",
-   "output",
-   0.8,
-   0.5225
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "openrouter",
-   "qwen/qwen3.5-9b",
-   "input",
-   0.085,
-   0.06
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "openrouter",
-   "qwen/qwen3.5-9b",
-   "output",
-   0.125,
-   0.088
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "openrouter",
-   "qwen/qwen3.6-35b-a3b",
-   "input",
-   0.12,
-   0.117
-  ],
-  [
-   "2026-12-20T07:20:35+00:00",
-   "openrouter",
-   "qwen/qwen3.6-35b-a3b",
-   "output",
-   0.9,
-   0.878
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "aimlapi",
-   "deepseek/deepseek-chat",
-   "input",
-   0.39,
-   0.15
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "aimlapi",
-   "deepseek/deepseek-chat",
-   "output",
-   1.56,
-   0.6
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "amd-tokenlab",
-   "MiniCPM-V-4.7-1B",
-   "output_limit",
-   200000,
-   32768
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "amd-tokenlab",
-   "MiniCPM-V-4.7-35B-A3B",
-   "output_limit",
-   262144,
-   32768
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "deepseek-v4.1-flash-1017",
-   "input",
-   0.203,
-   0.204
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "deepseek-v4.1-flash-1017",
-   "output",
-   0.611,
-   0.612
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "deepseek-v4.1-flash-1214",
-   "output",
-   0.612,
-   0.51
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "gemma-4-26b-a4b-it",
-   "context",
-   262000,
-   262144
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "glm-5.3",
-   "output",
-   2.039,
-   2.04
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "glm-5.3-flash",
-   "output",
-   0.356,
-   0.358
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "gpt-oss-120b",
-   "context",
-   131000,
-   131072
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "kimi-k2.6",
-   "input",
-   0.785,
-   0.727
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "kimi-k2.6",
-   "output",
-   3.568,
-   3.478
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "kimi-k2.7-code",
-   "output",
-   3.568,
-   3.57
-  ],
-  [
-   "2026-12-20T01:20:33+00:00",
-   "cortecs",
-   "orion-plus-27.1",
-   "output",
-   0.332,
-   0.333
   ]
  ],
  "drops": [
@@ -669,10 +669,10 @@
    0.036
   ]
  ],
- "generated_at": "2026-12-20T07:20:35+00:00",
- "listings": 10358,
- "model_ids": 4367,
- "priced": 9914,
+ "generated_at": "2026-12-20T13:14:02+00:00",
+ "listings": 10371,
+ "model_ids": 4373,
+ "priced": 9927,
  "providers": 330,
  "registry_watch": {
   "recent": [],
@@ -722,7 +722,7 @@
   ],
   [
    "llmgateway-providers",
-   540
+   545
   ],
   [
    "kilo",
@@ -762,7 +762,7 @@
   ],
   [
    "opencode",
-   159
+   162
   ],
   [
    "aihubmix",
@@ -781,12 +781,12 @@
    137
   ],
   [
-   "302ai",
-   134
+   "venice",
+   135
   ],
   [
-   "venice",
-   132
+   "302ai",
+   134
   ],
   [
    "cortecs",
