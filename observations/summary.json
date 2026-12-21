@@ -224,327 +224,327 @@
    "tagged": 3
   }
  ],
- "catalog_at": "2026-12-21T01:49:35+00:00",
+ "catalog_at": "2026-12-21T07:47:27+00:00",
  "changes": [
   [
-   "2026-12-21T01:49:35+00:00",
+   "2026-12-21T07:47:27+00:00",
    "huggingface",
-   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+   "deepseek-ai/DeepSeek-V4-Pro",
    "input",
-   0.35,
-   0.14
+   0.881228,
+   0.888188
   ],
   [
-   "2026-12-21T01:49:35+00:00",
+   "2026-12-21T07:47:27+00:00",
    "huggingface",
-   "deepseek-ai/DeepSeek-V3.2",
-   "input",
-   0.63,
-   0.26
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "huggingface",
-   "deepseek-ai/DeepSeek-V3.2",
-   "output",
-   1.12,
-   0.38
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "huggingface",
-   "deepseek-ai/DeepSeek-V3.2",
-   "context",
-   131072,
-   163840
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "kilo",
-   "google/gemini-3.1-flash-image",
-   "context",
-   131072,
-   65536
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "kilo",
-   "google/gemma-3-27b-it",
-   "output",
-   0.45,
-   0.16
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "kilo",
-   "google/gemma-3-27b-it",
-   "output_limit",
-   131072,
-   16384
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "kilo",
    "google/gemma-3-4b-it",
    "input",
    0.04,
    0.05
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "kilo",
+   "2026-12-21T07:47:27+00:00",
+   "huggingface",
    "google/gemma-3-4b-it",
    "output",
    0.05,
    0.1
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "kilo",
-   "google/gemma-3-4b-it",
-   "output_limit",
-   131072,
-   16384
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "kilo",
-   "nvidia/nemotron-3.5-lightning",
-   "output_limit",
-   65536,
-   262144
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "kilo",
-   "qwen/qwen3-235b-a22b-2507",
+   "2026-12-21T07:47:27+00:00",
+   "huggingface",
+   "moonshotai/Kimi-K2.6",
    "input",
-   0.09,
-   0.14
+   0.57,
+   0.7125
   ],
   [
-   "2026-12-21T01:49:35+00:00",
+   "2026-12-21T07:47:27+00:00",
+   "huggingface",
+   "moonshotai/Kimi-K2.6",
+   "output",
+   2.4,
+   3.41
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
    "kilo",
-   "qwen/qwen3-235b-a22b-2507",
-   "output",
-   0.55,
-   0.8
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4-flash-vision-exp",
+   "google/gemini-4-neon-fast",
    "input",
-   0.238238,
-   0.2156
+   5.4,
+   6
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4-flash-vision-exp",
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "google/gemini-4-neon-fast",
    "output",
-   0.714714,
-   0.6468
+   27,
+   30
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "google/gemma-3-27b-it",
-   "output",
-   0.45,
-   0.16
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "moonshotai/kimi-k3.1-pro",
+   "context",
+   770000,
+   1048576
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "google/gemma-3-27b-it",
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "moonshotai/kimi-k3.1-pro",
    "output_limit",
-   131072,
-   16384
+   770000,
+   1048576
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "google/gemma-3-4b-it",
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "qwen/qwen3.8-27b:tee",
    "input",
-   0.04,
+   0.075,
+   0.04
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "qwen/qwen3.8-27b:tee",
+   "output",
+   1.56,
+   1.25
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "subquadratic/subq-savant-1.4",
+   "input",
+   0,
    0.05
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "google/gemma-3-4b-it",
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "subquadratic/subq-savant-1.4",
    "output",
-   0.05,
-   0.1
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "google/gemma-3-4b-it",
-   "output_limit",
-   131072,
-   16384
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "moonshotai/kimi-k2.5",
-   "input",
-   0.5,
-   0.6
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "moonshotai/kimi-k2.5",
-   "output",
-   2.5,
-   3
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "nvidia/nemotron-3.5-lightning",
-   "input",
-   0.02,
-   0.025
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "nvidia/nemotron-3.5-lightning",
-   "output",
-   0.096,
-   0.1
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "nvidia/nemotron-3.5-lightning",
-   "output_limit",
-   65536,
-   262144
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "qwen/qwen3-235b-a22b-2507",
-   "input",
-   0.09,
-   0.14
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "openrouter",
-   "qwen/qwen3-235b-a22b-2507",
-   "output",
-   0.55,
-   0.8
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "saygm",
-   "gpt-6-luna",
-   "input",
-   0.0824,
-   0.0515
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "saygm",
-   "gpt-6-luna",
-   "output",
-   0.412,
-   0.2575
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "unrestricted",
-   "deepseek-v4.1-flash-uncensored",
-   "input",
-   0.15,
-   0.43
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "unrestricted",
-   "deepseek-v4.1-flash-uncensored",
-   "output",
-   0.6,
-   1.485
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "unrestricted",
-   "glm-5.3-flash-uncensored",
-   "input",
-   0.2,
+   0,
    0.25
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "unrestricted",
-   "glm-5.3-flash-uncensored",
-   "output",
-   0.6,
-   0.65
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "~moonshotai/kimi-pro-latest",
+   "context",
+   770000,
+   1048576
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "unrestricted",
-   "qwen3.8-27b-uncensored",
+   "2026-12-21T07:47:27+00:00",
+   "kilo",
+   "~moonshotai/kimi-pro-latest",
+   "output_limit",
+   693000,
+   943718
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "glm-5.4",
    "input",
-   0.5,
-   0.05
+   1.4,
+   1.2
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "unrestricted",
-   "qwen3.8-27b-uncensored",
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "glm-5.4",
+   "output",
+   4.4,
+   4
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "inkling-2-mini",
+   "input",
+   0.075,
+   0.06
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "inkling-2-mini",
+   "output",
+   0.3,
+   0.24
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "inkling-2-small",
+   "input",
+   0.3,
+   0.15
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "inkling-2-small",
    "output",
    1,
-   0.16
+   0.5
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "wafer.ai",
-   "DeepSeek-V4-Flash-0423",
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "qwen3.5-9b",
    "input",
-   0.14,
+   0.097,
+   0.085
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "qwen3.5-9b",
+   "output",
+   0.1455,
+   0.125
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "qwen3.6-35b-a3b",
+   "input",
+   0.375,
    0.12
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "wafer.ai",
-   "DeepSeek-V4-Flash-0423",
+   "2026-12-21T07:47:27+00:00",
+   "llmgateway",
+   "qwen3.6-35b-a3b",
    "output",
-   0.28,
-   0.17
+   2.25,
+   0.9
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "wafer.ai",
-   "DeepSeek-V4.1-Flash-1017",
+   "2026-12-21T07:47:27+00:00",
+   "nano-gpt",
+   "deepseek/deepseek-v4-flash-vision-exp",
    "input",
-   0.13,
-   0.066
+   0.2156,
+   0.238238
   ],
   [
-   "2026-12-21T01:49:35+00:00",
-   "wafer.ai",
-   "GLM-5.3",
-   "input",
-   0.2,
-   0.179
-  ],
-  [
-   "2026-12-21T01:49:35+00:00",
-   "wafer.ai",
-   "GLM-5.3",
+   "2026-12-21T07:47:27+00:00",
+   "nano-gpt",
+   "deepseek/deepseek-v4-flash-vision-exp",
    "output",
-   1.8,
-   1.4
+   0.6468,
+   0.714714
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "obscurify",
+   "anthropic/claude-sonnet-5.5",
+   "input",
+   2.6,
+   2.34
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "obscurify",
+   "anthropic/claude-sonnet-5.5",
+   "output",
+   13,
+   11.7
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "deepseek/deepseek-v4-pro",
+   "input",
+   0.881228,
+   0.888188
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "deepseek/deepseek-v4.1-flash",
+   "input",
+   0.05,
+   0.13
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "deepseek/deepseek-v4.1-flash",
+   "output",
+   0.48,
+   0.59
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "google/gemma-4-26b-a4b-it",
+   "input",
+   0.05625,
+   0.075
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "google/gemma-4-26b-a4b-it",
+   "output",
+   0.16875,
+   0.225
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "moonshotai/kimi-k3.1-pro",
+   "output_limit",
+   770000,
+   1048576
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "qwen/qwen3.5-9b",
+   "input",
+   0.085,
+   0.075
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "qwen/qwen3.5-9b",
+   "output",
+   0.125,
+   0.11
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "qwen/qwen3.6-35b-a3b",
+   "input",
+   0.117,
+   0.12
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "qwen/qwen3.6-35b-a3b",
+   "output",
+   0.878,
+   0.9
+  ],
+  [
+   "2026-12-21T07:47:27+00:00",
+   "openrouter",
+   "qwen/qwen3.8-27b:tee",
+   "input",
+   0.075,
+   0.04
   ]
  ],
  "drops": [
@@ -669,10 +669,10 @@
    0.38
   ]
  ],
- "generated_at": "2026-12-21T01:49:35+00:00",
- "listings": 10593,
- "model_ids": 4390,
- "priced": 10145,
+ "generated_at": "2026-12-21T07:47:27+00:00",
+ "listings": 10628,
+ "model_ids": 4400,
+ "priced": 10180,
  "providers": 330,
  "registry_watch": {
   "recent": [],
@@ -684,32 +684,32 @@
   "https://api.apis.guru/v2/list.json"
  ],
  "sources": {
-  "anthropics/anthropic-sdk-python:issues": "ok",
-  "anthropics/anthropic-sdk-python:releases": "ok",
-  "anthropics/anthropic-sdk-typescript:issues": "ok",
-  "anthropics/anthropic-sdk-typescript:releases": "ok",
-  "apis.guru": "ok",
-  "googleapis/js-genai:issues": "ok",
-  "googleapis/js-genai:releases": "ok",
-  "googleapis/python-genai:issues": "ok",
-  "googleapis/python-genai:releases": "ok",
-  "huggingface/transformers:issues": "ok",
-  "huggingface/transformers:releases": "ok",
-  "langchain-ai/langchain:issues": "ok",
-  "langchain-ai/langchain:releases": "ok",
-  "mistralai/client-python:issues": "ok",
-  "mistralai/client-python:releases": "ok",
-  "modelcontextprotocol/python-sdk:issues": "ok",
-  "modelcontextprotocol/python-sdk:releases": "ok",
-  "modelcontextprotocol/typescript-sdk:issues": "ok",
-  "modelcontextprotocol/typescript-sdk:releases": "ok",
+  "anthropics/anthropic-sdk-python:issues": "cached",
+  "anthropics/anthropic-sdk-python:releases": "cached",
+  "anthropics/anthropic-sdk-typescript:issues": "cached",
+  "anthropics/anthropic-sdk-typescript:releases": "cached",
+  "apis.guru": "cached",
+  "googleapis/js-genai:issues": "cached",
+  "googleapis/js-genai:releases": "cached",
+  "googleapis/python-genai:issues": "cached",
+  "googleapis/python-genai:releases": "cached",
+  "huggingface/transformers:issues": "cached",
+  "huggingface/transformers:releases": "cached",
+  "langchain-ai/langchain:issues": "cached",
+  "langchain-ai/langchain:releases": "cached",
+  "mistralai/client-python:issues": "cached",
+  "mistralai/client-python:releases": "cached",
+  "modelcontextprotocol/python-sdk:issues": "cached",
+  "modelcontextprotocol/python-sdk:releases": "cached",
+  "modelcontextprotocol/typescript-sdk:issues": "cached",
+  "modelcontextprotocol/typescript-sdk:releases": "cached",
   "models.dev": "ok",
-  "ollama/ollama:issues": "ok",
-  "ollama/ollama:releases": "ok",
+  "ollama/ollama:issues": "cached",
+  "ollama/ollama:releases": "cached",
   "openai/openai-node:issues": "unavailable",
-  "openai/openai-node:releases": "ok",
-  "openai/openai-python:issues": "ok",
-  "openai/openai-python:releases": "ok"
+  "openai/openai-node:releases": "cached",
+  "openai/openai-python:issues": "cached",
+  "openai/openai-python:releases": "cached"
  },
  "specs": {
   "at": "2026-12-21T01:49:35+00:00",
@@ -726,7 +726,7 @@
   ],
   [
    "kilo",
-   468
+   469
   ],
   [
    "vercel",
@@ -734,11 +734,15 @@
   ],
   [
    "openrouter",
-   375
+   376
   ],
   [
    "edenai",
    270
+  ],
+  [
+   "trustedrouter",
+   246
   ],
   [
    "llmgateway",
@@ -751,10 +755,6 @@
   [
    "amazon-bedrock",
    222
-  ],
-  [
-   "trustedrouter",
-   214
   ],
   [
    "requesty",
