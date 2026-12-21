@@ -224,327 +224,327 @@
    "tagged": 3
   }
  ],
- "catalog_at": "2026-12-21T07:47:27+00:00",
+ "catalog_at": "2026-12-21T13:28:42+00:00",
  "changes": [
   [
-   "2026-12-21T07:47:27+00:00",
-   "huggingface",
-   "deepseek-ai/DeepSeek-V4-Pro",
+   "2026-12-21T13:28:42+00:00",
+   "aimlapi",
+   "alibaba/qwen3.8-max",
    "input",
-   0.881228,
-   0.888188
+   2,
+   1.7
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "huggingface",
-   "google/gemma-3-4b-it",
-   "input",
-   0.04,
-   0.05
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "huggingface",
-   "google/gemma-3-4b-it",
+   "2026-12-21T13:28:42+00:00",
+   "aimlapi",
+   "alibaba/qwen3.8-max",
    "output",
-   0.05,
-   0.1
+   6,
+   5.1
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "huggingface",
-   "moonshotai/Kimi-K2.6",
+   "2026-12-21T13:28:42+00:00",
+   "edenai",
+   "~deepseek-v4-flash-latest",
    "input",
-   0.57,
-   0.7125
+   0.06,
+   0.14
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "huggingface",
-   "moonshotai/Kimi-K2.6",
+   "2026-12-21T13:28:42+00:00",
+   "edenai",
+   "~deepseek-v4-flash-latest",
    "output",
-   2.4,
-   3.41
+   0.18,
+   0.42
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "google/gemini-4-neon-fast",
+   "2026-12-21T13:28:42+00:00",
+   "edenai",
+   "~kimi-latest",
    "input",
-   5.4,
-   6
+   2.85,
+   4.4
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "google/gemini-4-neon-fast",
+   "2026-12-21T13:28:42+00:00",
+   "edenai",
+   "~kimi-latest",
    "output",
-   27,
-   30
+   14.25,
+   22
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "moonshotai/kimi-k3.1-pro",
+   "2026-12-21T13:28:42+00:00",
+   "edenai",
+   "~kimi-latest",
    "context",
-   770000,
-   1048576
+   1048576,
+   868928
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "moonshotai/kimi-k3.1-pro",
+   "2026-12-21T13:28:42+00:00",
+   "edenai",
+   "~kimi-latest",
    "output_limit",
-   770000,
-   1048576
+   1048576,
+   868928
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "qwen/qwen3.8-27b:tee",
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "google/gemma-3-4b-it",
    "input",
-   0.075,
+   0.05,
    0.04
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "qwen/qwen3.8-27b:tee",
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "google/gemma-3-4b-it",
    "output",
-   1.56,
-   1.25
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "subquadratic/subq-savant-1.4",
-   "input",
-   0,
+   0.1,
    0.05
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "subquadratic/subq-savant-1.4",
-   "output",
-   0,
-   0.25
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "~moonshotai/kimi-pro-latest",
-   "context",
-   770000,
-   1048576
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "kilo",
-   "~moonshotai/kimi-pro-latest",
-   "output_limit",
-   693000,
-   943718
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "glm-5.4",
-   "input",
-   1.4,
-   1.2
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "glm-5.4",
-   "output",
-   4.4,
-   4
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "inkling-2-mini",
-   "input",
-   0.075,
-   0.06
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "inkling-2-mini",
-   "output",
-   0.3,
-   0.24
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "inkling-2-small",
-   "input",
-   0.3,
-   0.15
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "inkling-2-small",
-   "output",
-   1,
-   0.5
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "qwen3.5-9b",
-   "input",
-   0.097,
-   0.085
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "qwen3.5-9b",
-   "output",
-   0.1455,
-   0.125
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "qwen3.6-35b-a3b",
-   "input",
-   0.375,
-   0.12
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "llmgateway",
-   "qwen3.6-35b-a3b",
-   "output",
-   2.25,
-   0.9
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4-flash-vision-exp",
-   "input",
-   0.2156,
-   0.238238
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "nano-gpt",
-   "deepseek/deepseek-v4-flash-vision-exp",
-   "output",
-   0.6468,
-   0.714714
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "obscurify",
-   "anthropic/claude-sonnet-5.5",
-   "input",
-   2.6,
-   2.34
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "obscurify",
-   "anthropic/claude-sonnet-5.5",
-   "output",
-   13,
-   11.7
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
-   "deepseek/deepseek-v4-pro",
-   "input",
-   0.881228,
-   0.888188
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
-   "deepseek/deepseek-v4.1-flash",
-   "input",
-   0.05,
-   0.13
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
-   "deepseek/deepseek-v4.1-flash",
-   "output",
-   0.48,
-   0.59
-  ],
-  [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
-   "google/gemma-4-26b-a4b-it",
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "google/gemma-4-26B-A4B-it",
    "input",
    0.05625,
    0.075
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
-   "google/gemma-4-26b-a4b-it",
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "google/gemma-4-26B-A4B-it",
    "output",
    0.16875,
    0.225
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
-   "moonshotai/kimi-k3.1-pro",
-   "output_limit",
-   770000,
-   1048576
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "moonshotai/Kimi-K2.6",
+   "input",
+   0.7125,
+   0.57
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "moonshotai/Kimi-K2.6",
+   "output",
+   3.41,
+   2.4
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "moonshotai/Kimi-K3",
+   "input",
+   1.5,
+   0.30636
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "moonshotai/Kimi-K3",
+   "output",
+   7.5,
+   10.656
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "kilo",
    "qwen/qwen3.5-9b",
    "input",
    0.085,
    0.075
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
+   "2026-12-21T13:28:42+00:00",
+   "kilo",
    "qwen/qwen3.5-9b",
    "output",
    0.125,
    0.11
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
-   "qwen/qwen3.6-35b-a3b",
+   "2026-12-21T13:28:42+00:00",
+   "nano-gpt",
+   "google/gemma-4-26b-a4b-it:thinking",
    "input",
-   0.117,
-   0.12
+   0.05625,
+   0.075
   ],
   [
-   "2026-12-21T07:47:27+00:00",
-   "openrouter",
-   "qwen/qwen3.6-35b-a3b",
+   "2026-12-21T13:28:42+00:00",
+   "nano-gpt",
+   "google/gemma-4-26b-a4b-it:thinking",
    "output",
-   0.878,
-   0.9
+   0.16875,
+   0.225
   ],
   [
-   "2026-12-21T07:47:27+00:00",
+   "2026-12-21T13:28:42+00:00",
+   "nano-gpt",
+   "moonshotai/kimi-k3",
+   "output",
+   9.6,
+   10.656
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
    "openrouter",
-   "qwen/qwen3.8-27b:tee",
+   "moonshotai/kimi-k3.1-pro",
    "input",
-   0.075,
-   0.04
+   0.207,
+   0.2298
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "openrouter",
+   "moonshotai/kimi-k3.1-pro",
+   "output",
+   8.1,
+   8.991
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "openrouter",
+   "z-ai/glm-5.3",
+   "input",
+   0.0697,
+   0.0774
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "openrouter",
+   "z-ai/glm-5.3",
+   "output",
+   1.4,
+   1.554
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "openrouter",
+   "~moonshotai/kimi-pro-latest",
+   "input",
+   0.207,
+   0.2298
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "openrouter",
+   "~moonshotai/kimi-pro-latest",
+   "output",
+   8.1,
+   8.991
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "respan",
+   "deepseek-v4.1-flash",
+   "input",
+   0.12,
+   0.06
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "respan",
+   "deepseek-v4.1-flash",
+   "output",
+   0.48,
+   0.24
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "respan",
+   "glm-5.3",
+   "input",
+   0.0697,
+   0.179
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-fable-5",
+   "input",
+   5.15,
+   6.18
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-fable-5",
+   "output",
+   25.75,
+   30.9
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-fable-5-1",
+   "input",
+   9.064,
+   6.18
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-fable-5-1",
+   "output",
+   45.32,
+   30.9
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-fable-5-2",
+   "input",
+   7.2512,
+   4.944
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-fable-5-2",
+   "output",
+   36.256,
+   24.72
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-sonnet-4-6",
+   "input",
+   2.7192,
+   1.854
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-sonnet-4-6",
+   "output",
+   13.596,
+   9.27
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-sonnet-5-5",
+   "input",
+   1.8128,
+   1.236
+  ],
+  [
+   "2026-12-21T13:28:42+00:00",
+   "saygm",
+   "claude-sonnet-5-5",
+   "output",
+   9.064,
+   6.18
   ]
  ],
  "drops": [
@@ -645,6 +645,14 @@
    0.26
   ],
   [
+   "2026-12-21T13:28:42+00:00",
+   "huggingface",
+   "moonshotai/Kimi-K3",
+   "input",
+   1.5,
+   0.30636
+  ],
+  [
    "2026-12-19T18:59:51+00:00",
    "openrouter",
    "deepseek/deepseek-v4.1-flash-1214",
@@ -659,20 +667,12 @@
    "input",
    0.15,
    0.034
-  ],
-  [
-   "2026-12-17T01:25:39+00:00",
-   "huggingface",
-   "deepseek-ai/DeepSeek-V3.2",
-   "output",
-   1.6,
-   0.38
   ]
  ],
- "generated_at": "2026-12-21T07:47:27+00:00",
- "listings": 10628,
- "model_ids": 4400,
- "priced": 10180,
+ "generated_at": "2026-12-21T13:28:42+00:00",
+ "listings": 10626,
+ "model_ids": 4397,
+ "priced": 10178,
  "providers": 330,
  "registry_watch": {
   "recent": [],
@@ -726,7 +726,7 @@
   ],
   [
    "kilo",
-   469
+   466
   ],
   [
    "vercel",
@@ -734,7 +734,7 @@
   ],
   [
    "openrouter",
-   376
+   378
   ],
   [
    "edenai",
@@ -758,7 +758,7 @@
   ],
   [
    "requesty",
-   210
+   209
   ],
   [
    "concentrate",
