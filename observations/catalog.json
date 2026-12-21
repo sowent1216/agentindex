@@ -25507,15 +25507,6 @@
  ],
  [
   "entrim",
-  "Qwen/Qwen3.8-27B",
-  0.1,
-  0.4,
-  262144,
-  65536,
-  "deprecated"
- ],
- [
-  "entrim",
   "deepseek-ai/DeepSeek-V4.1-Flash-1017",
   0.2,
   0.6,
@@ -31475,7 +31466,7 @@
  [
   "huggingface",
   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
-  0.35,
+  0.14,
   0.28,
   1048576,
   131072,
@@ -31529,9 +31520,9 @@
  [
   "huggingface",
   "deepseek-ai/DeepSeek-V3.2",
-  0.63,
-  1.12,
-  131072,
+  0.26,
+  0.38,
+  163840,
   65536,
   ""
  ],
@@ -36445,7 +36436,7 @@
   "google/gemini-3.1-flash-image",
   0.5,
   3,
-  131072,
+  65536,
   32768,
   ""
  ],
@@ -36669,18 +36660,18 @@
   "kilo",
   "google/gemma-3-27b-it",
   0.08,
-  0.45,
+  0.16,
   131072,
-  131072,
+  16384,
   ""
  ],
  [
   "kilo",
   "google/gemma-3-4b-it",
-  0.04,
   0.05,
+  0.1,
   131072,
-  131072,
+  16384,
   ""
  ],
  [
@@ -37553,7 +37544,7 @@
   0.06,
   0.16,
   262144,
-  65536,
+  262144,
   ""
  ],
  [
@@ -38549,8 +38540,8 @@
  [
   "kilo",
   "qwen/qwen3-235b-a22b-2507",
-  0.09,
-  0.55,
+  0.14,
+  0.8,
   262144,
   16384,
   ""
@@ -40150,33 +40141,6 @@
  ],
  [
   "kitani",
-  "deepseek/deepseek-v4-pro-0813",
-  1.2,
-  3.8,
-  1000000,
-  384000,
-  ""
- ],
- [
-  "kitani",
-  "deepseek/deepseek-v4.1-flash-1017",
-  0.25,
-  1.1,
-  1000000,
-  384000,
-  ""
- ],
- [
-  "kitani",
-  "deepseek/deepseek-v4.1-flash-1017-thinking",
-  0.25,
-  1.1,
-  1000000,
-  384000,
-  ""
- ],
- [
-  "kitani",
   "google/gemma-4-12b-it",
   0.045,
   0.23,
@@ -40209,24 +40173,6 @@
   0.10863,
   8192,
   4096,
-  ""
- ],
- [
-  "kitani",
-  "z-ai/glm-5.3",
-  1.3,
-  4.25,
-  1000000,
-  131072,
-  ""
- ],
- [
-  "kitani",
-  "z-ai/glm-5.3-flash",
-  0.15,
-  0.5,
-  1000000,
-  131072,
   ""
  ],
  [
@@ -52746,7 +52692,16 @@
   0.51,
   1048576,
   943718,
-  ""
+  "deprecated"
+ ],
+ [
+  "munito",
+  "allenai/molmo3-4b",
+  0.25,
+  0.75,
+  12800,
+  11520,
+  "beta"
  ],
  [
   "munito",
@@ -52755,7 +52710,7 @@
   0.25,
   1048576,
   943718,
-  ""
+  "deprecated"
  ],
  [
   "munito",
@@ -52764,7 +52719,25 @@
   1,
   1048576,
   943718,
+  ""
+ ],
+ [
+  "munito",
+  "deepseek-ai/deepseek-v4.1-flash-1214",
+  0.23,
+  0.9,
+  1048576,
+  943718,
   "beta"
+ ],
+ [
+  "munito",
+  "google/gemma-4-12b",
+  0.1,
+  0.3,
+  32768,
+  29491,
+  ""
  ],
  [
   "munito",
@@ -52773,7 +52746,34 @@
   2.4,
   262144,
   235929,
+  "deprecated"
+ ],
+ [
+  "munito",
+  "qwen/qwen4-35b-a3b",
+  0.06,
+  0.36,
+  1048576,
+  943718,
+  "beta"
+ ],
+ [
+  "munito",
+  "thinkingmachines/inkling-2-mini",
+  0.1,
+  0.4,
+  1048576,
+  943718,
   ""
+ ],
+ [
+  "munito",
+  "xiaofengalg/mechvl-4b-rl",
+  0.25,
+  0.75,
+  16384,
+  14745,
+  "beta"
  ],
  [
   "munito",
@@ -52782,7 +52782,7 @@
   0.45,
   1048576,
   943718,
-  ""
+  "deprecated"
  ],
  [
   "munito-eu",
@@ -52791,7 +52791,16 @@
   0.56,
   1048576,
   943718,
-  ""
+  "deprecated"
+ ],
+ [
+  "munito-eu",
+  "allenai/molmo3-4b",
+  0.28,
+  0.83,
+  12800,
+  11520,
+  "beta"
  ],
  [
   "munito-eu",
@@ -52800,6 +52809,33 @@
   0.28,
   1048576,
   943718,
+  "deprecated"
+ ],
+ [
+  "munito-eu",
+  "deepseek-ai/deepseek-v4.1-flash-1017",
+  0.3,
+  1.2,
+  1048576,
+  943718,
+  ""
+ ],
+ [
+  "munito-eu",
+  "deepseek-ai/deepseek-v4.1-flash-1214",
+  0.25,
+  1,
+  1048576,
+  943718,
+  "beta"
+ ],
+ [
+  "munito-eu",
+  "google/gemma-4-12b",
+  0.11,
+  0.33,
+  32768,
+  29491,
   ""
  ],
  [
@@ -52809,7 +52845,34 @@
   2.7,
   262144,
   235929,
+  "deprecated"
+ ],
+ [
+  "munito-eu",
+  "qwen/qwen4-35b-a3b",
+  0.066,
+  0.4,
+  1048576,
+  943718,
+  "beta"
+ ],
+ [
+  "munito-eu",
+  "thinkingmachines/inkling-2-mini",
+  0.11,
+  0.44,
+  1048576,
+  943718,
   ""
+ ],
+ [
+  "munito-eu",
+  "xiaofengalg/mechvl-4b-rl",
+  0.28,
+  0.83,
+  16384,
+  14745,
+  "beta"
  ],
  [
   "munito-eu",
@@ -52818,7 +52881,7 @@
   0.5,
   1048576,
   943718,
-  ""
+  "deprecated"
  ],
  [
   "nan",
@@ -54245,8 +54308,8 @@
  [
   "nano-gpt",
   "deepseek/deepseek-v4-flash-vision-exp",
-  0.238238,
-  0.714714,
+  0.2156,
+  0.6468,
   1048576,
   384000,
   ""
@@ -65379,18 +65442,18 @@
   "openrouter",
   "google/gemma-3-27b-it",
   0.08,
-  0.45,
+  0.16,
   131072,
-  131072,
+  16384,
   ""
  ],
  [
   "openrouter",
   "google/gemma-3-4b-it",
-  0.04,
   0.05,
+  0.1,
   131072,
-  131072,
+  16384,
   ""
  ],
  [
@@ -65945,11 +66008,11 @@
  [
   "openrouter",
   "moonshotai/kimi-k2.5",
-  0.5,
-  2.5,
+  0.6,
+  3,
   262144,
   262144,
-  ""
+  "deprecated"
  ],
  [
   "openrouter",
@@ -66089,10 +66152,10 @@
  [
   "openrouter",
   "nvidia/nemotron-3.5-lightning",
-  0.02,
-  0.096,
+  0.025,
+  0.1,
   262144,
-  65536,
+  262144,
   ""
  ],
  [
@@ -66800,8 +66863,8 @@
  [
   "openrouter",
   "qwen/qwen3-235b-a22b-2507",
-  0.09,
-  0.55,
+  0.14,
+  0.8,
   262144,
   16384,
   ""
@@ -77681,8 +77744,8 @@
  [
   "saygm",
   "gpt-6-luna",
-  0.0824,
-  0.412,
+  0.0515,
+  0.2575,
   1050000,
   128000,
   ""
@@ -84106,6 +84169,1635 @@
  ],
  [
   "trustedrouter",
+  "aion-labs/aion-2.0",
+  0.844,
+  1.688,
+  131072,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "aion-labs/aion-3.0",
+  3.165,
+  6.33,
+  131072,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "aion-labs/aion-3.0-mini",
+  0.7385,
+  1.477,
+  131072,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-fable-5",
+  10.55,
+  52.75,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-fable-5.1",
+  10.55,
+  52.75,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-fable-5.2",
+  8.44,
+  42.2,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-haiku-4.5",
+  1.055,
+  5.275,
+  200000,
+  64000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-haiku-5.5",
+  0.1055,
+  0.5275,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-opus-4.5",
+  5.275,
+  26.375,
+  200000,
+  64000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-opus-4.6",
+  5.275,
+  26.375,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-opus-4.7",
+  5.275,
+  26.375,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-opus-4.8",
+  5.275,
+  26.375,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-opus-5",
+  5.275,
+  26.375,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-opus-5.5",
+  4.22,
+  21.1,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-sonnet-4.6",
+  3.165,
+  15.825,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-sonnet-5",
+  2.11,
+  10.55,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "anthropic/claude-sonnet-5.5",
+  2.11,
+  10.55,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+  0.7385,
+  1.2238,
+  128000,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-r1-0528",
+  0.5275,
+  2.26825,
+  163840,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v3",
+  0.26375,
+  0.93895,
+  163840,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v3-0324",
+  0.30595,
+  1.2027,
+  128000,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v3.1",
+  0.26375,
+  1.00225,
+  163840,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v3.1-terminus",
+  0.28485,
+  1.055,
+  163840,
+  163840,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v3.2",
+  0.2743,
+  0.4009,
+  163840,
+  64000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v3.2-exp",
+  0.2743,
+  0.4009,
+  163840,
+  163840,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4-flash",
+  0.09495,
+  0.1899,
+  1048576,
+  393216,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4-flash-0731",
+  0.047475,
+  0.09495,
+  1048576,
+  384000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4-flash-0731-fast",
+  0.13715,
+  0.24265,
+  1000000,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4-flash-vision-exp",
+  0.4642,
+  1.3926,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4-pro",
+  0.15825,
+  0.633,
+  1048576,
+  393216,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4-pro-0423",
+  1.3715,
+  2.743,
+  1048576,
+  393216,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4-pro-0813",
+  1.3926,
+  4.1778,
+  1048576,
+  393216,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4.1-flash",
+  0.01055,
+  0.2532,
+  1048576,
+  384000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4.1-flash-1017",
+  0.05275,
+  0.2532,
+  1048576,
+  393216,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4.1-flash-1017-fast",
+  0.633,
+  2.532,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4.1-flash-1214",
+  0.02954,
+  0.2532,
+  1048576,
+  393216,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "deepseek/deepseek-v4.1-flash-fast",
+  0.633,
+  2.532,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "elorian/glimpse",
+  0.633,
+  3.165,
+  262144,
+  256000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "fireworks/ember-1",
+  3.165,
+  15.825,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-2.5-pro",
+  1.31875,
+  10.55,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3-flash-preview",
+  0.5275,
+  3.165,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3.1-flash-lite",
+  0.26375,
+  1.5825,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3.1-pro-preview",
+  2.11,
+  12.66,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3.1-pro-preview-customtools",
+  2.11,
+  12.66,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3.5-flash",
+  1.5825,
+  9.495,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3.5-flash-lite",
+  0.3165,
+  2.6375,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3.6-flash",
+  0.79125,
+  3.95625,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3.7-flash",
+  0.79125,
+  3.95625,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-3.8-flash",
+  0.79125,
+  3.95625,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-4-argon",
+  4.22,
+  21.1,
+  1048576,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-4-carbon",
+  4.22,
+  21.1,
+  1048576,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-4-hydrogen",
+  1.5825,
+  7.9125,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-4-neon",
+  3.165,
+  15.825,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemini-helium",
+  1.5825,
+  7.9125,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemma-3-12b-it",
+  0.05275,
+  0.15825,
+  131072,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemma-3-27b-it",
+  0.0844,
+  0.1688,
+  131072,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemma-3-4b-it",
+  0.0422,
+  0.0844,
+  131072,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemma-4-26b-a4b-it",
+  0.0422,
+  0.15403,
+  262144,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "google/gemma-4-31b-it",
+  0.1266,
+  0.3587,
+  262144,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "ibm-granite/granite-4.2-8b",
+  0.0633,
+  0.15825,
+  131072,
+  117964,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "inception/mercury-3",
+  0.1055,
+  0.36925,
+  1000000,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "inclusionai/ling-3.0-flash",
+  0.0633,
+  0.1899,
+  262144,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "inclusionai/ling-3.1-flash",
+  0.3165,
+  0.9495,
+  1000000,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "inclusionai/ling-3.2-flash",
+  0.3165,
+  0.9495,
+  262144,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "inclusionai/lingsante-3.1-air-vl",
+  0.1266,
+  0.3798,
+  131072,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta-llama/llama-3.1-8b-instruct",
+  0.15825,
+  0.47475,
+  131072,
+  4096,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta-llama/llama-3.2-3b",
+  0.15825,
+  0.633,
+  128000,
+  4096,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta-llama/llama-3.3-70b-instruct",
+  0.211,
+  0.5275,
+  131072,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta-llama/llama-4-maverick",
+  0.5275,
+  1.5825,
+  524288,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta/muse-ember",
+  0.1055,
+  0.5275,
+  1048576,
+  524288,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta/muse-ember-1.1",
+  0.07385,
+  0.36925,
+  1048576,
+  524288,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta/muse-spark-1.1",
+  1.31875,
+  4.48375,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta/muse-spark-1.2",
+  1.31875,
+  4.48375,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta/muse-spark-1.3",
+  1.31875,
+  4.48375,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "meta/muse-wonder",
+  4.22,
+  21.1,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "minimax/minimax-m2",
+  0.292763,
+  1.17105,
+  1000000,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "minimax/minimax-m2.5",
+  0.311225,
+  1.266,
+  196608,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "minimax/minimax-m3",
+  0.28485,
+  1.1605,
+  524288,
+  524288,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "minimax/minimax-m3.1-flash",
+  0.15825,
+  0.633,
+  1048576,
+  524288,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "minimax/minimax-m4",
+  0.844,
+  3.2705,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/devstral-small-2507",
+  0.7385,
+  1.2238,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/ministral-14b-2512",
+  0.211,
+  0.211,
+  262144,
+  209715,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/ministral-3b-2512",
+  0.1055,
+  0.1055,
+  131072,
+  104857,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/ministral-8b-2512",
+  0.15825,
+  0.15825,
+  262144,
+  209715,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/mistral-5-flash",
+  0.22155,
+  0.633,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/mistral-5-nano",
+  0.110775,
+  0.3165,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/mistral-7b-instruct-v0.3",
+  0.422,
+  0.844,
+  4096,
+  4096,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/mistral-large-4",
+  0.7385,
+  2.2155,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/mistral-small-2603",
+  0.15825,
+  0.633,
+  262144,
+  209715,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "mistralai/mistral-small-3.1-24b-instruct",
+  0.370305,
+  0.585525,
+  128000,
+  102400,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k2-0905",
+  0.633,
+  2.6375,
+  262144,
+  98304,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k2-instruct",
+  0.60135,
+  2.4265,
+  131072,
+  98304,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k2.5",
+  0.51695,
+  2.6375,
+  262144,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k2.6",
+  0.701575,
+  3.587,
+  262144,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k2.7-code",
+  0.66465,
+  3.587,
+  262144,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k2.7-code-highspeed",
+  2.0045,
+  8.44,
+  262144,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k3",
+  0.20045,
+  8.70375,
+  1048576,
+  1048576,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k3-fast",
+  4.7475,
+  23.7375,
+  1048576,
+  1048576,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "moonshotai/kimi-k3.1-pro",
+  0.199395,
+  4.1567,
+  1048576,
+  1048576,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "nousresearch/hermes-2-pro-llama-3-8b",
+  0.39035,
+  0.4009,
+  8192,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "nousresearch/hermes-3-llama-3.1-70b",
+  3.0384,
+  3.0384,
+  32768,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "nvidia/nemotron-3-super-120b-a12b",
+  0.079125,
+  0.422,
+  262144,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "nvidia/nemotron-3-ultra-550b-a55b",
+  0.5275,
+  2.321,
+  262144,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "nvidia/nemotron-3.5-lightning",
+  0.043255,
+  0.151076,
+  262144,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "nvidia/nemotron-3.5-super-vl",
+  0.1055,
+  0.422,
+  1048576,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  0.211,
+  0.5275,
+  1048576,
+  1048576,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-4.1",
+  2.11,
+  8.44,
+  1047576,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-4.1-mini",
+  0.422,
+  1.688,
+  1047576,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-4o",
+  2.6375,
+  10.55,
+  128000,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-4o-2024-08-06",
+  2.6375,
+  10.55,
+  128000,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-4o-2024-11-20",
+  2.6375,
+  10.55,
+  128000,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-4o-mini",
+  0.15825,
+  0.633,
+  128000,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-4o-mini-2024-07-18",
+  0.15825,
+  0.633,
+  128000,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.1",
+  1.31875,
+  10.55,
+  400000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.2",
+  1.84625,
+  14.77,
+  400000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.3-codex",
+  1.84625,
+  14.77,
+  400000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.4",
+  2.6375,
+  15.825,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.4-mini",
+  0.79125,
+  4.7475,
+  400000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.4-nano",
+  0.211,
+  1.31875,
+  400000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.5",
+  5.275,
+  31.65,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.6-luna",
+  0.211,
+  1.266,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.6-sol",
+  5.275,
+  31.65,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-5.6-terra",
+  2.11,
+  12.66,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-6-astra",
+  10.55,
+  52.75,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-6-luna",
+  0.1055,
+  0.5275,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-6-sol",
+  2.11,
+  10.55,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-6.1-sol",
+  2.11,
+  10.55,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-6.1-terra",
+  1.055,
+  5.275,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-6.2-astra",
+  8.44,
+  42.2,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-6.2-sol",
+  2.11,
+  10.55,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-oss-120b",
+  0.039035,
+  0.17935,
+  131072,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-oss-20b",
+  0.01,
+  0.047475,
+  131072,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "openai/gpt-oss-safeguard-120b",
+  0.15825,
+  0.633,
+  131072,
+  16000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen2.5-72b-instruct",
+  0.3798,
+  0.422,
+  32768,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen2.5-7b-instruct",
+  0.05275,
+  0.05275,
+  32768,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen2.5-coder-0.5b",
+  0.0422,
+  0.0844,
+  32768,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen2.5-coder-32b-instruct",
+  0.6963,
+  1.055,
+  32768,
+  8192,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-14b",
+  0.07385,
+  0.24054,
+  40960,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-235b-a22b-instruct-2507",
+  0.09495,
+  0.58025,
+  262144,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-30b-a3b",
+  0.100225,
+  0.300675,
+  40960,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-30b-a3b-instruct-2507",
+  0.09495,
+  0.3165,
+  262144,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-32b",
+  0.100225,
+  0.300675,
+  40960,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-coder-30b-a3b-instruct",
+  0.07385,
+  0.2954,
+  262144,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-coder-480b-a35b-instruct",
+  0.4009,
+  1.63525,
+  256000,
+  16000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-coder-flash",
+  0.3165,
+  1.5825,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-coder-next",
+  0.1266,
+  0.844,
+  262144,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-next-80b-a3b-instruct",
+  0.09495,
+  1.1605,
+  262144,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-vl-235b-a22b-instruct",
+  0.211,
+  0.9284,
+  262144,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-vl-30b-a3b-instruct",
+  0.15825,
+  0.5275,
+  262144,
+  16384,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-vl-8b-instruct",
+  0.1899,
+  0.7174,
+  262144,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3-vl-plus",
+  0.211,
+  1.055,
+  262000,
+  32000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.5-122b-a10b",
+  0.2321,
+  2.1944,
+  262144,
+  120000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.5-27b",
+  0.26375,
+  2.11,
+  262144,
+  81920,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.5-35b-a3b",
+  0.1477,
+  1.055,
+  262144,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.5-397b-a17b",
+  0.47475,
+  3.165,
+  262144,
+  81920,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.5-9b",
+  0.0422,
+  0.068575,
+  262144,
+  40960,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.5-flash",
+  0.1055,
+  0.422,
+  1000000,
+  67072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.5-plus",
+  0.422,
+  2.532,
+  1000000,
+  67072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.6-27b",
+  0.15825,
+  1.42425,
+  262144,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.6-35b-a3b",
+  0.047475,
+  0.3165,
+  262144,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.6-flash",
+  0.26375,
+  1.5825,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.6-plus",
+  0.342875,
+  2.05725,
+  262144,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.7-flash",
+  0.03165,
+  0.13715,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.7-plus",
+  0.422,
+  1.688,
+  1000000,
+  67072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.8-2.4t-a95b",
+  1.055,
+  4.22,
+  1000000,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.8-27b",
+  0.047475,
+  0.3376,
+  65536,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen3.8-flash",
+  0.119215,
+  0.40301,
+  1000000,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen4-35b-a3b",
+  0.03798,
+  0.2321,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "qwen/qwen4-max",
+  1.490715,
+  4.4732,
+  1000000,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "radixark/daisyrose-27b",
+  0.211,
+  2.6375,
+  262144,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "reflection/beam-1.0-501b-a23b",
+  0.302785,
+  1.0128,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "relace/relace-search",
+  1.055,
+  3.165,
+  256000,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "sao10k/l3-lunaris-8b",
+  0.097588,
+  0.100225,
+  8192,
+  7372,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "stepfun/step-3.5-flash-2603",
+  0.1055,
+  0.3165,
+  262144,
+  256000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "stepfun/step-3.7-flash",
+  0.211,
+  1.21325,
+  262144,
+  256000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "stepfun/step-5",
+  1.055,
+  2.8485,
+  1048576,
+  64000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "tencent/hy4",
+  0.439935,
+  1.319278,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "tencent/hy4-flash",
+  0.0422,
+  0.1688,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "thedrummer/unslopnemo-12b",
+  0.229463,
+  0.261113,
+  1024000,
+  32768,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "thinkingmachines/inkling-2-mini",
+  0.03587,
+  0.142425,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "thinkingmachines/inkling-2-small",
+  0.3165,
+  1.055,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
   "trustedrouter/auto",
   null,
   null,
@@ -84168,6 +85860,240 @@
   ""
  ],
  [
+  "trustedrouter",
+  "x-ai/grok-4.3",
+  1.31875,
+  2.6375,
+  1000000,
+  30000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "x-ai/grok-4.5",
+  2.11,
+  6.33,
+  500000,
+  500000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "x-ai/grok-4.6",
+  2.11,
+  6.33,
+  500000,
+  500000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "x-ai/grok-4.7",
+  2.11,
+  6.33,
+  500000,
+  500000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "xiaomi/mimo-v2.6-flash",
+  0.11816,
+  0.23632,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "xiaomi/mimo-v2.6-pro",
+  0.45365,
+  0.91785,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "xiaomi/mimo-v2.6-pro-ultraspeed",
+  4.58925,
+  9.1785,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-4.5-air",
+  0.1477,
+  0.9073,
+  131072,
+  98304,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-4.6",
+  0.45365,
+  1.84625,
+  202752,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-4.7",
+  0.3798,
+  1.661625,
+  202752,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-4.7-flash",
+  0.063828,
+  0.422,
+  131072,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5",
+  0.857188,
+  2.613763,
+  204800,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.1",
+  1.167358,
+  3.667708,
+  204800,
+  128000,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.2",
+  0.7174,
+  1.5825,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.2-fast",
+  2.2155,
+  6.963,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.3",
+  0.1899,
+  1.477,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.3-fast",
+  2.2155,
+  6.963,
+  1048576,
+  262144,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.3-flash",
+  0.026375,
+  0.07385,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.3-flashx",
+  0.39035,
+  1.31875,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.3-flashx-legal",
+  0.39035,
+  1.31875,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5.4",
+  1.477,
+  4.642,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "z-ai/glm-5v-turbo",
+  1.266,
+  4.22,
+  202752,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "zai-org/glm-4.5-air",
+  0.13715,
+  0.89675,
+  131072,
+  98304,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "zai-org/glm-4.6",
+  0.58025,
+  2.321,
+  204800,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "zai-org/glm-4.7",
+  0.633,
+  2.321,
+  204800,
+  131072,
+  ""
+ ],
+ [
+  "trustedrouter",
+  "zai-org/glm-5",
+  1.055,
+  3.376,
+  202800,
+  131072,
+  ""
+ ],
+ [
   "trustedtokens",
   "Qwen/Qwen3.6-35B-A3B-FP8",
   null,
@@ -84187,20 +86113,38 @@
  ],
  [
   "trustedtokens",
+  "Qwen/Qwen4-35B-A3B-FP8",
+  null,
+  null,
+  1048576,
+  262144,
+  "beta"
+ ],
+ [
+  "trustedtokens",
+  "auto",
+  null,
+  null,
+  1000000,
+  1000000,
+  "beta"
+ ],
+ [
+  "trustedtokens",
   "deepseek-ai/DeepSeek-V4.1-Flash-1017",
   null,
   null,
   1000000,
   384000,
-  ""
+  "deprecated"
  ],
  [
   "trustedtokens",
-  "google/diffusiongemma-26B-A4B-it",
+  "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   null,
   null,
-  262144,
-  32768,
+  1000000,
+  384000,
   ""
  ],
  [
@@ -84232,11 +86176,29 @@
  ],
  [
   "trustedtokens",
-  "zai-org/GLM-5.2",
+  "tencent/Hy4-flash-FP8",
   null,
   null,
-  1000000,
-  131072,
+  1048576,
+  65536,
+  "beta"
+ ],
+ [
+  "trustedtokens",
+  "thinkingmachines/Inkling-2-Mini",
+  null,
+  null,
+  1048576,
+  65536,
+  "beta"
+ ],
+ [
+  "trustedtokens",
+  "tngtech/DeepSeek-TNG-R1T2-Chimera",
+  null,
+  null,
+  65536,
+  65536,
   ""
  ],
  [
@@ -84610,18 +86572,36 @@
  ],
  [
   "unrestricted",
-  "deepseek-v4.1-flash-uncensored",
-  0.15,
-  0.6,
+  "deepseek-v4.1-flash-1017",
+  0.3,
+  1.2,
   1048576,
   65536,
   ""
  ],
  [
   "unrestricted",
+  "deepseek-v4.1-flash-1214-uncensored",
+  0.43,
+  1.485,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "unrestricted",
+  "deepseek-v4.1-flash-uncensored",
+  0.43,
+  1.485,
+  1048576,
+  65536,
+  "deprecated"
+ ],
+ [
+  "unrestricted",
   "glm-5.3-flash-uncensored",
-  0.2,
-  0.6,
+  0.25,
+  0.65,
   1048576,
   32768,
   ""
@@ -84629,10 +86609,19 @@
  [
   "unrestricted",
   "qwen3.8-27b-uncensored",
-  0.5,
-  1,
+  0.05,
+  0.16,
   262144,
   32768,
+  "deprecated"
+ ],
+ [
+  "unrestricted",
+  "qwen4-35b-a3b-uncensored",
+  0.05,
+  0.16,
+  1048576,
+  65536,
   ""
  ],
  [
@@ -90668,8 +92657,8 @@
  [
   "wafer.ai",
   "DeepSeek-V4-Flash-0423",
-  0.14,
-  0.28,
+  0.12,
+  0.17,
   1048576,
   384000,
   ""
@@ -90704,7 +92693,7 @@
  [
   "wafer.ai",
   "DeepSeek-V4.1-Flash-1017",
-  0.13,
+  0.066,
   0.5,
   1048576,
   384000,
@@ -90722,8 +92711,8 @@
  [
   "wafer.ai",
   "GLM-5.3",
-  0.2,
-  1.8,
+  0.179,
+  1.4,
   1048576,
   131072,
   ""
@@ -90740,28 +92729,37 @@
  [
   "wafer.ai",
   "Kimi-K3",
-  0.6,
+  0.192,
   15,
   1048576,
-  1048576,
+  131072,
   ""
  ],
  [
   "wafer.ai",
   "Kimi-K3.1-Pro",
-  2,
-  10,
-  1048576,
-  1048576,
+  1.8,
+  9,
+  770000,
+  131072,
+  ""
+ ],
+ [
+  "wafer.ai",
+  "Kimi-K3.1-Pro-US",
+  1.8,
+  8.1,
+  770000,
+  131072,
   ""
  ],
  [
   "wafer.ai",
   "Qwen3.8-27B",
   0.06,
-  2.3,
+  1.96,
   262144,
-  131072,
+  120000,
   ""
  ],
  [
