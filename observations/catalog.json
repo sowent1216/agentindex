@@ -9991,6 +9991,15 @@
  ],
  [
   "anthropic",
+  "claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "anthropic",
   "claude-sonnet-4-6",
   3,
   15,
@@ -10010,6 +10019,15 @@
  [
   "anthropic",
   "claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "anthropic",
+  "claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -10765,6 +10783,15 @@
  ],
  [
   "azure",
+  "claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "azure",
   "claude-sonnet-4-6",
   3,
   15,
@@ -10784,6 +10811,15 @@
  [
   "azure",
   "claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "azure",
+  "claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -11755,6 +11791,15 @@
  ],
  [
   "azure-cognitive-services",
+  "claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "azure-cognitive-services",
   "claude-sonnet-4-6",
   3,
   15,
@@ -11774,6 +11819,15 @@
  [
   "azure-cognitive-services",
   "claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "azure-cognitive-services",
+  "claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -22411,6 +22465,15 @@
  ],
  [
   "edenai",
+  "claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "edenai",
   "claude-opus-5.5",
   4,
   20,
@@ -22430,6 +22493,15 @@
  [
   "edenai",
   "claude-sonnet-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "edenai",
+  "claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -24796,6 +24868,24 @@
  ],
  [
   "empiriolabs",
+  "ernie-5-5-flash-preview",
+  0.21,
+  0.8475,
+  1048576,
+  1048576,
+  "beta"
+ ],
+ [
+  "empiriolabs",
+  "ernie-light-dt-1-0",
+  0.8475,
+  2.955,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "empiriolabs",
   "fugu-max",
   2,
   6,
@@ -24862,6 +24952,15 @@
   "glm-4-6v-flash",
   0,
   0,
+  131072,
+  32768,
+  ""
+ ],
+ [
+  "empiriolabs",
+  "glm-4-6v-flashx",
+  0.04,
+  0.4,
   131072,
   32768,
   ""
@@ -25057,6 +25156,15 @@
  ],
  [
   "empiriolabs",
+  "muse-glimmer-1-5-30b",
+  0.15,
+  0.6,
+  1048576,
+  32768,
+  ""
+ ],
+ [
+  "empiriolabs",
   "muse-glimmer-30b",
   0.2,
   0.8,
@@ -25089,6 +25197,51 @@
   4.25,
   1048576,
   131072,
+  ""
+ ],
+ [
+  "empiriolabs",
+  "nova-lite-1-0",
+  0.069,
+  0.28,
+  317379,
+  10000,
+  ""
+ ],
+ [
+  "empiriolabs",
+  "nova-lite-2",
+  0.36,
+  3,
+  1000000,
+  131072,
+  ""
+ ],
+ [
+  "empiriolabs",
+  "nova-micro-1-0",
+  0.04,
+  0.16,
+  133003,
+  10000,
+  ""
+ ],
+ [
+  "empiriolabs",
+  "nova-pro-1-0",
+  0.9,
+  3.6,
+  317319,
+  10000,
+  ""
+ ],
+ [
+  "empiriolabs",
+  "qwen-audio-3-1-understanding",
+  1.06,
+  0.48,
+  65536,
+  65536,
   ""
  ],
  [
@@ -25390,11 +25543,29 @@
  ],
  [
   "empiriolabs",
+  "stepaudio-2-5-chat",
+  1.5,
+  3.5,
+  262144,
+  131072,
+  ""
+ ],
+ [
+  "empiriolabs",
   "stepaudio-3-chat",
   1.5,
   3.5,
   262144,
   131072,
+  ""
+ ],
+ [
+  "empiriolabs",
+  "unlimited-svg",
+  0.3,
+  1.2,
+  32768,
+  32768,
   ""
  ],
  [
@@ -26029,6 +26200,33 @@
  ],
  [
   "fastrouter",
+  "google/gemini-4-carbon",
+  4,
+  20,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "fastrouter",
+  "google/gemini-4-hydrogen",
+  1.5,
+  7.5,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "fastrouter",
+  "google/gemini-4-neon",
+  3,
+  15,
+  1048576,
+  65536,
+  ""
+ ],
+ [
+  "fastrouter",
   "google/gemma-4-31b-it",
   0.1,
   0.3,
@@ -26056,6 +26254,24 @@
  ],
  [
   "fastrouter",
+  "meta/muse-ember-1.0",
+  0.1,
+  0.5,
+  1048576,
+  524288,
+  ""
+ ],
+ [
+  "fastrouter",
+  "meta/muse-spark-1.2",
+  1.25,
+  4.25,
+  1048576,
+  131072,
+  ""
+ ],
+ [
+  "fastrouter",
   "minimax/minimax-m2.7",
   0.3,
   1.2,
@@ -26074,11 +26290,29 @@
  ],
  [
   "fastrouter",
+  "minimax/minimax-m3.1-flash",
+  0.15,
+  0.6,
+  1000000,
+  524288,
+  ""
+ ],
+ [
+  "fastrouter",
   "moonshotai/kimi-k2.6",
   0.75,
   3.5,
   262144,
   262144,
+  ""
+ ],
+ [
+  "fastrouter",
+  "moonshotai/kimi-k3",
+  2.7,
+  13.5,
+  1048576,
+  1048576,
   ""
  ],
  [
@@ -26272,6 +26506,33 @@
  ],
  [
   "fastrouter",
+  "openai/gpt-6.2-astra",
+  8,
+  40,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "fastrouter",
+  "openai/gpt-6.2-sol",
+  2,
+  10,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "fastrouter",
+  "openai/gpt-6.3-astra",
+  8,
+  40,
+  1050000,
+  128000,
+  ""
+ ],
+ [
+  "fastrouter",
   "openai/gpt-image-2",
   null,
   null,
@@ -26299,6 +26560,15 @@
  ],
  [
   "fastrouter",
+  "qwen/qwen4-35b-a3b",
+  0.06,
+  0.36,
+  1000000,
+  262144,
+  ""
+ ],
+ [
+  "fastrouter",
   "sarvam/sarvam-105b",
   0.04,
   0.16,
@@ -26322,6 +26592,15 @@
   2.5,
   1000000,
   30000,
+  ""
+ ],
+ [
+  "fastrouter",
+  "x-ai/grok-4.5",
+  2,
+  6,
+  500000,
+  500000,
   ""
  ],
  [
@@ -26777,8 +27056,8 @@
  [
   "fireworks-ai",
   "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
-  0.15,
-  0.5,
+  0.375,
+  1.25,
   1048576,
   131072,
   ""
@@ -28828,6 +29107,15 @@
  ],
  [
   "google-vertex",
+  "claude-opus-5-6@default",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "google-vertex",
   "claude-opus-5@default",
   5,
   25,
@@ -28847,6 +29135,15 @@
  [
   "google-vertex",
   "claude-sonnet-5-5@default",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "google-vertex",
+  "claude-sonnet-5-6@default",
   2,
   10,
   1000000,
@@ -29278,6 +29575,15 @@
  ],
  [
   "google-vertex-anthropic",
+  "claude-opus-5-6@default",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "google-vertex-anthropic",
   "claude-opus-5@default",
   5,
   25,
@@ -29297,6 +29603,15 @@
  [
   "google-vertex-anthropic",
   "claude-sonnet-5-5@default",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "google-vertex-anthropic",
+  "claude-sonnet-5-6@default",
   2,
   10,
   1000000,
@@ -31385,8 +31700,8 @@
  [
   "huggingface",
   "Qwen/Qwen3.5-9B",
-  0.077,
-  0.113,
+  0.085,
+  0.125,
   262144,
   65536,
   ""
@@ -31565,8 +31880,8 @@
  [
   "huggingface",
   "deepseek-ai/DeepSeek-V4-Pro",
-  0.84683,
-  1.5228,
+  0.68459,
+  1.5522,
   1048576,
   393216,
   ""
@@ -31610,8 +31925,8 @@
  [
   "huggingface",
   "dphn/Dolphin-Mistral-24B-Venice-Edition",
-  0.2,
-  0.9,
+  0.1,
+  0.45,
   128000,
   8192,
   ""
@@ -31655,8 +31970,8 @@
  [
   "huggingface",
   "google/gemma-4-26B-A4B-it",
-  0.075,
-  0.225,
+  0.06375,
+  0.19125,
   262144,
   32768,
   ""
@@ -35947,6 +36262,15 @@
  ],
  [
   "kilo",
+  "anthropic/claude-opus-5.6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "kilo",
   "anthropic/claude-sonnet-4.5",
   3,
   15,
@@ -35975,6 +36299,15 @@
  [
   "kilo",
   "anthropic/claude-sonnet-5.5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "kilo",
+  "anthropic/claude-sonnet-5.6",
   2,
   10,
   1000000,
@@ -36047,8 +36380,8 @@
  [
   "kilo",
   "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-  0.2,
-  0.9,
+  0.1,
+  0.45,
   128000,
   8192,
   ""
@@ -36285,6 +36618,15 @@
   2,
   1048576,
   262144,
+  ""
+ ],
+ [
+  "kilo",
+  "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+  0.375,
+  1.5,
+  1048576,
+  1048576,
   ""
  ],
  [
@@ -39128,7 +39470,7 @@
   0.05,
   0.25,
   4194304,
-  4194304,
+  32768,
   ""
  ],
  [
@@ -40987,6 +41329,15 @@
  ],
  [
   "llmgateway",
+  "claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway",
   "claude-sonnet-4-5",
   3,
   15,
@@ -41024,6 +41375,15 @@
  [
   "llmgateway",
   "claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway",
+  "claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -43435,6 +43795,15 @@
  ],
  [
   "llmgateway-providers",
+  "anthropic/claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway-providers",
   "anthropic/claude-sonnet-4-6",
   3,
   15,
@@ -43454,6 +43823,15 @@
  [
   "llmgateway-providers",
   "anthropic/claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway-providers",
+  "anthropic/claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -43570,6 +43948,15 @@
  ],
  [
   "llmgateway-providers",
+  "aws-bedrock/claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway-providers",
   "aws-bedrock/claude-sonnet-4-5",
   3,
   15,
@@ -43607,6 +43994,15 @@
  [
   "llmgateway-providers",
   "aws-bedrock/claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway-providers",
+  "aws-bedrock/claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -43876,6 +44272,15 @@
  ],
  [
   "llmgateway-providers",
+  "azure-anthropic/claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway-providers",
   "azure-anthropic/claude-sonnet-5",
   2,
   10,
@@ -43886,6 +44291,15 @@
  [
   "llmgateway-providers",
   "azure-anthropic/claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway-providers",
+  "azure-anthropic/claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -44682,6 +45096,15 @@
   0.3,
   1048576,
   1048576,
+  ""
+ ],
+ [
+  "llmgateway-providers",
+  "corvex-ai/deepseek-v4.1-flash-1017",
+  0.076,
+  0.285,
+  1048576,
+  262144,
   ""
  ],
  [
@@ -47629,6 +48052,15 @@
  ],
  [
   "llmgateway-providers",
+  "vertex-anthropic/claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway-providers",
   "vertex-anthropic/claude-sonnet-4-6",
   3,
   15,
@@ -47648,6 +48080,15 @@
  [
   "llmgateway-providers",
   "vertex-anthropic/claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "llmgateway-providers",
+  "vertex-anthropic/claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -49321,6 +49762,15 @@
  ],
  [
   "merge-gateway",
+  "anthropic/claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "merge-gateway",
   "anthropic/claude-sonnet-4-5-20250929",
   3,
   15,
@@ -49349,6 +49799,15 @@
  [
   "merge-gateway",
   "anthropic/claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "merge-gateway",
+  "anthropic/claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -55118,8 +55577,8 @@
  [
   "nano-gpt",
   "google/gemma-4-26b-a4b-it:thinking",
-  0.075,
-  0.225,
+  0.06375,
+  0.19125,
   262144,
   131072,
   ""
@@ -58672,15 +59131,6 @@
  ],
  [
   "nearai",
-  "deepseek/deepseek-v3.2",
-  1.1,
-  1.1,
-  128000,
-  64000,
-  ""
- ],
- [
-  "nearai",
   "deepseek/deepseek-v4.1-flash-1017",
   0.3,
   1.2,
@@ -58749,15 +59199,6 @@
   15,
   1048576,
   65536,
-  ""
- ],
- [
-  "nearai",
-  "moonshotai/kimi-k2.6",
-  0.81,
-  3.85,
-  262144,
-  262144,
   ""
  ],
  [
@@ -62974,6 +63415,15 @@
  ],
  [
   "opencode",
+  "claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "opencode",
   "claude-sonnet-4",
   3,
   15,
@@ -63011,6 +63461,15 @@
  [
   "opencode",
   "claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "opencode",
+  "claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -64999,6 +65458,15 @@
  ],
  [
   "openrouter",
+  "anthropic/claude-opus-5.6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "openrouter",
   "anthropic/claude-sonnet-4.5",
   3,
   15,
@@ -65027,6 +65495,15 @@
  [
   "openrouter",
   "anthropic/claude-sonnet-5.5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "openrouter",
+  "anthropic/claude-sonnet-5.6",
   2,
   10,
   1000000,
@@ -65090,8 +65567,8 @@
  [
   "openrouter",
   "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-  0.2,
-  0.9,
+  0.1,
+  0.45,
   128000,
   8192,
   ""
@@ -65234,8 +65711,8 @@
  [
   "openrouter",
   "deepseek/deepseek-v4-pro",
-  0.83669,
-  1.544,
+  0.69296,
+  1.5522,
   1048576,
   393216,
   ""
@@ -65280,7 +65757,7 @@
   "openrouter",
   "deepseek/deepseek-v4.1-flash-1214",
   0.034,
-  0.6,
+  0.46,
   1048576,
   384000,
   ""
@@ -65594,8 +66071,8 @@
  [
   "openrouter",
   "google/gemma-4-26b-a4b-it",
-  0.075,
-  0.225,
+  0.06375,
+  0.19125,
   262144,
   32768,
   ""
@@ -66791,8 +67268,8 @@
  [
   "openrouter",
   "openai/gpt-oss-120b",
-  0.037,
-  0.17,
+  0.09,
+  0.36,
   131072,
   131072,
   ""
@@ -67214,8 +67691,8 @@
  [
   "openrouter",
   "qwen/qwen3.6-35b-a3b",
-  0.117,
-  0.878,
+  0.12,
+  0.9,
   262144,
   65536,
   ""
@@ -67524,6 +68001,15 @@
   2.7,
   1048576,
   64000,
+  ""
+ ],
+ [
+  "openrouter",
+  "subquadratic/subq-savant-1.5",
+  0.05,
+  0.25,
+  4194304,
+  32768,
   ""
  ],
  [
@@ -67880,8 +68366,8 @@
  [
   "openrouter",
   "z-ai/glm-5.3-flash",
-  0.042,
-  0.184,
+  0.11,
+  0.6,
   1048576,
   131072,
   ""
@@ -67998,7 +68484,7 @@
   "openrouter",
   "~deepseek/deepseek-flash-latest",
   0.034,
-  0.6,
+  0.46,
   1048576,
   943718,
   ""
@@ -68168,8 +68654,8 @@
  [
   "openrouter",
   "~z-ai/glm-flash-latest",
-  0.042,
-  0.184,
+  0.11,
+  0.6,
   1048576,
   943718,
   ""
@@ -74125,10 +74611,46 @@
  ],
  [
   "qvac",
+  "deepseek-v4-flash",
+  0,
+  0,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "deepseek-v4.1-flash",
+  0,
+  0,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
   "gemma4-31b",
   0,
   0,
-  262144,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "glm-5.3-flash",
+  0,
+  0,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "gpt-oss-120b",
+  0,
+  0,
+  32768,
   32768,
   ""
  ],
@@ -74137,8 +74659,26 @@
   "gpt-oss-20b",
   0,
   0,
-  131072,
-  131072,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "inkling-2-mini",
+  0,
+  0,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "kat-coder-v2.5-dev",
+  0,
+  0,
+  32768,
+  32768,
   ""
  ],
  [
@@ -74147,7 +74687,7 @@
   0,
   0,
   32768,
-  8192,
+  32768,
   ""
  ],
  [
@@ -74156,7 +74696,7 @@
   0,
   0,
   32768,
-  8192,
+  32768,
   ""
  ],
  [
@@ -74165,7 +74705,7 @@
   0,
   0,
   32768,
-  8192,
+  32768,
   ""
  ],
  [
@@ -74174,7 +74714,7 @@
   0,
   0,
   32768,
-  8192,
+  32768,
   ""
  ],
  [
@@ -74182,8 +74722,8 @@
   "qwen3.6-27b",
   0,
   0,
-  262144,
-  65536,
+  32768,
+  32768,
   ""
  ],
  [
@@ -74191,8 +74731,44 @@
   "qwen3.6-35b-a3b",
   0,
   0,
-  262144,
-  65536,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "qwen3.8-27b",
+  0,
+  0,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "qwen3.8-flash-next",
+  0,
+  0,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "qwen4-35b-a3b",
+  0,
+  0,
+  32768,
+  32768,
+  ""
+ ],
+ [
+  "qvac",
+  "ternary-bonsai-2.5-27b",
+  0,
+  0,
+  32768,
+  32768,
   ""
  ],
  [
@@ -76367,8 +76943,8 @@
  [
   "respan",
   "deepseek-v4-pro",
-  0.86711,
-  1.5228,
+  0.69296,
+  1.5522,
   1000000,
   384000,
   ""
@@ -78005,8 +78581,8 @@
  [
   "saygm",
   "kimi-k3-tee",
-  2.9355,
-  14.6775,
+  3,
+  15,
   1048576,
   65535,
   ""
@@ -85790,8 +86366,8 @@
  [
   "trustedrouter",
   "qwen/qwen3-32b",
-  0.100225,
-  0.300675,
+  0.10761,
+  0.520115,
   40960,
   16384,
   ""
@@ -87293,8 +87869,8 @@
  [
   "venice",
   "abliteration-abliterated-model-large-flash",
+  0.625,
   1.25,
-  2.5,
   1000000,
   131072,
   ""
@@ -87302,8 +87878,8 @@
  [
   "venice",
   "abliteration-abliterated-model-large-flash-v2",
+  0.625,
   1.25,
-  2.5,
   1000000,
   131072,
   ""
@@ -87311,8 +87887,8 @@
  [
   "venice",
   "abliteration-abliterated-model-large-v2",
-  3,
-  5,
+  1.5,
+  2.5,
   1000000,
   32768,
   ""
@@ -87320,8 +87896,8 @@
  [
   "venice",
   "aion-labs-aion-3-0",
+  1.875,
   3.75,
-  7.5,
   128000,
   32768,
   ""
@@ -87329,8 +87905,8 @@
  [
   "venice",
   "aion-labs-aion-3-0-mini",
+  0.4375,
   0.875,
-  1.75,
   128000,
   32768,
   ""
@@ -87338,8 +87914,8 @@
  [
   "venice",
   "aion-labs-aion-3-5",
+  1.875,
   3.75,
-  7.5,
   262144,
   32768,
   ""
@@ -87347,8 +87923,8 @@
  [
   "venice",
   "aion-labs-aion-3-5-mini",
+  0.4375,
   0.875,
-  1.75,
   262144,
   32768,
   ""
@@ -87463,6 +88039,15 @@
  ],
  [
   "venice",
+  "claude-opus-5-6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "venice",
   "claude-opus-5-fast",
   10,
   50,
@@ -87491,6 +88076,15 @@
  [
   "venice",
   "claude-sonnet-5-5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "venice",
+  "claude-sonnet-5-6",
   2,
   10,
   1000000,
@@ -87536,8 +88130,8 @@
  [
   "venice",
   "deepseek-v4-1-flash-1017-uncensored",
-  0.33,
-  1.32,
+  0.165,
+  0.66,
   1000000,
   131072,
   ""
@@ -87554,8 +88148,8 @@
  [
   "venice",
   "deepseek-v4-1-flash-uncensored",
-  0.33,
-  1.32,
+  0.165,
+  0.66,
   1000000,
   131072,
   ""
@@ -87716,8 +88310,8 @@
  [
   "venice",
   "glm-5-3-flash-uncensored",
-  0.165,
-  0.55,
+  0.0825,
+  0.275,
   1048576,
   131072,
   ""
@@ -87995,8 +88589,8 @@
  [
   "venice",
   "obliteratus-kimi-k3-1-pro",
-  2,
-  10,
+  1,
+  5,
   1000000,
   131072,
   ""
@@ -88004,8 +88598,8 @@
  [
   "venice",
   "olafangensan-glm-4.7-flash-heretic",
-  0.07,
-  0.4,
+  0.035,
+  0.2,
   200000,
   24000,
   ""
@@ -88265,8 +88859,8 @@
  [
   "venice",
   "qwen-3-6-plus",
-  0.625,
-  3.75,
+  0.3125,
+  1.875,
   1000000,
   65536,
   ""
@@ -88301,8 +88895,8 @@
  [
   "venice",
   "qwen-3-8-27b",
-  0.45,
-  3.2,
+  0.225,
+  1.6,
   262144,
   65536,
   ""
@@ -88427,8 +89021,8 @@
  [
   "venice",
   "venice-uncensored-1-2",
-  0.2,
-  0.9,
+  0.1,
+  0.45,
   128000,
   8192,
   ""
@@ -88436,8 +89030,8 @@
  [
   "venice",
   "venice-uncensored-role-play",
-  0.5,
-  2,
+  0.25,
+  1,
   128000,
   4096,
   ""
@@ -89029,6 +89623,15 @@
  ],
  [
   "vercel",
+  "anthropic/claude-opus-5.6",
+  4,
+  20,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "vercel",
   "anthropic/claude-sonnet-4.5",
   3,
   15,
@@ -89057,6 +89660,15 @@
  [
   "vercel",
   "anthropic/claude-sonnet-5.5",
+  2,
+  10,
+  1000000,
+  128000,
+  ""
+ ],
+ [
+  "vercel",
+  "anthropic/claude-sonnet-5.6",
   2,
   10,
   1000000,
@@ -89502,6 +90114,15 @@
   2,
   1048576,
   262144,
+  ""
+ ],
+ [
+  "vercel",
+  "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+  0.375,
+  1.5,
+  1048576,
+  1048576,
   ""
  ],
  [

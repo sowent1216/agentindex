@@ -3,8 +3,8 @@
   {
    "closed": 8,
    "examples": [],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
    "releases": 54,
    "repo": "openai/openai-python",
    "tagged": 0
@@ -13,7 +13,7 @@
    "closed": 7,
    "examples": [],
    "issue_at": "2026-12-18T01:25:45+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
    "releases": 54,
    "repo": "openai/openai-node",
    "tagged": 0
@@ -34,9 +34,9 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
-   "releases": 51,
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
+   "releases": 52,
    "repo": "anthropics/anthropic-sdk-python",
    "tagged": 2
   },
@@ -50,9 +50,9 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
-   "releases": 57,
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
+   "releases": 60,
    "repo": "anthropics/anthropic-sdk-typescript",
    "tagged": 1
   },
@@ -66,8 +66,8 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
    "releases": 53,
    "repo": "googleapis/python-genai",
    "tagged": 1
@@ -83,8 +83,8 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
    "releases": 53,
    "repo": "googleapis/js-genai",
    "tagged": 1
@@ -99,23 +99,31 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
    "releases": 50,
    "repo": "mistralai/client-python",
    "tagged": 1
   },
   {
-   "closed": 46,
-   "examples": [],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
+   "closed": 48,
+   "examples": [
+    [
+     50657,
+     [
+      "400",
+      "500"
+     ]
+    ]
+   ],
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
    "releases": 50,
    "repo": "huggingface/transformers",
-   "tagged": 0
+   "tagged": 1
   },
   {
-   "closed": 30,
+   "closed": 32,
    "examples": [
     [
      42540,
@@ -130,9 +138,9 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
-   "releases": 52,
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
+   "releases": 57,
    "repo": "langchain-ai/langchain",
    "tagged": 2
   },
@@ -159,9 +167,9 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
-   "releases": 51,
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
+   "releases": 53,
    "repo": "modelcontextprotocol/python-sdk",
    "tagged": 5
   },
@@ -189,8 +197,8 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
    "releases": 59,
    "repo": "modelcontextprotocol/typescript-sdk",
    "tagged": 3
@@ -217,334 +225,334 @@
      ]
     ]
    ],
-   "issue_at": "2026-12-21T01:49:35+00:00",
-   "release_at": "2026-12-21T01:49:35+00:00",
+   "issue_at": "2026-12-22T01:29:29+00:00",
+   "release_at": "2026-12-22T01:29:29+00:00",
    "releases": 52,
    "repo": "ollama/ollama",
    "tagged": 3
   }
  ],
- "catalog_at": "2026-12-21T19:12:54+00:00",
+ "catalog_at": "2026-12-22T01:29:29+00:00",
  "changes": [
   [
-   "2026-12-21T19:12:54+00:00",
-   "302ai",
-   "glm-4.5v",
-   "context",
-   64000,
-   65536
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "aihubmix",
-   "glm-4.5v",
-   "context",
-   64000,
-   65536
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "concentrate",
-   "glm-4.5v",
-   "context",
-   64000,
-   65536
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "edenai",
-   "kimi-k2.6",
+   "2026-12-22T01:29:29+00:00",
+   "fireworks-ai",
+   "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
    "input",
-   0.64224,
-   0.64242
+   0.15,
+   0.375
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "edenai",
-   "kimi-k2.6",
+   "2026-12-22T01:29:29+00:00",
+   "fireworks-ai",
+   "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
    "output",
-   3.211201,
-   3.212101
+   0.5,
+   1.25
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "edenai",
-   "minimax-m3.1-flash",
-   "input",
-   0.135,
-   0.075
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "edenai",
-   "minimax-m3.1-flash",
-   "output",
-   0.54,
-   0.3
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "edenai",
-   "qwen3-coder-next",
-   "input",
-   0.16056,
-   0.160605
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "edenai",
-   "qwen3-coder-next",
-   "output",
-   0.85632,
-   0.85656
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
+   "2026-12-22T01:29:29+00:00",
    "huggingface",
    "Qwen/Qwen3.5-9B",
    "input",
-   0.085,
-   0.077
+   0.077,
+   0.085
   ],
   [
-   "2026-12-21T19:12:54+00:00",
+   "2026-12-22T01:29:29+00:00",
    "huggingface",
    "Qwen/Qwen3.5-9B",
    "output",
-   0.125,
-   0.113
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "huggingface",
-   "deepseek-ai/DeepSeek-V4-Pro",
-   "input",
-   0.888188,
-   0.84683
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "huggingface",
-   "deepseek-ai/DeepSeek-V4-Pro",
-   "output",
-   1.5082,
-   1.5228
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "huggingface",
-   "moonshotai/Kimi-K3",
-   "input",
-   0.30636,
-   1.5
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "huggingface",
-   "moonshotai/Kimi-K3",
-   "output",
-   10.656,
-   7.5
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "kilo",
-   "minimax/minimax-m4",
-   "context",
-   1000000,
-   1048576
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "kilo",
-   "minimax/minimax-m4",
-   "output_limit",
-   524288,
-   262144
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "kilo",
-   "qwen/qwen3.5-9b",
-   "input",
-   0.075,
-   0.085
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "kilo",
-   "qwen/qwen3.5-9b",
-   "output",
-   0.11,
+   0.113,
    0.125
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "llmgateway",
-   "intellect-4",
-   "output_limit",
-   1048576,
-   131072
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "llmgateway-providers",
-   "flexai/qwen3.5-9b",
-   "output_limit",
-   32768,
-   40960
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "nano-gpt",
-   "orca/orcacyber-k3.1-pro",
+   "2026-12-22T01:29:29+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V4-Pro",
    "input",
-   2,
-   2.5
+   0.84683,
+   0.68459
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "openrouter",
-   "deepseek/deepseek-v4-pro",
-   "input",
-   0.888188,
-   0.83669
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "openrouter",
-   "deepseek/deepseek-v4-pro",
+   "2026-12-22T01:29:29+00:00",
+   "huggingface",
+   "deepseek-ai/DeepSeek-V4-Pro",
    "output",
-   1.5082,
-   1.544
+   1.5228,
+   1.5522
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "openrouter",
-   "minimax/minimax-m4",
-   "output_limit",
-   524288,
-   262144
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "openrouter",
-   "qwen/qwen3.5-9b",
+   "2026-12-22T01:29:29+00:00",
+   "huggingface",
+   "dphn/Dolphin-Mistral-24B-Venice-Edition",
    "input",
-   0.075,
-   0.085
+   0.2,
+   0.1
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "openrouter",
-   "qwen/qwen3.5-9b",
-   "output",
-   0.11,
-   0.125
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "openrouter",
-   "qwen/qwen3.6-35b-a3b",
-   "input",
-   0.12,
-   0.117
-  ],
-  [
-   "2026-12-21T19:12:54+00:00",
-   "openrouter",
-   "qwen/qwen3.6-35b-a3b",
+   "2026-12-22T01:29:29+00:00",
+   "huggingface",
+   "dphn/Dolphin-Mistral-24B-Venice-Edition",
    "output",
    0.9,
-   0.878
+   0.45
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "respan",
-   "deepseek-v4-pro",
+   "2026-12-22T01:29:29+00:00",
+   "huggingface",
+   "google/gemma-4-26B-A4B-it",
    "input",
-   0.888188,
-   0.86711
+   0.075,
+   0.06375
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "respan",
-   "deepseek-v4-pro",
+   "2026-12-22T01:29:29+00:00",
+   "huggingface",
+   "google/gemma-4-26B-A4B-it",
    "output",
-   1.5082,
-   1.5228
+   0.225,
+   0.19125
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-fable-5",
+   "2026-12-22T01:29:29+00:00",
+   "kilo",
+   "cognitivecomputations/dolphin-mistral-24b-venice-edition",
    "input",
-   6.18,
-   5.15
+   0.2,
+   0.1
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-fable-5",
+   "2026-12-22T01:29:29+00:00",
+   "kilo",
+   "cognitivecomputations/dolphin-mistral-24b-venice-edition",
    "output",
-   30.9,
-   25.75
+   0.9,
+   0.45
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-haiku-4-5",
+   "2026-12-22T01:29:29+00:00",
+   "kilo",
+   "subquadratic/subq-savant-1.5",
+   "output_limit",
+   4194304,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "nano-gpt",
+   "google/gemma-4-26b-a4b-it:thinking",
    "input",
-   0.6695,
-   0.515
+   0.075,
+   0.06375
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-haiku-4-5",
+   "2026-12-22T01:29:29+00:00",
+   "nano-gpt",
+   "google/gemma-4-26b-a4b-it:thinking",
    "output",
-   3.3475,
-   2.575
+   0.225,
+   0.19125
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-opus-4-7",
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "cognitivecomputations/dolphin-mistral-24b-venice-edition",
    "input",
-   3.3475,
-   2.575
+   0.2,
+   0.1
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-opus-4-7",
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "cognitivecomputations/dolphin-mistral-24b-venice-edition",
    "output",
-   16.7375,
-   12.875
+   0.9,
+   0.45
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-opus-4-8",
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "deepseek/deepseek-v4-pro",
    "input",
-   3.3475,
-   2.575
+   0.83669,
+   0.69296
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-opus-4-8",
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "deepseek/deepseek-v4-pro",
    "output",
-   16.7375,
-   12.875
+   1.544,
+   1.5522
   ],
   [
-   "2026-12-21T19:12:54+00:00",
-   "saygm",
-   "claude-opus-5",
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "deepseek/deepseek-v4.1-flash-1214",
+   "output",
+   0.6,
+   0.46
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "google/gemma-4-26b-a4b-it",
    "input",
-   3.3475,
-   2.575
+   0.075,
+   0.06375
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "google/gemma-4-26b-a4b-it",
+   "output",
+   0.225,
+   0.19125
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "openai/gpt-oss-120b",
+   "input",
+   0.037,
+   0.09
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "openai/gpt-oss-120b",
+   "output",
+   0.17,
+   0.36
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "qwen/qwen3.6-35b-a3b",
+   "input",
+   0.117,
+   0.12
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "qwen/qwen3.6-35b-a3b",
+   "output",
+   0.878,
+   0.9
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "z-ai/glm-5.3-flash",
+   "input",
+   0.042,
+   0.11
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "z-ai/glm-5.3-flash",
+   "output",
+   0.184,
+   0.6
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "~deepseek/deepseek-flash-latest",
+   "output",
+   0.6,
+   0.46
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "~z-ai/glm-flash-latest",
+   "input",
+   0.042,
+   0.11
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "openrouter",
+   "~z-ai/glm-flash-latest",
+   "output",
+   0.184,
+   0.6
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "gemma4-31b",
+   "context",
+   262144,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "gpt-oss-20b",
+   "context",
+   131072,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "gpt-oss-20b",
+   "output_limit",
+   131072,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "qwen3.5-0.8b",
+   "output_limit",
+   8192,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "qwen3.5-2b",
+   "output_limit",
+   8192,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "qwen3.5-4b",
+   "output_limit",
+   8192,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "qwen3.5-9b",
+   "output_limit",
+   8192,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "qwen3.6-27b",
+   "context",
+   262144,
+   32768
+  ],
+  [
+   "2026-12-22T01:29:29+00:00",
+   "qvac",
+   "qwen3.6-27b",
+   "output_limit",
+   65536,
+   32768
   ]
  ],
  "drops": [
@@ -669,10 +677,10 @@
    0.034
   ]
  ],
- "generated_at": "2026-12-21T19:12:54+00:00",
- "listings": 10645,
- "model_ids": 4412,
- "priced": 10199,
+ "generated_at": "2026-12-22T01:29:29+00:00",
+ "listings": 10714,
+ "model_ids": 4441,
+ "priced": 10268,
  "providers": 330,
  "registry_watch": {
   "recent": [],
@@ -684,35 +692,35 @@
   "https://api.apis.guru/v2/list.json"
  ],
  "sources": {
-  "anthropics/anthropic-sdk-python:issues": "cached",
-  "anthropics/anthropic-sdk-python:releases": "cached",
-  "anthropics/anthropic-sdk-typescript:issues": "cached",
-  "anthropics/anthropic-sdk-typescript:releases": "cached",
-  "apis.guru": "cached",
-  "googleapis/js-genai:issues": "cached",
-  "googleapis/js-genai:releases": "cached",
-  "googleapis/python-genai:issues": "cached",
-  "googleapis/python-genai:releases": "cached",
-  "huggingface/transformers:issues": "cached",
-  "huggingface/transformers:releases": "cached",
-  "langchain-ai/langchain:issues": "cached",
-  "langchain-ai/langchain:releases": "cached",
-  "mistralai/client-python:issues": "cached",
-  "mistralai/client-python:releases": "cached",
-  "modelcontextprotocol/python-sdk:issues": "cached",
-  "modelcontextprotocol/python-sdk:releases": "cached",
-  "modelcontextprotocol/typescript-sdk:issues": "cached",
-  "modelcontextprotocol/typescript-sdk:releases": "cached",
+  "anthropics/anthropic-sdk-python:issues": "ok",
+  "anthropics/anthropic-sdk-python:releases": "ok",
+  "anthropics/anthropic-sdk-typescript:issues": "ok",
+  "anthropics/anthropic-sdk-typescript:releases": "ok",
+  "apis.guru": "ok",
+  "googleapis/js-genai:issues": "ok",
+  "googleapis/js-genai:releases": "ok",
+  "googleapis/python-genai:issues": "ok",
+  "googleapis/python-genai:releases": "ok",
+  "huggingface/transformers:issues": "ok",
+  "huggingface/transformers:releases": "ok",
+  "langchain-ai/langchain:issues": "ok",
+  "langchain-ai/langchain:releases": "ok",
+  "mistralai/client-python:issues": "ok",
+  "mistralai/client-python:releases": "ok",
+  "modelcontextprotocol/python-sdk:issues": "ok",
+  "modelcontextprotocol/python-sdk:releases": "ok",
+  "modelcontextprotocol/typescript-sdk:issues": "ok",
+  "modelcontextprotocol/typescript-sdk:releases": "ok",
   "models.dev": "ok",
-  "ollama/ollama:issues": "cached",
-  "ollama/ollama:releases": "cached",
+  "ollama/ollama:issues": "ok",
+  "ollama/ollama:releases": "ok",
   "openai/openai-node:issues": "unavailable",
-  "openai/openai-node:releases": "cached",
-  "openai/openai-python:issues": "cached",
-  "openai/openai-python:releases": "cached"
+  "openai/openai-node:releases": "ok",
+  "openai/openai-python:issues": "ok",
+  "openai/openai-python:releases": "ok"
  },
  "specs": {
-  "at": "2026-12-21T01:49:35+00:00",
+  "at": "2026-12-22T01:29:29+00:00",
   "value": 2529
  },
  "top": [
@@ -722,23 +730,23 @@
   ],
   [
    "llmgateway-providers",
-   558
+   567
   ],
   [
    "kilo",
-   470
+   473
   ],
   [
    "vercel",
-   425
+   428
   ],
   [
    "openrouter",
-   380
+   383
   ],
   [
    "edenai",
-   271
+   273
   ],
   [
    "trustedrouter",
@@ -746,11 +754,11 @@
   ],
   [
    "llmgateway",
-   233
+   235
   ],
   [
    "merge-gateway",
-   224
+   226
   ],
   [
    "amazon-bedrock",
@@ -766,7 +774,7 @@
   ],
   [
    "opencode",
-   162
+   164
   ],
   [
    "aihubmix",
@@ -786,7 +794,7 @@
   ],
   [
    "venice",
-   135
+   137
   ],
   [
    "302ai",
@@ -799,12 +807,16 @@
  ],
  "topics": [
   [
+   "400",
+   7
+  ],
+  [
    "timeout",
    7
   ],
   [
-   "400",
-   6
+   "500",
+   3
   ],
   [
    "404",
@@ -813,10 +825,6 @@
   [
    "401",
    3
-  ],
-  [
-   "500",
-   2
   ],
   [
    "403",
